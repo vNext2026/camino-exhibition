@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><script>(function(){var d=document.documentElement,w=-1,h=-1,moved=false;function s(){var W=innerWidth,H=innerHeight;if(H<200)return;if(W!==w||(!moved&&H!==h)){w=W;h=H;d.style.setProperty('--vh',(H/100)+'px')}}s();addEventListener('resize',s);addEventListener('scroll',function(){if(scrollY>40)moved=true},{passive:true});document.addEventListener('DOMContentLoaded',s);addEventListener('load',s);addEventListener('pageshow',s);[100,300,700,1500].forEach(function(t){setTimeout(s,t)});addEventListener('orientationchange',function(){w=-1;setTimeout(s,300)})})()</script><meta name="author" content="다미아노 (Damiano)"><meta name="viewport" content="width=device-width,initial-scale=1"><script>(function(){try{var p=localStorage.getItem('hb_lang');if(/[?&]lang=ko/.test(location.search)){localStorage.setItem('hb_lang','ko');return}if(p==='ko')return;if(p==='en'){location.replace('en.html'+location.hash);return}var L=[].concat(navigator.languages||[],navigator.language||[]);try{L.push(Intl.DateTimeFormat().resolvedOptions().locale)}catch(e){}var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}var kr=tz==='Asia/Seoul'||L.some(function(x){x=String(x).toLowerCase();return x.slice(0,2)==='ko'||/[-_]kr\b/.test(x)});if(!kr)location.replace('en.html'+location.hash)}catch(e){}})()</script>
+<meta name="description" content="다미아노가 기록한 다미아노와 도미니카의 순례길 기억 — 온라인 사진전. 두 번의 순례, 프랑스길 800km.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="한 뼘의 카미노"><meta property="og:title" content="한 뼘의 카미노 III"><meta property="og:description" content="다미아노가 기록한 다미아노와 도미니카의 순례길 기억 — 온라인 사진전. 두 번의 순례, 프랑스길 800km.">
+<meta property="og:url" content="https://vnext2026.github.io/camino-exhibition/hb/iii/"><meta property="og:image" content="https://vnext2026.github.io/camino-exhibition/hb/iii/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="한 뼘의 카미노 III"><meta name="twitter:description" content="다미아노가 기록한 다미아노와 도미니카의 순례길 기억 — 온라인 사진전. 두 번의 순례, 프랑스길 800km."><meta name="twitter:image" content="https://vnext2026.github.io/camino-exhibition/hb/iii/og.jpg">
+<title>한 뼘의 카미노 III</title>
+<style>
+@font-face{font-family:"GowunBatang";src:url(fonts/gowun_hbiii.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Pretendard";src:url(fonts/pret_hbiii.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"EBGaramond";src:url(fonts/ebg.woff2) format("woff2");font-weight:400 600;font-display:swap}
+@font-face{font-family:"EBGaramond";src:url(fonts/ebg-i.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+:root{--bg:#f4efe6;--ink:#2b2621;--mute:#8a7f72;--dark:#1d1a17;--line:#d9cfc0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"GowunBatang","AppleMyungjo","Nanum Myeongjo","Batang",serif;line-height:1.8;-webkit-font-smoothing:antialiased}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;gap:1.4rem;justify-content:center;padding:.9rem 1rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:.78rem;letter-spacing:.08em;background:linear-gradient(var(--bg) 60%,transparent);transition:opacity .4s}
+nav a{color:var(--mute);text-decoration:none} nav a.on{color:var(--ink)}
+nav.hide{opacity:0;pointer-events:none}
+#bar{position:fixed;top:0;left:0;height:2px;background:#b0742f;width:0;z-index:11}
+.cover{height:calc(var(--vh,1vh)*100);position:relative;display:flex;align-items:flex-end;justify-content:center;color:#fff;text-align:center;overflow:hidden}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.62)}
+.cover .t{position:relative;padding-bottom:calc(var(--vh,1vh)*16)}
+.cover h1{font-size:clamp(2.2rem,6vw,4.2rem);font-weight:400;letter-spacing:.12em}
+.cover .sub{margin-top:.8rem;font-size:clamp(.95rem,2vw,1.15rem);letter-spacing:.2em;opacity:.9}
+.cover .yrs{margin-top:2.4rem;font-size:.8rem;letter-spacing:.3em;opacity:.75}
+.cover .hint{position:absolute;bottom:calc(var(--vh,1vh)*3);left:0;right:0;font-size:.75rem;letter-spacing:.3em;opacity:.7;animation:b 2.4s infinite}
+@keyframes b{50%{transform:translateY(6px)}}
+.room{min-height:calc(var(--vh,1vh)*100);display:flex;align-items:center;justify-content:center;text-align:center;padding:calc(var(--vh,1vh)*12) 8vw;background:var(--dark);color:#efe7da}
+.room .room-no{font-size:.8rem;letter-spacing:.4em;color:#b9a98f;margin-bottom:1.2rem}
+.room h2{font-size:clamp(1.7rem,4vw,2.7rem);font-weight:400;letter-spacing:.08em;margin-bottom:2.2rem}
+.room-text{max-width:34rem;margin:0 auto;font-size:clamp(1rem,1.8vw,1.15rem);color:#d8cdbb}
+.work{min-height:calc(var(--vh,1vh)*100);display:flex;align-items:center;justify-content:center;padding:calc(var(--vh,1vh)*10) 5vw}
+figure{text-align:center}
+.work img{display:block;margin:0 auto;max-width:min(92vw,1400px);max-height:calc(var(--vh,1vh)*78);width:auto;height:auto;box-shadow:0 18px 40px -22px rgba(0,0,0,.45)}
+.verse{margin-top:1.6rem;font-size:clamp(1.02rem,1.9vw,1.25rem);line-height:1.75}
+.meta{margin-top:1.1rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:min(.74rem,3.3vw);letter-spacing:.02em;color:var(--mute)}
+.meta .ttl{color:var(--ink)}
+
+.ph{display:table;margin:0 auto}
+.ph .ex{display:table-caption;caption-side:bottom;text-align:right;padding-top:.35rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:min(.56rem,2.4vw);letter-spacing:-.01em;color:var(--mute);opacity:.6;line-height:1.4;white-space:nowrap}
+.ph .ex .sep{opacity:.6}
+.pair>div{width:100%;text-align:center}
+.pair-ttl{font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:.8rem;letter-spacing:.25em;color:var(--mute);margin-bottom:2rem}
+.pair-row{display:flex;gap:2.5vw;justify-content:center;align-items:flex-end}
+.pair-row figure{flex:0 1 auto}
+.pair img{max-width:44vw;max-height:calc(var(--vh,1vh)*66)}
+.tag{margin-top:.9rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:min(.7rem,3.1vw);letter-spacing:.02em;color:var(--mute)}
+.fade{opacity:0;transform:translateY(24px);transition:opacity 1.4s ease,transform 1.4s ease}
+.fade.in{opacity:1;transform:none}
+footer{padding:calc(var(--vh,1vh)*16) 8vw calc(var(--vh,1vh)*10);text-align:center;background:var(--dark);color:#bfb3a1;font-size:.85rem;line-height:2}
+footer .end{font-size:1.4rem;color:#efe7da;letter-spacing:.1em;margin-bottom:2.5rem}
+footer .small{margin-top:2.5rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:.72rem;color:#8d8272}
+@media (max-width:720px){.pair-row{flex-direction:column;align-items:center;gap:2.2rem}.pair img{max-width:90vw;max-height:calc(var(--vh,1vh)*52)}nav{gap:.9rem;font-size:.7rem}}
+#snd{position:fixed;right:1.2rem;bottom:1.2rem;z-index:12;border:1px solid rgba(120,110,95,.45);background:rgba(244,239,230,.85);backdrop-filter:blur(6px);color:var(--ink);border-radius:999px;padding:.55rem 1rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:.78rem;letter-spacing:.06em;cursor:pointer}
+#snd .ic{display:inline-block;width:.9em;margin-right:.35em}
+.cover .listen{margin-top:2rem;display:inline-block;border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:.5rem 1.3rem;font-size:.85rem;letter-spacing:.15em;color:#fff;background:transparent;cursor:pointer;font-family:inherit}
+
+body{word-break:keep-all;overflow-wrap:break-word;-webkit-hyphens:none;hyphens:none}
+h1,h2,.sub,.yrs,.verse,.pair-ttl,.end{text-wrap:balance}
+.room-text,footer p{text-wrap:pretty}
+.nw{white-space:nowrap}
+.sep{font-style:normal}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media (max-width:360px){nav{gap:.6rem;font-size:.64rem}}
+.ph .ex{max-width:100%}
+/* v19 panel */
+:root{--wall:#e6dfd2;--paper:#fbf8f2;--pd:clamp(14px,3vw,40px)}
+.work{background:var(--wall);padding:calc(var(--vh,1vh)*8) 3vw;min-height:calc(var(--vh,1vh)*100)}
+.panel{background:var(--paper);width:fit-content;max-width:96vw;margin:0 auto;padding:var(--pd) var(--pd) calc(var(--pd)*.9);border:1px solid #ddd3c3;box-shadow:0 1px 2px rgba(60,40,20,.06),0 30px 60px -36px rgba(60,40,20,.5)}
+.phd{display:flex;justify-content:space-between;gap:1rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:min(.62rem,2.7vw);letter-spacing:.12em;color:var(--mute);margin-bottom:calc(var(--pd)*.55);white-space:nowrap}
+.panel figure{text-align:center}
+.work .panel img{max-width:min(calc(96vw - 2*var(--pd) - 2px),1000px);max-height:min(calc(var(--vh,1vh)*58),calc(calc(var(--vh,1vh)*100) - 25rem));box-shadow:none}
+.txt{width:0;min-width:100%;text-align:center}
+.panel .verse{margin:clamp(1.4rem,calc(var(--vh,1vh)*3.5),2.4rem) auto 0;max-width:30em}
+.panel .verse::before{content:"";display:block;width:1.8rem;height:1px;background:#c8b9a2;margin:0 auto 1.2rem}
+.sig{margin-top:clamp(1.2rem,calc(var(--vh,1vh)*3.5),2.2rem);text-align:right}
+.sn{display:inline-flex;align-items:center;gap:.5rem}
+.sig .ttl{font-size:clamp(.95rem,1.7vw,1.08rem);letter-spacing:.03em;color:var(--ink)}
+.seal{display:inline-grid;place-items:center;width:1.3rem;height:1.3rem;border:1.5px solid #a3412f;color:#a3412f;font-family:"GowunBatang",serif;font-size:.72rem;line-height:1;border-radius:2px;transform:rotate(-4deg);opacity:.82}
+.panel .meta{margin-top:.25rem;font-size:min(.66rem,2.9vw);letter-spacing:0;text-align:right}
+.pair .panel .pair-row{display:flex;gap:calc(var(--pd)*.6);align-items:flex-end}
+.work.pair .panel img{max-width:min(calc(46vw - 2*var(--pd)),640px);max-height:min(calc(var(--vh,1vh)*50),calc(calc(var(--vh,1vh)*100) - 25rem))}
+.panel .tag{margin-top:.55rem;text-align:left;font-size:min(.66rem,2.9vw);letter-spacing:0}
+.panel .tag b{font-weight:400;color:var(--ink);margin-right:.35rem}
+.pair-ttl{display:none}
+@media (max-width:720px){.work{padding:calc(var(--vh,1vh)*6) 2vw}.pair .panel .pair-row{flex-direction:column;align-items:center;gap:1.4rem}.work.pair .panel img{max-width:calc(96vw - 2*var(--pd) - 2px);max-height:calc(var(--vh,1vh)*46)}}
+
+/* v21 composed page (no panel frame) */
+.work{background:var(--bg);padding:calc(var(--vh,1vh)*7) 5vw;min-height:calc(var(--vh,1vh)*100);min-height:calc(var(--vh,1vh)*100)}
+.panel{background:none;border:0;box-shadow:none;padding:0;max-width:96vw}
+.work .panel img{max-width:min(90vw,1100px);max-height:min(calc(var(--vh,1vh)*58),calc(calc(var(--vh,1vh)*100) - 23rem));box-shadow:0 22px 44px -30px rgba(40,30,20,.55)}
+.work.pair .panel img{max-width:min(44vw,640px);max-height:min(calc(var(--vh,1vh)*54),calc(calc(var(--vh,1vh)*100) - 22rem))}
+.panel .verse{margin:clamp(1.8rem,calc(var(--vh,1vh)*5),2.8rem) auto 0}
+.panel .verse::before{width:1.4rem;margin:0 auto 1.3rem;background:#cdbfa9}
+.panel .meta{margin-top:clamp(1.1rem,calc(var(--vh,1vh)*3),1.7rem);text-align:center;font-size:min(.78rem,3.05vw)}
+.panel .meta .ttl{color:var(--ink)}
+.panel .tag{text-align:center}
+@media (max-width:720px){.work{padding:calc(var(--vh,1vh)*6) 4vw}.work .panel img{max-width:92vw}.work.pair .panel img{max-width:92vw;max-height:calc(var(--vh,1vh)*40)}}
+
+/* v23 calm scroll: works never move or fade; room titles only a soft opacity fade */
+.work .fade{opacity:1;transform:none;transition:none}
+.room .fade{transform:none;transition:opacity .9s ease}
+html{scroll-behavior:auto}
+
+/* v24 save deterrent */
+img{-webkit-touch-callout:none;-webkit-user-drag:none;user-select:none;-webkit-user-select:none;pointer-events:none}
+
+/* v25 adaptive sizing for wide screens */
+@media (min-width:900px){
+ .work.ls .panel img{max-width:min(84vw,1600px);max-height:min(calc(var(--vh,1vh)*76),calc(calc(var(--vh,1vh)*100) - 15rem))}
+ .work.pair .panel img{max-width:min(45vw,900px);max-height:min(calc(var(--vh,1vh)*70),calc(calc(var(--vh,1vh)*100) - 17rem))}
+}
+@media (min-width:900px){
+ .work.pt .panel img{max-width:84vw;max-height:min(calc(var(--vh,1vh)*80),calc(calc(var(--vh,1vh)*100) - 8rem))}
+}
+
+/* v26 fluid type on wide screens: text grows with the photos */
+@media (min-width:900px){
+ .panel .verse{font-size:clamp(1.2rem,0.55rem + 1.05vw,1.75rem);line-height:1.6}
+ .panel .meta,.panel .tag{font-size:clamp(.8rem,0.3rem + 0.55vw,1rem)}
+ .ph .ex{font-size:clamp(.58rem,0.25rem + 0.4vw,.75rem)}
+ nav{font-size:clamp(.78rem,0.4rem + 0.4vw,.95rem)}
+ .room .room-no{font-size:clamp(.8rem,0.5rem + 0.35vw,1rem)}
+ .room h2{font-size:clamp(1.7rem,1rem + 2vw,3.4rem)}
+ .room-text{font-size:clamp(1rem,0.5rem + 0.9vw,1.45rem);max-width:min(44rem,60vw)}
+ footer{font-size:clamp(.85rem,0.55rem + 0.35vw,1.05rem)}
+ #snd{font-size:clamp(.78rem,0.45rem + 0.3vw,.92rem)}
+ .work.ls .panel img{max-height:min(calc(var(--vh,1vh)*76),calc(calc(var(--vh,1vh)*100) - 17rem))}
+}
+/* v33: 사진이 늦게 불러와져도 자리가 미리 잡히도록 — 크기 규칙은 v25–v27과 같음 */
+.ph img{--mw:min(90vw,1100px);--mh:min(calc(var(--vh,1vh)*58),calc(calc(var(--vh,1vh)*100) - 23rem))}
+.work.pair .ph img{--mw:min(44vw,640px);--mh:min(calc(var(--vh,1vh)*54),calc(calc(var(--vh,1vh)*100) - 22rem))}
+@media (max-width:720px){.ph img{--mw:92vw}.work.pair .ph img{--mw:92vw;--mh:calc(var(--vh,1vh)*40)}}
+@media (min-width:900px){.work.ls .ph img{--mw:min(84vw,1600px);--mh:min(calc(var(--vh,1vh)*76),calc(calc(var(--vh,1vh)*100) - 17rem))}.work.pair .ph img{--mw:min(45vw,900px);--mh:min(calc(var(--vh,1vh)*70),calc(calc(var(--vh,1vh)*100) - 17rem))}.work.pt .ph img{--mw:84vw;--mh:min(calc(var(--vh,1vh)*80),calc(calc(var(--vh,1vh)*100) - 8rem))}}
+.work .ph img{width:min(var(--mw),calc(var(--mh) * var(--r)));height:auto;aspect-ratio:var(--r)}
+/* v34: 가로 휴대폰 — 사진이 화면 높이를 거의 채우고, 글은 그 아래 */
+@media (orientation:landscape) and (max-height:540px){
+ .work{padding:3rem 4vw 1.6rem}
+ .work .panel .ph img{--mw:88vw;--mh:calc(calc(var(--vh,1vh)*100) - 5rem);max-width:none;max-height:none}
+ .work.pair .panel .ph img{--mw:44vw;--mh:min(calc(calc(var(--vh,1vh)*100) - 5rem),29vw);max-width:none;max-height:none}
+ .work.pair .pair-row{flex-direction:row;align-items:flex-start;gap:3vw}
+ .panel .verse{font-size:1rem;line-height:1.75;margin-top:1.6rem}
+ .panel .meta,.panel .tag{font-size:.72rem}
+ .panel .meta{margin-top:.9rem}
+ .ph .ex{font-size:.52rem}
+ nav{font-size:.72rem}
+}
+/* v35: 스크롤 부담 줄이기 */
+#bar{width:100%;transform:scaleX(0);transform-origin:0 0}
+#snd{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(244,239,230,.94)}
+/* v36: 세로 휴대폰 최적화 */
+nav{transition:opacity .4s,background-color .3s}
+nav.dark{background:linear-gradient(var(--dark) 60%,transparent)}
+nav.dark a{color:#8f8576}nav.dark a.on{color:#efe7da}
+@media (max-width:720px){
+ .work.pair .ph img{--mh:calc((calc(var(--vh,1vh)*100) - 21rem) / 2)}
+ .work.pair .panel .pair-row{gap:1rem}
+ .work.pair .panel .tag{margin-top:.35rem}
+ .work{padding:4.2rem 4vw 4.5rem}
+ #snd{right:.8rem;bottom:.8rem;padding:.5rem .62rem;letter-spacing:0;background:rgba(244,239,230,.9)}
+ #snd .lb{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ #snd .ic{margin:0;width:1em;text-align:center}
+ .cover h1{letter-spacing:.06em}
+ .cover .sub{letter-spacing:.08em}
+ .cover .yrs{letter-spacing:.12em}
+}
+/* v37: 크게 보기 */
+.ph{cursor:zoom-in}
+#lb{position:fixed;inset:0;z-index:50;background:#0e0c0b;display:none;align-items:center;justify-content:center;cursor:zoom-out}
+#lb.on{display:flex}
+#lb img{display:block;max-width:100vw;max-height:calc(var(--vh,1vh)*100);max-height:calc(var(--vh,1vh)*100);width:auto;height:auto}
+#lb .x{position:absolute;top:max(.5rem,env(safe-area-inset-top));right:.7rem;background:none;border:0;color:#efe7da;opacity:.75;font:300 1.9rem/1 "Pretendard",-apple-system,sans-serif;padding:.4rem .6rem;cursor:pointer}
+html.lbon,html.lbon body{overflow:hidden}
+.cover .by{margin-top:1.3rem;font-size:clamp(.82rem,1.6vw,1rem);letter-spacing:.04em;opacity:.88}
+.cover .by+.yrs{margin-top:1.6rem}
+.cover .by{text-wrap:balance;max-width:min(30rem,90vw);margin-left:auto;margin-right:auto}
+.nw{white-space:nowrap}
+.panel .verse,.room-text{text-wrap:balance}
+
+/* v43: 크게 보기는 실제 보이는 높이에 맞춤 */
+#lb img{max-height:100dvh}
+@media (max-width:720px) and (orientation:portrait){.panel .verse{font-size:calc(4.1vw / var(--tz,1));line-height:1.72}.panel .meta,.panel .tag{font-size:calc(3.05vw / var(--tz,1))}.ph .ex{font-size:calc(2.3vw / var(--tz,1))}.room-text{font-size:calc(3.95vw / var(--tz,1))}}
+nav a{white-space:nowrap}
+</style><script>(function(){function sp(f){var p=document.querySelector('.panel .verse')||document.body,t=document.createElement('span');t.style.cssText='position:absolute;visibility:hidden;left:-999px;top:0;line-height:1;font-family:serif;white-space:nowrap;font-size:'+f;t.textContent='M';p.appendChild(t);var h=t.getBoundingClientRect().height;t.remove();return h}function m(){if(!document.body)return;var d=document.documentElement,r1=sp('100px')/100,r2=sp('medium')/16/r1;if(!(r1>0.5&&r1<4))r1=1;if(!(r2>0.5&&r2<4))r2=1;if(r1>1.03)d.style.setProperty('--tz',r1.toFixed(3));else d.style.removeProperty('--tz');if(r1*r2>1.03||r1*r2<0.97)d.style.fontSize=(100/(r1*r2)).toFixed(2)+'%';else d.style.fontSize=''}if(document.body)m();document.addEventListener('DOMContentLoaded',m);addEventListener('load',m);[300,1000,2500,5000].forEach(function(x){setTimeout(m,x)});addEventListener('resize',m);document.addEventListener('visibilitychange',function(){if(!document.hidden)m()})})()</script></head><body>
+<div id="bar"></div><audio id="bgm" src="audio/bgm.mp3" loop preload="auto"></audio><button id="snd" aria-label="배경 음악"><span class="ic">♪</span><span class="lb">소리 켜기</span></button>
+<nav id="nav" class="hide"><a href="#prologue">한 뼘</a><a href="#room1">길</a><a href="#room2">자연</a><a href="#room3">시간</a><a href="#room4">영성</a><a href="#epilogue">0km</a><a href="en.html" lang="en" onclick="try{localStorage.setItem('hb_lang','en')}catch(e){}">EN</a></nav>
+<header class="cover"><img decoding="async" fetchpriority="high" srcset="imgm/X123.jpg 1200w, img/X123.jpg 2200w" sizes="100vw" width="2200" height="1650" src="img/X123.jpg" alt=""><div class="t"><h1>한 뼘의 카미노 III</h1><p class="by">다미아노가 기록한 다미아노와 도미니카의 <span class="nw">순례길 기억</span></p><p class="yrs">두 번의 순례 · 프랑스길 800km</p><button class="listen" id="listen">♪ 소리와 함께 보기</button></div><p class="hint">아래로 천천히</p></header>
+<section class="room" id="prologue"><div class="fade"><p class="room-no">프롤로그</p><h2>한 뼘의 바람</h2><p class="room-text">길 위에서 가장 오래 곁에 있던 것은 바람이었다. 등을 밀고, 땀을 식히고, 하늘에 구름을 <span class="nw">옮겨 놓았다.</span></p></div></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/Z252.jpg 1200w, img/Z252.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/Z252.jpg" alt="나바라 경계석" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">26mm(1×) ƒ1.6 1/1767 ISO32</span> <i class="sep">·</i> <span class="nw">12:39</span> <i class="sep">·</i> <span class="nw">1,312m</span></span></div></figure>
+<div class="txt"><p class="verse">바람이 <span class="nw">넘는 고개에</span><br>돌 하나가 땅을 나누고 <span class="nw">서 있었다.</span></p>
+<p class="meta"><span class="nw ttl">나바라 경계석</span><i class="sep"> · </i><span class="nw">론세스바예스 부근</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/Y324.jpg 1200w, img/Y324.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/Y324.jpg" alt="구름 그림자" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">26mm(1×) ƒ1.6 1/5376 ISO32</span> <i class="sep">·</i> <span class="nw">12:47</span> <i class="sep">·</i> <span class="nw">1,322m</span></span></div></figure>
+<div class="txt"><p class="verse">바람이 <span class="nw">구름을 밀자</span><br>산등성이로 <span class="nw">그늘이 건너갔다.</span></p>
+<p class="meta"><span class="nw ttl">구름 그림자</span><i class="sep"> · </i><span class="nw">론세스바예스 부근</span></p></div></article></section>
+<section class="room" id="room1"><div class="fade"><p class="room-no">1관</p><h2>길 — 그림자와 함께</h2><p class="room-text">해가 등 뒤에 있으면 그림자가 앞서 걸었다. 그림자를 따라가면 <span class="nw">서쪽이었다.</span></p></div></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/X127.jpg 1200w, img/X127.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/X127.jpg" alt="첫 문" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">52mm(2×) ƒ1.6 1/1767 ISO32</span> <i class="sep">·</i> <span class="nw">17:57</span> <i class="sep">·</i> <span class="nw">187m</span></span></div></figure>
+<div class="txt"><p class="verse">이 <span class="nw">문을 나서면</span><br>800킬로미터가 시작된다.</p>
+<p class="meta"><span class="nw ttl">첫 문</span><i class="sep"> · </i><span class="nw">생장피에드포르</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/X92.jpg 1200w, img/X92.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/X92.jpg" alt="그림자 둘" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">14mm(0.5×) ƒ2.2 1/1256 ISO50</span> <i class="sep">·</i> <span class="nw">09:00</span> <i class="sep">·</i> <span class="nw">464m</span></span></div></figure>
+<div class="txt"><p class="verse">내 <span class="nw">그림자 옆에</span><br>또 하나의 <span class="nw">그림자가 걸었다.</span></p>
+<p class="meta"><span class="nw ttl">그림자 둘</span><i class="sep"> · </i><span class="nw">푸엔테 라 레이나 부근</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/X58.jpg 1200w, img/X58.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/X58.jpg" alt="하늘까지 곧은 길" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">14mm(0.5×) ƒ2.4 1/1845 ISO25</span> <i class="sep">·</i> <span class="nw">10:00</span> <i class="sep">·</i> <span class="nw">727m</span></span></div></figure>
+<div class="txt"><p class="verse">길이 <span class="nw">끝나는 곳에서</span><br>하늘이 시작되었다.</p>
+<p class="meta"><span class="nw ttl">하늘까지 곧은 길</span><i class="sep"> · </i><span class="nw">산토도밍고 데 라 칼사다 부근</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/Y65.jpg 1200w, img/Y65.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/Y65.jpg" alt="아침 그림자" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">32mm(1.2×) ƒ1.6 1/923 ISO32</span> <i class="sep">·</i> <span class="nw">07:45</span> <i class="sep">·</i> <span class="nw">792m</span></span></div></figure>
+<div class="txt"><p class="verse">해가 등 <span class="nw">뒤에서 떠오르자</span><br>그림자가 먼저 <span class="nw">서쪽으로 갔다.</span></p>
+<p class="meta"><span class="nw ttl">아침 그림자</span><i class="sep"> · </i><span class="nw">카리온 데 로스 콘데스 부근</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/Y32.jpg 1200w, img/Y32.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/Y32.jpg" alt="겨울 같은 나무" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">26mm(1×) ƒ1.6 1/1353 ISO32</span> <i class="sep">·</i> <span class="nw">07:58</span> <i class="sep">·</i> <span class="nw">876m</span></span></div></figure>
+<div class="txt"><p class="verse">잎을 다 내려놓은 <span class="nw">나무 곁을</span><br>가볍게 지나갔다.</p>
+<p class="meta"><span class="nw ttl">겨울 같은 나무</span><i class="sep"> · </i><span class="nw">엘 부르고 라네로 부근</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/Y156.jpg 1200w, img/Y156.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/Y156.jpg" alt="능선 길" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">14mm(0.5×) ƒ2.4 1/959 ISO25</span> <i class="sep">·</i> <span class="nw">09:04</span> <i class="sep">·</i> <span class="nw">1,402m</span></span></div></figure>
+<div class="txt"><p class="verse">능선을 걸으면<br>양쪽 세상이 <span class="nw">다 보인다.</span></p>
+<p class="meta"><span class="nw ttl">능선 길</span><i class="sep"> · </i><span class="nw">철의 십자가 부근</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/Y245.jpg 1200w, img/Y245.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/Y245.jpg" alt="뛰어오르기" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">28mm(1.2×) ƒ1.8 1/7092 ISO80</span> <i class="sep">·</i> <span class="nw">11:18</span> <i class="sep">·</i> <span class="nw">495m</span></span></div></figure>
+<div class="txt"><p class="verse">지친 다리로도<br>한 번은 뛰어오를 <span class="nw">수 있었다.</span></p>
+<p class="meta"><span class="nw ttl">뛰어오르기</span><i class="sep"> · </i><span class="nw">폰페라다 부근</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/X149.jpg 1200w, img/X149.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/X149.jpg" alt="숲 속 길" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">120mm(5×) ƒ2.8 1/99 ISO100</span> <i class="sep">·</i> <span class="nw">ProRAW</span> <i class="sep">·</i> <span class="nw">11:18</span> <i class="sep">·</i> <span class="nw">410m</span></span></div></figure>
+<div class="txt"><p class="verse">숲은 길을 <span class="nw">감추지 않고</span><br>그늘만 내주었다.</p>
+<p class="meta"><span class="nw ttl">숲 속 길</span><i class="sep"> · </i><span class="nw">아르수아 부근</span></p></div></article></section>
+<section class="room" id="room2"><div class="fade"><p class="room-no">2관</p><h2>자연 — 바람의 들판</h2><p class="room-text">바람개비, 말, 해바라기, 강. 들판의 모든 것이 바람 쪽으로 <span class="nw">기울어 있었다.</span></p></div></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/X69.jpg 1200w, img/X69.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/X69.jpg" alt="능선의 말들" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">71mm(2.7×) ƒ2.2 1/5814 ISO25</span> <i class="sep">·</i> <span class="nw">11:36</span> <i class="sep">·</i> <span class="nw">1,191m</span></span></div></figure>
+<div class="txt"><p class="verse">말들은 <span class="nw">하늘 가장자리에서</span><br>풀을 뜯었다.</p>
+<p class="meta"><span class="nw ttl">능선의 말들</span><i class="sep"> · </i><span class="nw">론세스바예스 부근</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/X175.jpg 1200w, img/X175.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/X175.jpg" alt="바람개비 능선" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">96mm(3.7×) ƒ2.2 1/47 ISO800</span> <i class="sep">·</i> <span class="nw">06:37</span> <i class="sep">·</i> <span class="nw">631m</span></span></div></figure>
+<div class="txt"><p class="verse">바람이 <span class="nw">지나가는 길에</span><br>사람들이 <span class="nw">바람개비를 세웠다.</span></p>
+<p class="meta"><span class="nw ttl">바람개비 능선</span><i class="sep"> · </i><span class="nw">팜플로나 부근</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/X206.jpg 1200w, img/X206.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/X206.jpg" alt="언덕 위 한 그루" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">73mm(3×) ƒ1.8 1/7092 ISO64</span> <i class="sep">·</i> <span class="nw">12:49</span> <i class="sep">·</i> <span class="nw">489m</span></span></div></figure>
+<div class="txt"><p class="verse">혼자 <span class="nw">서 있어도</span><br>나무는 외로워 <span class="nw">보이지 않았다.</span></p>
+<p class="meta"><span class="nw ttl">언덕 위 한 그루</span><i class="sep"> · </i><span class="nw">로스 아르코스 부근</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/Y213.jpg 1200w, img/Y213.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/Y213.jpg" alt="해바라기 밭" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">26mm(1×) ƒ1.6 1/6250 ISO32</span> <i class="sep">·</i> <span class="nw">10:22</span> <i class="sep">·</i> <span class="nw">794m</span></span></div></figure>
+<div class="txt"><p class="verse">모두 같은 쪽을 <span class="nw">보고 있었다.</span><br>우리가 가는 <span class="nw">쪽은 아니었다.</span></p>
+<p class="meta"><span class="nw ttl">해바라기 밭</span><i class="sep"> · </i><span class="nw">벨로라도 부근</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/Y265.jpg 1200w, img/Y265.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/Y265.jpg" alt="돌무더기" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">37mm(1.5×) ƒ1.8 1/10417 ISO80</span> <i class="sep">·</i> <span class="nw">11:54</span> <i class="sep">·</i> <span class="nw">895m</span></span></div></figure>
+<div class="txt"><p class="verse">누군가 하나씩 <span class="nw">얹은 돌이</span><br>언덕이 되었다.</p>
+<p class="meta"><span class="nw ttl">돌무더기</span><i class="sep"> · </i><span class="nw">온타나스 부근</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/Y359.jpg 1200w, img/Y359.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/Y359.jpg" alt="오르비고 강" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">29mm(1.1×) ƒ1.6 1/1003 ISO32</span> <i class="sep">·</i> <span class="nw">08:23</span> <i class="sep">·</i> <span class="nw">824m</span></span></div></figure>
+<div class="txt"><p class="verse">강은 <span class="nw">길과 나란히</span><br>서쪽으로 흘렀다.</p>
+<p class="meta"><span class="nw ttl">오르비고 강</span><i class="sep"> · </i><span class="nw">오스피탈 데 오르비고 부근</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/X5.jpg 1200w, img/X5.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/X5.jpg" alt="가을 산" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">90mm(3.8×) ƒ1.8 1/639 ISO64</span> <i class="sep">·</i> <span class="nw">18:21</span> <i class="sep">·</i> <span class="nw">1,144m</span></span></div></figure>
+<div class="txt"><p class="verse">산은 한꺼번에 <span class="nw">물들지 않는다.</span><br>나무마다 제 <span class="nw">차례가 있다.</span></p>
+<p class="meta"><span class="nw ttl">가을 산</span><i class="sep"> · </i><span class="nw">몰리나세카 부근</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/X29.jpg 1200w, img/X29.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/X29.jpg" alt="해 지는 쪽" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">73mm(2.8×) ƒ2.2 1/60 ISO320</span> <i class="sep">·</i> <span class="nw">07:11</span> <i class="sep">·</i> <span class="nw">1,318m</span></span></div></figure>
+<div class="txt"><p class="verse">해 지는 <span class="nw">쪽에 서서</span><br>오늘 걸어온 <span class="nw">길을 돌아보았다.</span></p>
+<p class="meta"><span class="nw ttl">해 지는 쪽</span><i class="sep"> · </i><span class="nw">오 세브레이로 부근</span></p></div></article></section>
+<section class="room" id="room3"><div class="fade"><p class="room-no">3관</p><h2>시간 — 다시 선 자리</h2><p class="room-text">같은 자리에 두 번 섰다. 왼쪽이 첫 순례, 오른쪽이 두 번째 순례. 돌은 그대로였고 <span class="nw">우리가 변했다.</span></p></div></section>
+<section class="work pair"><article class="panel fade"><div class="pair-row">
+<figure><div class="ph"><img decoding="async" srcset="imgm/Y84.jpg 1200w, img/Y84.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/Y84.jpg" alt="산 위의 성당, 그때" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">26mm(1×) ƒ1.6 1/60 ISO160</span> <i class="sep">·</i> <span class="nw">07:33</span> <i class="sep">·</i> <span class="nw">513m</span></span></div><p class="tag"><b>그때</b><i class="sep"> · </i><span class="nw">비야프랑카 델 비에르소</span></p></figure>
+<figure><div class="ph"><img decoding="async" srcset="imgm/Y268.jpg 1200w, img/Y268.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/Y268.jpg" alt="산 위의 성당, 지금" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">14mm(0.5×) ƒ2.2 1/2146 ISO50</span> <i class="sep">·</i> <span class="nw">17:12</span> <i class="sep">·</i> <span class="nw">507m</span></span></div><p class="tag"><b>지금</b><i class="sep"> · </i><span class="nw">비야프랑카 델 비에르소</span></p></figure></div>
+<div class="txt"><p class="verse">성당은 <span class="nw">같은 자리에서</span><br>다른 하늘을 <span class="nw">이고 있었다.</span></p>
+<p class="meta"><span class="nw ttl">산 위의 성당</span></p></div></article></section>
+<section class="work pair"><article class="panel fade"><div class="pair-row">
+<figure><div class="ph"><img decoding="async" srcset="imgm/Z1114.jpg 1200w, img/Z1114.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/Z1114.jpg" alt="숲길, 그때" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">33mm(1.3×) ƒ1.6 1/57 ISO500</span> <i class="sep">·</i> <span class="nw">08:24</span> <i class="sep">·</i> <span class="nw">579m</span></span></div><p class="tag"><b>그때</b><i class="sep"> · </i><span class="nw">트리아카스텔라 부근</span></p></figure>
+<figure><div class="ph"><img decoding="async" srcset="imgm/Z717.jpg 1200w, img/Z717.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/Z717.jpg" alt="숲길, 지금" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">48mm(2×) ƒ1.8 1/60 ISO250</span> <i class="sep">·</i> <span class="nw">09:25</span> <i class="sep">·</i> <span class="nw">572m</span></span></div><p class="tag"><b>지금</b><i class="sep"> · </i><span class="nw">트리아카스텔라 부근</span></p></figure></div>
+<div class="txt"><p class="verse">첫 순례 때는 <span class="nw">둘이 함께,</span><br>두 번째는 앞서 가는 <span class="nw">등을 따라.</span></p>
+<p class="meta"><span class="nw ttl">숲길</span></p></div></article></section>
+<section class="work pair"><article class="panel fade"><div class="pair-row">
+<figure><div class="ph"><img decoding="async" srcset="imgm/X363.jpg 1200w, img/X363.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/X363.jpg" alt="황금 제단, 그때" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">23mm(0.9×) ƒ2.4 1/33 ISO1600</span> <i class="sep">·</i> <span class="nw">10:20</span> <i class="sep">·</i> <span class="nw">864m</span></span></div><p class="tag"><b>그때</b><i class="sep"> · </i><span class="nw">부르고스</span></p></figure>
+<figure><div class="ph"><img decoding="async" srcset="imgm/Z336.jpg 1200w, img/Z336.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/Z336.jpg" alt="황금 제단, 지금" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">24mm(1×) ƒ1.8 1/33 ISO640</span> <i class="sep">·</i> <span class="nw">15:54</span> <i class="sep">·</i> <span class="nw">864m</span></span></div><p class="tag"><b>지금</b><i class="sep"> · </i><span class="nw">부르고스</span></p></figure></div>
+<div class="txt"><p class="verse">금빛은 그대로였다.<br>그 앞에 선 내가 조금 <span class="nw">달라졌을 뿐.</span></p>
+<p class="meta"><span class="nw ttl">황금 제단</span></p></div></article></section>
+<section class="work pair"><article class="panel fade"><div class="pair-row">
+<figure><div class="ph"><img decoding="async" srcset="imgm/Z1582.jpg 1200w, img/Z1582.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/Z1582.jpg" alt="벗어 둔 신발, 그때" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">26mm(1×) ƒ1.6 1/1403 ISO32</span> <i class="sep">·</i> <span class="nw">08:29</span> <i class="sep">·</i> <span class="nw">492m</span></span></div><p class="tag"><b>그때</b><i class="sep"> · </i><span class="nw">푸엔테 라 레이나</span></p></figure>
+<figure><div class="ph"><img decoding="async" srcset="imgm/Y310.jpg 1200w, img/Y310.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/Y310.jpg" alt="벗어 둔 신발, 지금" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">24mm(1×) ƒ1.8 1/842 ISO80</span> <i class="sep">·</i> <span class="nw">14:37</span> <i class="sep">·</i> <span class="nw">456m</span></span></div><p class="tag"><b>지금</b><i class="sep"> · </i><span class="nw">푸엔테 라 레이나</span></p></figure></div>
+<div class="txt"><p class="verse">그때는 신발들이 줄지어 <span class="nw">쉬고 있었고</span><br>이번엔 한 짝이 꽃을 <span class="nw">키우고 있었다.</span></p>
+<p class="meta"><span class="nw ttl">벗어 둔 신발</span></p></div></article></section>
+<section class="work pair"><article class="panel fade"><div class="pair-row">
+<figure><div class="ph"><img decoding="async" srcset="imgm/Z229.jpg 1200w, img/Z229.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/Z229.jpg" alt="별 모양 천장, 그때" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">26mm(1×) ƒ1.6 1/50 ISO64</span> <i class="sep">·</i> <span class="nw">10:28</span> <i class="sep">·</i> <span class="nw">862m</span></span></div><p class="tag"><b>그때</b><i class="sep"> · </i><span class="nw">부르고스</span></p></figure>
+<figure><div class="ph"><img decoding="async" srcset="imgm/X26.jpg 1200w, img/X26.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/X26.jpg" alt="별 모양 천장, 지금" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">24mm(1×) ƒ1.8 1/60 ISO200</span> <i class="sep">·</i> <span class="nw">16:01</span> <i class="sep">·</i> <span class="nw">863m</span></span></div><p class="tag"><b>지금</b><i class="sep"> · </i><span class="nw">부르고스</span></p></figure></div>
+<div class="txt"><p class="verse">고개를 <span class="nw">들 때마다</span><br>별이 같은 자리에 <span class="nw">떠 있었다.</span></p>
+<p class="meta"><span class="nw ttl">별 모양 천장</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/Y124.jpg 1200w, img/Y124.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/Y124.jpg" alt="푸른 저녁의 성당" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">40mm(1.7×) ƒ1.8 1/33 ISO800</span> <i class="sep">·</i> <span class="nw">20:20</span> <i class="sep">·</i> <span class="nw">794m</span></span></div></figure>
+<div class="txt"><p class="verse">하늘이 파래지는 <span class="nw">짧은 사이,</span><br>돌이 <span class="nw">가장 따뜻해졌다.</span></p>
+<p class="meta"><span class="nw ttl">푸른 저녁의 성당</span><i class="sep"> · </i><span class="nw">카스트로헤리스</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/X7.jpg 1200w, img/X7.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/X7.jpg" alt="마을 끝 골목" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">47mm(1.8×) ƒ1.6 1/2857 ISO32</span> <i class="sep">·</i> <span class="nw">08:52</span> <i class="sep">·</i> <span class="nw">985m</span></span></div></figure>
+<div class="txt"><p class="verse">골목이 끝나면<br>다시 <span class="nw">들판이 시작되었다.</span></p>
+<p class="meta"><span class="nw ttl">마을 끝 골목</span><i class="sep"> · </i><span class="nw">아스토르가 부근</span></p></div></article></section>
+<section class="room" id="room4"><div class="fade"><p class="room-no">4관</p><h2>영성 — 빛이 드는 자리</h2><p class="room-text">오래된 건물마다 빛이 드는 자리가 따로 있었다. 그 자리에 서면 <span class="nw">말이 줄었다.</span></p></div></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/X20.jpg 1200w, img/X20.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/X20.jpg" alt="두 아치" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">14mm(0.5×) ƒ2.2 1/1506 ISO50</span> <i class="sep">·</i> <span class="nw">09:12</span> <i class="sep">·</i> <span class="nw">666m</span></span></div></figure>
+<div class="txt"><p class="verse">작은 성소에는<br>문 대신 아치가 <span class="nw">열려 있었다.</span></p>
+<p class="meta"><span class="nw ttl">두 아치</span><i class="sep"> · </i><span class="nw">에스테야 부근</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/Y175.jpg 1200w, img/Y175.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/Y175.jpg" alt="별 모양 천장" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">19mm(0.8×) ƒ2.2 1/99 ISO80</span> <i class="sep">·</i> <span class="nw">17:51</span> <i class="sep">·</i> <span class="nw">865m</span></span></div></figure>
+<div class="txt"><p class="verse">고개를 <span class="nw">끝까지 젖히자</span><br>돌로 된 별이 <span class="nw">떠 있었다.</span></p>
+<p class="meta"><span class="nw ttl">별 모양 천장</span><i class="sep"> · </i><span class="nw">아스토르가</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/X89.jpg 1200w, img/X89.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/X89.jpg" alt="밤의 오르간" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">35mm(1.5×) ƒ1.8 1/9 ISO2000</span> <i class="sep">·</i> <span class="nw">21:21</span> <i class="sep">·</i> <span class="nw">839m</span></span></div></figure>
+<div class="txt"><p class="verse">소리는 <span class="nw">멈춰 있었지만</span><br>관마다 숨이 <span class="nw">남아 있었다.</span></p>
+<p class="meta"><span class="nw ttl">밤의 오르간</span><i class="sep"> · </i><span class="nw">레온</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/X364.jpg 1200w, img/X364.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/X364.jpg" alt="돌무더기 위 십자가" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">26mm(1×) ƒ1.6 1/1353 ISO32</span> <i class="sep">·</i> <span class="nw">11:02</span> <i class="sep">·</i> <span class="nw">1,065m</span></span></div></figure>
+<div class="txt"><p class="verse">돌을 <span class="nw">하나 얹고</span><br>짐을 <span class="nw">하나 내려놓았다.</span></p>
+<p class="meta"><span class="nw ttl">돌무더기 위 십자가</span><i class="sep"> · </i><span class="nw">라바날 델 카미노 부근</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/Y142.jpg 1200w, img/Y142.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/Y142.jpg" alt="작은 제단" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">77mm(3.2×) ƒ1.8 1/9 ISO640</span> <i class="sep">·</i> <span class="nw">ProRAW</span> <i class="sep">·</i> <span class="nw">11:38</span> <i class="sep">·</i> <span class="nw">526m</span></span></div></figure>
+<div class="txt"><p class="verse">작은 <span class="nw">마을 성당에도</span><br>금빛 기도가 <span class="nw">쌓여 있었다.</span></p>
+<p class="meta"><span class="nw ttl">작은 제단</span><i class="sep"> · </i><span class="nw">사리아</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/Y92.jpg 1200w, img/Y92.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/Y92.jpg" alt="빛살의 성모" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">78mm(3×) ƒ2.2 1/1553 ISO20</span> <i class="sep">·</i> <span class="nw">14:00</span> <i class="sep">·</i> <span class="nw">565m</span></span></div></figure>
+<div class="txt"><p class="verse">돌로 <span class="nw">새긴 빛살이</span><br>해를 받아 한 번 <span class="nw">더 빛났다.</span></p>
+<p class="meta"><span class="nw ttl">빛살의 성모</span><i class="sep"> · </i><span class="nw">팔라스 데 레이</span></p></div></article></section>
+<section class="room" id="epilogue"><div class="fade"><p class="room-no">에필로그</p><h2>바다까지</h2><p class="room-text">길은 광장에서 멈추지 않고 <span class="nw">바다까지 갔다.</span></p></div></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/X409.jpg 1200w, img/X409.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/X409.jpg" alt="바다 위 십자가" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">26mm(1×) ƒ1.6 1/17544 ISO40</span> <i class="sep">·</i> <span class="nw">12:35</span> <i class="sep">·</i> <span class="nw">116m</span></span></div></figure>
+<div class="txt"><p class="verse">길은 <span class="nw">광장을 지나</span><br>바다 앞 <span class="nw">십자가에서 멈췄다.</span></p>
+<p class="meta"><span class="nw ttl">바다 위 십자가</span><i class="sep"> · </i><span class="nw">피스테라</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/Y196.jpg 1200w, img/Y196.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/Y196.jpg" alt="오래된 집" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">33mm(1.3×) ƒ1.6 1/836 ISO32</span> <i class="sep">·</i> <span class="nw">12:49</span> <i class="sep">·</i> <span class="nw">250m</span></span></div></figure>
+<div class="txt"><p class="verse">길가의 <span class="nw">오래된 집도</span><br>누군가의 도착점이었다.</p>
+<p class="meta"><span class="nw ttl">오래된 집</span><i class="sep"> · </i><span class="nw">오 페드로우소 부근</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/Y208.jpg 1200w, img/Y208.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/Y208.jpg" alt="땅끝 바다" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">24mm(1×) ƒ1.8 1/9434 ISO100</span> <i class="sep">·</i> <span class="nw">ProRAW</span> <i class="sep">·</i> <span class="nw">15:06</span> <i class="sep">·</i> <span class="nw">114m</span></span></div></figure>
+<div class="txt"><p class="verse">길이 <span class="nw">끝난 곳에서</span><br>바다는 처음부터 <span class="nw">다시 출렁였다.</span></p>
+<p class="meta"><span class="nw ttl">땅끝 바다</span><i class="sep"> · </i><span class="nw">피스테라</span></p></div></article></section>
+<footer><p class="end">부엔 카미노.</p>
+<p>모든 사진은 휴대폰으로 찍었고, 사람이나 사물을 지우거나 없던 것을 채우는 편집은 <span class="nw">하지 않았습니다.</span></p>
+<p>포토 명상집 《한 뼘의 카미노》 출간 소식은 곧 이곳에서 알려 드립니다.</p>
+<p>포토 명상집 《한 뼘의 카미노》의 III편입니다. 본편과 앞의 책들에 쓰지 않은 사진만 골랐습니다.</p>
+<p>배경 음악은 이 전시를 위해 만든 곡입니다.</p>
+<p class="small">© 다미아노 · 《한 뼘의 카미노 III》. 이 전시의 사진과 글은 저작권법의 보호를 받습니다. 허락 없이 복제·배포·상업적으로 이용할 수 없습니다.</p></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.25});
+document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+const bar=document.getElementById('bar'),nav=document.getElementById('nav'),links=[...nav.querySelectorAll('a:not([lang])')];
+const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+let rq=0;addEventListener('scroll',()=>{if(rq)return;rq=requestAnimationFrame(upd)},{passive:true});let tops=[],dk=[],maxS=1;function meas(){const y=scrollY;tops=secs.map(s=>s.getBoundingClientRect().top+y);dk=[...document.querySelectorAll('section.room,footer')].map(e=>{const r=e.getBoundingClientRect();return [r.top+y,r.bottom+y]});maxS=Math.max(1,document.documentElement.scrollHeight-innerHeight)}meas();addEventListener('resize',meas);addEventListener('load',meas);function upd(){rq=0;const h=document.documentElement;bar.style.transform='scaleX('+(scrollY/maxS)+')';
+nav.classList.toggle('hide',scrollY<innerHeight*.6);const ny=scrollY+24;nav.classList.toggle('dark',dk.some(r=>ny>=r[0]&&ny<r[1]));
+let k=-1;const y=scrollY+innerHeight*.5;tops.forEach((t,i)=>{if(t<y)k=i});links.forEach((a,i)=>a.classList.toggle('on',i===k));}
+const au=document.getElementById('bgm'),sb=document.getElementById('snd'),lb=sb.querySelector('.lb');let on=false,tm=null;
+function ramp(to,ms,done){clearInterval(tm);const st=au.volume,t0=performance.now();tm=setInterval(()=>{const k=Math.min(1,(performance.now()-t0)/ms);au.volume=st+(to-st)*k;if(k>=1){clearInterval(tm);done&&done()}},40)}
+function play(){au.volume=0;au.play().then(()=>{on=true;lb.textContent='소리 끄기';ramp(.55,3000)}).catch(()=>{})}
+function stop(){on=false;lb.textContent='소리 켜기';ramp(0,1500,()=>au.pause())}
+sb.onclick=()=>on?stop():play();
+document.getElementById('listen').onclick=()=>{if(!on)play();document.getElementById('prologue').scrollIntoView({behavior:'smooth'})};
+document.addEventListener('visibilitychange',()=>{if(!on)return;if(document.hidden)au.pause();else au.play()});
+const zv=document.createElement('div');zv.id='lb';zv.innerHTML='<img alt=""><button class="x" aria-label="닫기">×</button>';document.body.appendChild(zv);const li=zv.querySelector('img');
+function lbClose(){zv.classList.remove('on');document.documentElement.classList.remove('lbon');li.removeAttribute('src')}
+document.addEventListener('click',e=>{const ph=e.target.closest('.ph');if(!ph)return;const im=ph.querySelector('img');if(!im)return;li.alt=im.alt;li.src=im.currentSrc||im.src;
+const big=im.getAttribute('src').replace(/^img\w*\//,'imgL/');const pre=new Image();pre.onload=()=>{if(zv.classList.contains('on')&&li.dataset.k===big)li.src=big};li.dataset.k=big;pre.src=big;
+zv.classList.add('on');document.documentElement.classList.add('lbon');history.pushState({zv:1},'')});
+zv.addEventListener('click',()=>{if(history.state&&history.state.zv)history.back();else lbClose()});
+addEventListener('popstate',()=>{if(zv.classList.contains('on'))lbClose()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&zv.classList.contains('on'))zv.click()});
+document.addEventListener('contextmenu',e=>{if(e.target.closest('figure,.ph,.cover,#lb'))e.preventDefault()});document.addEventListener('dragstart',e=>{if(e.target.tagName==='IMG')e.preventDefault()});
+</script></body></html>

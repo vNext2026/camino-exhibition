@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><script>(function(){var d=document.documentElement,w=-1,h=-1,moved=false;function s(){var W=innerWidth,H=innerHeight;if(H<200)return;if(W!==w||(!moved&&H!==h)){w=W;h=H;d.style.setProperty('--vh',(H/100)+'px')}}s();addEventListener('resize',s);addEventListener('scroll',function(){if(scrollY>40)moved=true},{passive:true});document.addEventListener('DOMContentLoaded',s);addEventListener('load',s);addEventListener('pageshow',s);[100,300,700,1500].forEach(function(t){setTimeout(s,t)});addEventListener('orientationchange',function(){w=-1;setTimeout(s,300)})})()</script><meta name="author" content="Damiano"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Damiano and Dominica’s pilgrimage, remembered and recorded by Damiano — portrait photo-poems (working title). A first pilgrimage in summer and a second in autumn, Camino Francés 800 km.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://vnext2026.github.io/camino-exhibition/donghaeng/en.html"><meta property="og:site_name" content="A Span Together"><meta property="og:title" content="A Span Together"><meta property="og:description" content="Damiano and Dominica’s pilgrimage, remembered and recorded by Damiano — portrait photo-poems (working title). A first pilgrimage in summer and a second in autumn, Camino Francés 800 km.">
+<meta property="og:image" content="https://vnext2026.github.io/camino-exhibition/donghaeng/og2.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="A Span Together"><meta name="twitter:description" content="Damiano and Dominica’s pilgrimage, remembered and recorded by Damiano — portrait photo-poems (working title). A first pilgrimage in summer and a second in autumn, Camino Francés 800 km."><meta name="twitter:image" content="https://vnext2026.github.io/camino-exhibition/donghaeng/og2.jpg">
+<title>A Span Together</title>
+<style>
+@font-face{font-family:"GowunBatang";src:url(fonts/gowun_v2.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Pretendard";src:url(fonts/pret_v2.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"EBGaramond";src:url(fonts/ebg.woff2) format("woff2");font-weight:400 600;font-display:swap}
+@font-face{font-family:"EBGaramond";src:url(fonts/ebg-i.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+:root{--bg:#f4efe6;--ink:#2b2621;--mute:#8a7f72;--dark:#1d1a17;--line:#d9cfc0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"EBGaramond","Iowan Old Style",Palatino,Georgia,serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;gap:1.4rem;justify-content:center;padding:.9rem 1rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:.78rem;letter-spacing:.04em;background:linear-gradient(var(--bg) 60%,transparent);transition:opacity .4s}
+nav a{color:var(--mute);text-decoration:none} nav a.on{color:var(--ink)}
+nav.hide{opacity:0;pointer-events:none}
+#bar{position:fixed;top:0;left:0;height:2px;background:#b0742f;width:0;z-index:11}
+.cover{height:calc(var(--vh,1vh)*100);position:relative;display:flex;align-items:flex-end;justify-content:center;color:#fff;text-align:center;overflow:hidden}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.62)}
+.cover .t{position:relative;padding-bottom:calc(var(--vh,1vh)*16)}
+.cover h1{font-size:clamp(2.2rem,6vw,4.2rem);font-weight:400;letter-spacing:.03em}
+.cover .sub{margin-top:.8rem;font-size:clamp(.95rem,2vw,1.15rem);letter-spacing:.05em;opacity:.9;font-style:italic}
+.cover .yrs{margin-top:2.4rem;font-size:.8rem;letter-spacing:.18em;opacity:.75}
+.cover .hint{position:absolute;bottom:calc(var(--vh,1vh)*3);left:0;right:0;font-size:.75rem;letter-spacing:.18em;opacity:.7;animation:b 2.4s infinite}
+@keyframes b{50%{transform:translateY(6px)}}
+.room{min-height:calc(var(--vh,1vh)*100);display:flex;align-items:center;justify-content:center;text-align:center;padding:calc(var(--vh,1vh)*12) 8vw;background:var(--dark);color:#efe7da}
+.room .room-no{font-size:.8rem;letter-spacing:.2em;color:#b9a98f;margin-bottom:1.2rem}
+.room h2{font-size:clamp(1.7rem,4vw,2.7rem);font-weight:400;letter-spacing:.01em;margin-bottom:2rem;text-wrap:balance}
+.room-text{max-width:34rem;margin:0 auto;font-size:clamp(1.08rem,1.9vw,1.24rem);color:#d8cdbb;line-height:1.65;text-wrap:pretty}
+.work{min-height:calc(var(--vh,1vh)*100);display:flex;align-items:center;justify-content:center;padding:calc(var(--vh,1vh)*10) 5vw}
+figure{text-align:center}
+.work img{display:block;margin:0 auto;max-width:min(92vw,1400px);max-height:calc(var(--vh,1vh)*78);width:auto;height:auto;box-shadow:0 18px 40px -22px rgba(0,0,0,.45)}
+.verse{margin-top:1.6rem;font-size:clamp(1.15rem,2vw,1.38rem);line-height:1.45}
+.meta{margin-top:1.1rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:min(.74rem,3.05vw);letter-spacing:0;color:var(--mute)}
+.meta .ttl{color:var(--ink)}
+
+.ph{display:table;margin:0 auto}
+.ph .ex{display:table-caption;caption-side:bottom;text-align:right;padding-top:.35rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:min(.56rem,2.4vw);letter-spacing:0;color:var(--mute);opacity:.6;line-height:1.4;white-space:nowrap}
+.ph .ex .sep{opacity:.6}
+.pair>div{width:100%;text-align:center}
+.pair-ttl{font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:.8rem;letter-spacing:.12em;color:var(--mute);margin-bottom:2rem}
+.pair-row{display:flex;gap:2.5vw;justify-content:center;align-items:flex-end}
+.pair-row figure{flex:0 1 auto}
+.pair img{max-width:44vw;max-height:calc(var(--vh,1vh)*66)}
+.tag{margin-top:.9rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:min(.7rem,3.1vw);letter-spacing:0;color:var(--mute)}
+.fade{opacity:0;transform:translateY(24px);transition:opacity 1.4s ease,transform 1.4s ease}
+.fade.in{opacity:1;transform:none}
+footer{padding:calc(var(--vh,1vh)*16) 8vw calc(var(--vh,1vh)*10);text-align:center;background:var(--dark);color:#bfb3a1;font-size:.85rem;line-height:2}
+footer .end{font-size:1.4rem;color:#efe7da;letter-spacing:.02em;margin-bottom:2.5rem}
+footer .small{margin-top:2.5rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:.72rem;color:#8d8272}
+@media (max-width:720px){.pair-row{flex-direction:column;align-items:center;gap:2.2rem}.pair img{max-width:90vw;max-height:calc(var(--vh,1vh)*52)}nav{gap:.9rem;font-size:.7rem}}
+#snd{position:fixed;right:1.2rem;bottom:1.2rem;z-index:12;border:1px solid rgba(120,110,95,.45);background:rgba(244,239,230,.85);backdrop-filter:blur(6px);color:var(--ink);border-radius:999px;padding:.55rem 1rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:.78rem;letter-spacing:.03em;cursor:pointer}
+#snd .ic{display:inline-block;width:.9em;margin-right:.35em}
+.cover .listen{margin-top:2rem;display:inline-block;border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:.5rem 1.3rem;font-size:.85rem;letter-spacing:.08em;color:#fff;background:transparent;cursor:pointer;font-family:inherit}
+
+body{word-break:keep-all;overflow-wrap:break-word;-webkit-hyphens:none;hyphens:none}
+h1,h2,.sub,.yrs,.verse,.pair-ttl,.end{text-wrap:balance}
+.room-text,footer p{text-wrap:pretty}
+.nw{white-space:nowrap}
+.sep{font-style:normal}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media (max-width:360px){nav{gap:.6rem;font-size:.64rem}}
+.ph .ex{max-width:100%}
+/* v19 panel */
+:root{--wall:#e6dfd2;--paper:#fbf8f2;--pd:clamp(14px,3vw,40px)}
+.work{background:var(--wall);padding:calc(var(--vh,1vh)*8) 3vw;min-height:calc(var(--vh,1vh)*100)}
+.panel{background:var(--paper);width:fit-content;max-width:96vw;margin:0 auto;padding:var(--pd) var(--pd) calc(var(--pd)*.9);border:1px solid #ddd3c3;box-shadow:0 1px 2px rgba(60,40,20,.06),0 30px 60px -36px rgba(60,40,20,.5)}
+.phd{display:flex;justify-content:space-between;gap:1rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:min(.62rem,2.7vw);letter-spacing:.12em;color:var(--mute);margin-bottom:calc(var(--pd)*.55);white-space:nowrap}
+.panel figure{text-align:center}
+.work .panel img{max-width:min(calc(96vw - 2*var(--pd) - 2px),1000px);max-height:min(calc(var(--vh,1vh)*58),calc(calc(var(--vh,1vh)*100) - 25rem));box-shadow:none}
+.txt{width:0;min-width:100%;text-align:center}
+.panel .verse{margin:clamp(1.4rem,calc(var(--vh,1vh)*3.5),2.4rem) auto 0;max-width:30em}
+.panel .verse::before{content:"";display:block;width:1.8rem;height:1px;background:#c8b9a2;margin:0 auto 1.2rem}
+.sig{margin-top:clamp(1.2rem,calc(var(--vh,1vh)*3.5),2.2rem);text-align:right}
+.sn{display:inline-flex;align-items:center;gap:.5rem}
+.sig .ttl{font-size:clamp(.95rem,1.7vw,1.08rem);letter-spacing:.03em;color:var(--ink)}
+.seal{display:inline-grid;place-items:center;width:1.3rem;height:1.3rem;border:1.5px solid #a3412f;color:#a3412f;font-family:"GowunBatang",serif;font-size:.72rem;line-height:1;border-radius:2px;transform:rotate(-4deg);opacity:.82}
+.panel .meta{margin-top:.25rem;font-size:min(.66rem,2.9vw);letter-spacing:0;text-align:right}
+.pair .panel .pair-row{display:flex;gap:calc(var(--pd)*.6);align-items:flex-end}
+.work.pair .panel img{max-width:min(calc(46vw - 2*var(--pd)),640px);max-height:min(calc(var(--vh,1vh)*50),calc(calc(var(--vh,1vh)*100) - 25rem))}
+.panel .tag{margin-top:.55rem;text-align:left;font-size:min(.66rem,2.9vw);letter-spacing:0}
+.panel .tag b{font-weight:400;color:var(--ink);margin-right:.35rem}
+.pair-ttl{display:none}
+@media (max-width:720px){.work{padding:calc(var(--vh,1vh)*6) 2vw}.pair .panel .pair-row{flex-direction:column;align-items:center;gap:1.4rem}.work.pair .panel img{max-width:calc(96vw - 2*var(--pd) - 2px);max-height:calc(var(--vh,1vh)*46)}}
+
+/* v21 composed page (no panel frame) */
+.work{background:var(--bg);padding:calc(var(--vh,1vh)*7) 5vw;min-height:calc(var(--vh,1vh)*100);min-height:calc(var(--vh,1vh)*100)}
+.panel{background:none;border:0;box-shadow:none;padding:0;max-width:96vw}
+.work .panel img{max-width:min(90vw,1100px);max-height:min(calc(var(--vh,1vh)*58),calc(calc(var(--vh,1vh)*100) - 23rem));box-shadow:0 22px 44px -30px rgba(40,30,20,.55)}
+.work.pair .panel img{max-width:min(44vw,640px);max-height:min(calc(var(--vh,1vh)*54),calc(calc(var(--vh,1vh)*100) - 22rem))}
+.panel .verse{margin:clamp(1.8rem,calc(var(--vh,1vh)*5),2.8rem) auto 0}
+.panel .verse::before{width:1.4rem;margin:0 auto 1.3rem;background:#cdbfa9}
+.panel .meta{margin-top:clamp(1.1rem,calc(var(--vh,1vh)*3),1.7rem);text-align:center;font-size:min(.78rem,3.05vw)}
+.panel .meta .ttl{color:var(--ink)}
+.panel .tag{text-align:center}
+@media (max-width:720px){.work{padding:calc(var(--vh,1vh)*6) 4vw}.work .panel img{max-width:92vw}.work.pair .panel img{max-width:92vw;max-height:calc(var(--vh,1vh)*40)}}
+
+/* v23 calm scroll: works never move or fade; room titles only a soft opacity fade */
+.work .fade{opacity:1;transform:none;transition:none}
+.room .fade{transform:none;transition:opacity .9s ease}
+html{scroll-behavior:auto}
+
+/* v24 save deterrent */
+img{-webkit-touch-callout:none;-webkit-user-drag:none;user-select:none;-webkit-user-select:none;pointer-events:none}
+
+/* v25 adaptive sizing for wide screens */
+@media (min-width:900px){
+ .work.ls .panel img{max-width:min(84vw,1600px);max-height:min(calc(var(--vh,1vh)*76),calc(calc(var(--vh,1vh)*100) - 15rem))}
+ .work.pair .panel img{max-width:min(45vw,900px);max-height:min(calc(var(--vh,1vh)*70),calc(calc(var(--vh,1vh)*100) - 17rem))}
+}
+@media (min-width:900px){
+ .work.pt .panel img{max-width:84vw;max-height:min(calc(var(--vh,1vh)*80),calc(calc(var(--vh,1vh)*100) - 8rem))}
+}
+
+/* v26 fluid type on wide screens: text grows with the photos */
+@media (min-width:900px){
+ .panel .verse{font-size:clamp(1.32rem,0.65rem + 1.05vw,1.85rem);line-height:1.6}
+ .panel .meta,.panel .tag{font-size:clamp(.8rem,0.3rem + 0.55vw,1rem)}
+ .ph .ex{font-size:clamp(.58rem,0.25rem + 0.4vw,.75rem)}
+ nav{font-size:clamp(.78rem,0.4rem + 0.4vw,.95rem)}
+ .room .room-no{font-size:clamp(.8rem,0.5rem + 0.35vw,1rem)}
+ .room h2{font-size:clamp(1.7rem,1rem + 2vw,3.4rem)}
+ .room-text{font-size:clamp(1.12rem,0.6rem + 0.9vw,1.55rem);max-width:min(44rem,60vw)}
+ footer{font-size:clamp(.85rem,0.55rem + 0.35vw,1.05rem)}
+ #snd{font-size:clamp(.78rem,0.45rem + 0.3vw,.92rem)}
+ .work.ls .panel img{max-height:min(calc(var(--vh,1vh)*76),calc(calc(var(--vh,1vh)*100) - 17rem))}
+}
+/* v33: 사진이 늦게 불러와져도 자리가 미리 잡히도록 — 크기 규칙은 v25–v27과 같음 */
+.ph img{--mw:min(90vw,1100px);--mh:min(calc(var(--vh,1vh)*58),calc(calc(var(--vh,1vh)*100) - 23rem))}
+.work.pair .ph img{--mw:min(44vw,640px);--mh:min(calc(var(--vh,1vh)*54),calc(calc(var(--vh,1vh)*100) - 22rem))}
+@media (max-width:720px){.ph img{--mw:92vw}.work.pair .ph img{--mw:92vw;--mh:calc(var(--vh,1vh)*40)}}
+@media (min-width:900px){.work.ls .ph img{--mw:min(84vw,1600px);--mh:min(calc(var(--vh,1vh)*76),calc(calc(var(--vh,1vh)*100) - 17rem))}.work.pair .ph img{--mw:min(45vw,900px);--mh:min(calc(var(--vh,1vh)*70),calc(calc(var(--vh,1vh)*100) - 17rem))}.work.pt .ph img{--mw:84vw;--mh:min(calc(var(--vh,1vh)*80),calc(calc(var(--vh,1vh)*100) - 8rem))}}
+.work .ph img{width:min(var(--mw),calc(var(--mh) * var(--r)));height:auto;aspect-ratio:var(--r)}
+/* v34: 가로 휴대폰 — 사진이 화면 높이를 거의 채우고, 글은 그 아래 */
+@media (orientation:landscape) and (max-height:540px){
+ .work{padding:3rem 4vw 1.6rem}
+ .work .panel .ph img{--mw:88vw;--mh:calc(calc(var(--vh,1vh)*100) - 5rem);max-width:none;max-height:none}
+ .work.pair .panel .ph img{--mw:44vw;--mh:min(calc(calc(var(--vh,1vh)*100) - 5rem),29vw);max-width:none;max-height:none}
+ .work.pair .pair-row{flex-direction:row;align-items:flex-start;gap:3vw}
+ .panel .verse{font-size:1rem;line-height:1.75;margin-top:1.6rem}
+ .panel .meta,.panel .tag{font-size:.72rem}
+ .panel .meta{margin-top:.9rem}
+ .ph .ex{font-size:.52rem}
+ nav{font-size:.72rem}
+}
+/* v35: 스크롤 부담 줄이기 */
+#bar{width:100%;transform:scaleX(0);transform-origin:0 0}
+#snd{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(244,239,230,.94)}
+/* v36: 세로 휴대폰 최적화 */
+nav{transition:opacity .4s,background-color .3s}
+nav.dark{background:linear-gradient(var(--dark) 60%,transparent)}
+nav.dark a{color:#8f8576}nav.dark a.on{color:#efe7da}
+@media (max-width:720px){
+ .work.pair .ph img{--mh:calc((calc(var(--vh,1vh)*100) - 21rem) / 2)}
+ .work.pair .panel .pair-row{gap:1rem}
+ .work.pair .panel .tag{margin-top:.35rem}
+ .work{padding:4.2rem 4vw 4.5rem}
+ #snd{right:.8rem;bottom:.8rem;padding:.5rem .62rem;letter-spacing:0;background:rgba(244,239,230,.9)}
+ #snd .lb{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ #snd .ic{margin:0;width:1em;text-align:center}
+ .cover h1{letter-spacing:.06em}
+ .cover .sub{letter-spacing:.08em}
+ .cover .yrs{letter-spacing:.12em}
+}
+/* v37: 크게 보기 */
+.ph{cursor:zoom-in}
+#lb{position:fixed;inset:0;z-index:50;background:#0e0c0b;display:none;align-items:center;justify-content:center;cursor:zoom-out}
+#lb.on{display:flex}
+#lb img{display:block;max-width:100vw;max-height:calc(var(--vh,1vh)*100);max-height:calc(var(--vh,1vh)*100);width:auto;height:auto}
+#lb .x{position:absolute;top:max(.5rem,env(safe-area-inset-top));right:.7rem;background:none;border:0;color:#efe7da;opacity:.75;font:300 1.9rem/1 "Pretendard",-apple-system,sans-serif;padding:.4rem .6rem;cursor:pointer}
+html.lbon,html.lbon body{overflow:hidden}
+.cover .by{margin-top:1.3rem;font-size:clamp(.82rem,1.6vw,1rem);letter-spacing:.04em;opacity:.88}
+.cover .by+.yrs{margin-top:1.6rem}
+.cover .by{text-wrap:balance;max-width:min(30rem,90vw);margin-left:auto;margin-right:auto}
+.nw{white-space:nowrap}
+.panel .verse,.room-text{text-wrap:balance}
+
+/* v43: 크게 보기는 실제 보이는 높이에 맞춤 */
+#lb img{max-height:100dvh}
+@media (max-width:720px) and (orientation:portrait){.panel .verse{font-size:calc(4.1vw / var(--tz,1));line-height:1.72}.panel .meta,.panel .tag{font-size:calc(3.05vw / var(--tz,1))}.ph .ex{font-size:calc(2.3vw / var(--tz,1))}.room-text{font-size:calc(3.95vw / var(--tz,1))}}
+nav a{white-space:nowrap}
+</style><script>(function(){function sp(f){var p=document.querySelector('.panel .verse')||document.body,t=document.createElement('span');t.style.cssText='position:absolute;visibility:hidden;left:-999px;top:0;line-height:1;font-family:serif;white-space:nowrap;font-size:'+f;t.textContent='M';p.appendChild(t);var h=t.getBoundingClientRect().height;t.remove();return h}function m(){if(!document.body)return;var d=document.documentElement,r1=sp('100px')/100,r2=sp('medium')/16/r1;if(!(r1>0.5&&r1<4))r1=1;if(!(r2>0.5&&r2<4))r2=1;if(r1>1.03)d.style.setProperty('--tz',r1.toFixed(3));else d.style.removeProperty('--tz');if(r1*r2>1.03||r1*r2<0.97)d.style.fontSize=(100/(r1*r2)).toFixed(2)+'%';else d.style.fontSize=''}if(document.body)m();document.addEventListener('DOMContentLoaded',m);addEventListener('load',m);[300,1000,2500,5000].forEach(function(x){setTimeout(m,x)});addEventListener('resize',m);document.addEventListener('visibilitychange',function(){if(!document.hidden)m()})})()</script></head><body>
+<div id="bar"></div><audio id="bgm" src="audio/bgm_donghaeng_v7.m4a" loop preload="auto"></audio><button id="snd" aria-label="Background music"><span class="ic">♪</span><span class="lb">Sound on</span></button>
+<nav id="nav" class="hide"><a href="#prologue">Span</a><a href="#room1">Alone</a><a href="#room2">Ahead</a><a href="#room3">Beside</a><a href="#room4">Again</a><a href="#epilogue">Zero</a><a href="index.html" lang="ko" onclick="try{localStorage.setItem('hb_lang','ko')}catch(e){}">한국어</a></nav>
+<header class="cover"><img decoding="async" fetchpriority="high" srcset="imgm2/cover.jpg 1200w, img2/cover.jpg 2200w" sizes="100vw" width="2200" height="1467" src="img2/cover.jpg" alt=""><div class="t"><p class="yrs">Working title</p><h1>A Span Together</h1><p class="by">Damiano and Dominica’s pilgrimage, remembered and recorded <span class="nw">by Damiano</span></p><p class="yrs">A first walk in summer · a second in autumn · Camino Francés, 800 km</p><button class="listen" id="listen">♪ View with sound</button></div><p class="hint">Scroll slowly</p></header>
+<section class="room" id="prologue"><div class="fade"><p class="room-no">Prologue</p><h2>A Span of Shadow</h2><p class="room-text">The first pilgrimage I walked alone. On the second, someone was always a hand’s span ahead. This exhibition records how the distance between two people <span class="nw">grew smaller.</span></p></div></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm2/009.jpg 1200w, img2/009.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img2/009.jpg" alt="Against the Light" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">95mm(3.7×) ƒ2.2 1/30303 ISO32</span> <i class="sep">·</i> <span class="nw">08:41</span> <i class="sep">·</i> <span class="nw">701m</span></span></div></figure>
+<div class="txt"><p class="verse">Walking into <span class="nw">the sun,</span><br>my shadow always stayed <span class="nw">behind me.</span></p>
+<p class="meta"><span class="nw ttl">Against the Light</span><i class="sep"> · </i><span class="nw">Pyrenees</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm2/225.jpg 1200w, img2/225.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img2/225.jpg" alt="The Shadow That Follows" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">14mm(0.5×) ƒ2.2 1/3717 ISO40</span> <i class="sep">·</i> <span class="nw">10:29</span> <i class="sep">·</i> <span class="nw">531m</span></span></div></figure>
+<div class="txt"><p class="verse">She <span class="nw">walks ahead;</span><br>my shadow reaches her before <span class="nw">I do.</span></p>
+<p class="meta"><span class="nw ttl">The Shadow That Follows</span><i class="sep"> · </i><span class="nw">Villamayor de Monjardín</span></p></div></article></section>
+<section class="room" id="room1"><div class="fade"><p class="room-no">Room 1</p><h2>A Summer Alone</h2><p class="room-text">On my first pilgrimage, in summer, I walked alone. The only ones who spoke to me were my shadow, the stones by the road, and a pilgrim made <span class="nw">of bronze.</span></p></div></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm2/025.jpg 1200w, img2/025.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img2/025.jpg" alt="A Shadow Waving" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">14mm(0.5×) ƒ2.4 1/2519 ISO25</span> <i class="sep">·</i> <span class="nw">09:56</span> <i class="sep">·</i> <span class="nw">498m</span></span></div></figure>
+<div class="txt"><p class="verse">A morning with no one <span class="nw">to greet;</span><br>my shadow raised its <span class="nw">hand first.</span></p>
+<p class="meta"><span class="nw ttl">A Shadow Waving</span><i class="sep"> · </i><span class="nw">Villava</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm2/084.jpg 1200w, img2/084.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img2/084.jpg" alt="Morning on the Bridge" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">32mm(1.2×) ƒ1.6 1/2247 ISO32</span> <i class="sep">·</i> <span class="nw">08:26</span> <i class="sep">·</i> <span class="nw">821m</span></span></div></figure>
+<div class="txt"><p class="verse">On the old <span class="nw">stone bridge</span><br>the morning laid my height <span class="nw">down long.</span></p>
+<p class="meta"><span class="nw ttl">Morning on the Bridge</span><i class="sep"> · </i><span class="nw">Hospital de Órbigo</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm2/104.jpg 1200w, img2/104.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img2/104.jpg" alt="Evening Below the Castle" loading="lazy"><span class="ex"><span class="nw">realme RMX3511</span> <i class="sep">·</i> <span class="nw">ƒ2.0 1/947</span> <i class="sep">·</i> <span class="nw">19:40</span> <i class="sep">·</i> <span class="nw">597m</span></span></div></figure>
+<div class="txt"><p class="verse">The face that had walked <span class="nw">all day</span><br>was lighter than <span class="nw">I thought.</span></p>
+<p class="meta"><span class="nw ttl">Evening Below the Castle</span><i class="sep"> · </i><span class="nw">Ponferrada</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm2/116.jpg 1200w, img2/116.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img2/116.jpg" alt="The Bronze Pilgrim" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">23mm(front) ƒ2.2 1/294 ISO25</span> <i class="sep">·</i> <span class="nw">08:25</span> <i class="sep">·</i> <span class="nw">1,274m</span></span></div></figure>
+<div class="txt"><p class="verse">To the bronze pilgrim braced against <span class="nw">the wind</span><br>I asked, for the first time, <span class="nw">for company.</span></p>
+<p class="meta"><span class="nw ttl">The Bronze Pilgrim</span><i class="sep"> · </i><span class="nw">Alto de San Roque</span></p></div></article></section>
+<section class="room" id="room2"><div class="fade"><p class="room-no">Room 2</p><h2>A Span Ahead</h2><p class="room-text">On the second pilgrimage, two of us stood on the same road. She was usually a span ahead, and I walked watching <span class="nw">her back.</span></p></div></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm2/194.jpg 1200w, img2/194.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img2/194.jpg" alt="Into the Light" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">129mm(5.4×) ƒ2.8 1/1577 ISO50</span> <i class="sep">·</i> <span class="nw">11:58</span> <i class="sep">·</i> <span class="nw">780m</span></span></div></figure>
+<div class="txt"><p class="verse">Into where the light <span class="nw">poured down</span><br>she <span class="nw">went first.</span></p>
+<p class="meta"><span class="nw ttl">Into the Light</span><i class="sep"> · </i><span class="nw">Orisson</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm2/211.jpg 1200w, img2/211.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img2/211.jpg" alt="A Small Back" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">30mm(1.2×) ƒ1.8 1/4950 ISO80</span> <i class="sep">·</i> <span class="nw">09:52</span> <i class="sep">·</i> <span class="nw">444m</span></span></div></figure>
+<div class="txt"><p class="verse">A <span class="nw">small back,</span><br>yet it held the whole direction of <span class="nw">the road.</span></p>
+<p class="meta"><span class="nw ttl">A Small Back</span><i class="sep"> · </i><span class="nw">Cizur Menor</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm2/235.jpg 1200w, img2/235.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img2/235.jpg" alt="As Far as That Tree" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">75mm(3.1×) ƒ1.8 1/9009 ISO64</span> <i class="sep">·</i> <span class="nw">14:21</span> <i class="sep">·</i> <span class="nw">545m</span></span></div></figure>
+<div class="txt"><p class="verse">“Just to that tree,” I <span class="nw">would say,</span><br>and she was already <span class="nw">beside it.</span></p>
+<p class="meta"><span class="nw ttl">As Far as That Tree</span><i class="sep"> · </i><span class="nw">Nájera</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm2/265.jpg 1200w, img2/265.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img2/265.jpg" alt="A Dot on the Plain" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">120mm(5×) ƒ2.8 1/188 ISO50</span> <i class="sep">·</i> <span class="nw">08:48</span> <i class="sep">·</i> <span class="nw">811m</span></span></div></figure>
+<div class="txt"><p class="verse">On the meseta <span class="nw">a person</span><br>grows smaller than <span class="nw">the horizon.</span></p>
+<p class="meta"><span class="nw ttl">A Dot on the Plain</span><i class="sep"> · </i><span class="nw">Boadilla del Camino</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm2/316.jpg 1200w, img2/316.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img2/316.jpg" alt="Downhill" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">24mm(1×) ƒ1.8 1/4950 ISO80</span> <i class="sep">·</i> <span class="nw">13:24</span> <i class="sep">·</i> <span class="nw">1,413m</span></span></div></figure>
+<div class="txt"><p class="verse">Uphill, <span class="nw">I led.</span><br>Downhill, <span class="nw">she did.</span></p>
+<p class="meta"><span class="nw ttl">Downhill</span><i class="sep"> · </i><span class="nw">El Acebo</span></p></div></article></section>
+<section class="room" id="room3"><div class="fade"><p class="room-no">Room 3</p><h2>A Span Between Shoulders</h2><p class="room-text">Standing side by side, the distance shrinks to a span between shoulders. By the waymarks and under the evening sky, we kept checking the place <span class="nw">beside us.</span></p></div></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm2/221.jpg 1200w, img2/221.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img2/221.jpg" alt="Pink Dawn" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">23mm(front) ƒ1.9 1/60 ISO125</span> <i class="sep">·</i> <span class="nw">07:51</span> <i class="sep">·</i> <span class="nw">599m</span></span></div></figure>
+<div class="txt"><p class="verse">Before the <span class="nw">pink dawn</span><br>our faces were still <span class="nw">half asleep.</span></p>
+<p class="meta"><span class="nw ttl">Pink Dawn</span><i class="sep"> · </i><span class="nw">Azqueta</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm2/264.jpg 1200w, img2/264.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img2/264.jpg" alt="The Boundary Stone" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">36mm(1.5×) ƒ1.8 1/510 ISO80</span> <i class="sep">·</i> <span class="nw">10:51</span> <i class="sep">·</i> <span class="nw">771m</span></span></div></figure>
+<div class="txt"><p class="verse">We stood with a stone <span class="nw">between us.</span><br>One step, and we are on the <span class="nw">same side.</span></p>
+<p class="meta"><span class="nw ttl">The Boundary Stone</span><i class="sep"> · </i><span class="nw">Itero de la Vega</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm2/288.jpg 1200w, img2/288.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img2/288.jpg" alt="Resting by the Mural" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">24mm(1×) ƒ1.8 1/2174 ISO80</span> <i class="sep">·</i> <span class="nw">13:10</span> <i class="sep">·</i> <span class="nw">818m</span></span></div></figure>
+<div class="txt"><p class="verse">The old woman in the mural <span class="nw">kept knitting;</span><br>we rested <span class="nw">our legs.</span></p>
+<p class="meta"><span class="nw ttl">Resting by the Mural</span><i class="sep"> · </i><span class="nw">Reliegos</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm2/334.jpg 1200w, img2/334.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img2/334.jpg" alt="The Mountains Behind" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">23mm(front) ƒ1.9 1/782 ISO25</span> <i class="sep">·</i> <span class="nw">16:27</span> <i class="sep">·</i> <span class="nw">1,298m</span></span></div></figure>
+<div class="txt"><p class="verse">The mountains we <span class="nw">had crossed</span><br>lay quietly folded <span class="nw">behind us.</span></p>
+<p class="meta"><span class="nw ttl">The Mountains Behind</span><i class="sep"> · </i><span class="nw">O Cebreiro</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm2/342.jpg 1200w, img2/342.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img2/342.jpg" alt="100 Kilometres" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">37mm(1.5×) ƒ1.8 1/1366 ISO80</span> <i class="sep">·</i> <span class="nw">12:10</span> <i class="sep">·</i> <span class="nw">640m</span></span></div></figure>
+<div class="txt"><p class="verse">From here, the road left is <span class="nw">two digits.</span><br>We sat on that <span class="nw">stone together.</span></p>
+<p class="meta"><span class="nw ttl">100 Kilometres</span><i class="sep"> · </i><span class="nw">A Brea</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm2/345.jpg 1200w, img2/345.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img2/345.jpg" alt="Red Evening" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">24mm(1×) ƒ1.8 1/50 ISO250</span> <i class="sep">·</i> <span class="nw">19:45</span> <i class="sep">·</i> <span class="nw">565m</span></span></div></figure>
+<div class="txt"><p class="verse">While the sky <span class="nw">burned red</span><br>we stood a span apart, facing the <span class="nw">same way.</span></p>
+<p class="meta"><span class="nw ttl">Red Evening</span><i class="sep"> · </i><span class="nw">Palas de Rei</span></p></div></article></section>
+<section class="room" id="room4"><div class="fade"><p class="room-no">Room 4</p><h2>The Same Place, Again</h2><p class="room-text">On two pilgrimages, I stood in the same places. The landscape had hardly changed. What changed was the number of people in <span class="nw">the picture.</span></p></div></section>
+<section class="work pair"><article class="panel fade"><div class="pair-row">
+<figure><div class="ph"><img decoding="async" srcset="imgm2/005.jpg 1200w, img2/005.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img2/005.jpg" alt="At the Gate then" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">26mm(1×) ƒ1.6 1/978 ISO32</span> <i class="sep">·</i> <span class="nw">19:32</span> <i class="sep">·</i> <span class="nw">157m</span></span></div><p class="tag"><b>Then</b> <span class="nw">Saint-Jean-Pied-de-Port</span></p></figure>
+<figure><div class="ph"><img decoding="async" srcset="imgm2/182.jpg 1200w, img2/182.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img2/182.jpg" alt="At the Gate now" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">14mm(0.5×) ƒ2.2 1/99 ISO200</span> <i class="sep">·</i> <span class="nw">08:27</span> <i class="sep">·</i> <span class="nw">164m</span></span></div><p class="tag"><b>Now</b> <span class="nw">Saint-Jean-Pied-de-Port</span></p></figure></div>
+<div class="txt"><p class="verse">That year I stood at the <span class="nw">gate alone.</span><br>This time, there is <span class="nw">one more.</span></p>
+<p class="meta"><span class="nw ttl">At the Gate</span></p></div></article></section>
+<section class="work pair"><article class="panel fade"><div class="pair-row">
+<figure><div class="ph"><img decoding="async" srcset="imgm2/042.jpg 1200w, img2/042.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img2/042.jpg" alt="The Same Morning Road then" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">36mm(1.4×) ƒ1.6 1/1370 ISO32</span> <i class="sep">·</i> <span class="nw">07:34</span> <i class="sep">·</i> <span class="nw">468m</span></span></div><p class="tag"><b>Then</b> <span class="nw">Los Arcos</span></p></figure>
+<figure><div class="ph"><img decoding="async" srcset="imgm2/229.jpg 1200w, img2/229.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img2/229.jpg" alt="The Same Morning Road now" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">21mm(0.9×) ƒ2.2 1/423 ISO40</span> <i class="sep">·</i> <span class="nw">08:15</span> <i class="sep">·</i> <span class="nw">482m</span></span></div><p class="tag"><b>Now</b> <span class="nw">Los Arcos</span></p></figure></div>
+<div class="txt"><p class="verse">Then, only my shadow lay on <span class="nw">this road.</span><br>Today she comes, the sun at <span class="nw">her back.</span></p>
+<p class="meta"><span class="nw ttl">The Same Morning Road</span></p></div></article></section>
+<section class="work pair"><article class="panel fade"><div class="pair-row">
+<figure><div class="ph"><img decoding="async" srcset="imgm2/153.jpg 1200w, img2/153.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img2/153.jpg" alt="The Hill of Joy then" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">53mm(2×) ƒ1.6 1/45455 ISO40</span> <i class="sep">·</i> <span class="nw">09:49</span> <i class="sep">·</i> <span class="nw">377m</span></span></div><p class="tag"><b>Then</b> <span class="nw">Monte do Gozo</span></p></figure>
+<figure><div class="ph"><img decoding="async" srcset="imgm2/351.jpg 1200w, img2/351.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img2/351.jpg" alt="The Hill of Joy now" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">24mm(1×) ƒ1.8 1/3257 ISO100</span> <i class="sep">·</i> <span class="nw">ProRAW</span> <i class="sep">·</i> <span class="nw">12:52</span> <i class="sep">·</i> <span class="nw">378m</span></span></div><p class="tag"><b>Now</b> <span class="nw">Monte do Gozo</span></p></figure></div>
+<div class="txt"><p class="verse">Then I watched two people on the hill for a <span class="nw">long time.</span><br>This time, we <span class="nw">stood there.</span></p>
+<p class="meta"><span class="nw ttl">The Hill of Joy</span></p></div></article></section>
+<section class="work pair"><article class="panel fade"><div class="pair-row">
+<figure><div class="ph"><img decoding="async" srcset="imgm2/172.jpg 1200w, img2/172.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img2/172.jpg" alt="Land’s End then" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">23mm(front) ƒ2.2 1/1923 ISO25</span> <i class="sep">·</i> <span class="nw">12:29</span> <i class="sep">·</i> <span class="nw">134m</span></span></div><p class="tag"><b>Then</b> <span class="nw">Fisterra</span></p></figure>
+<figure><div class="ph"><img decoding="async" srcset="imgm2/382.jpg 1200w, img2/382.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img2/382.jpg" alt="Land’s End now" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">24mm(1×) ƒ1.8 1/12346 ISO80</span> <i class="sep">·</i> <span class="nw">15:20</span> <i class="sep">·</i> <span class="nw">131m</span></span></div><p class="tag"><b>Now</b> <span class="nw">Fisterra</span></p></figure></div>
+<div class="txt"><p class="verse">Then, before the sea, I photographed <span class="nw">only myself.</span><br>Now I <span class="nw">photograph her.</span></p>
+<p class="meta"><span class="nw ttl">Land’s End</span></p></div></article></section>
+<section class="room" id="epilogue"><div class="fade"><p class="room-no">Epilogue</p><h2>No Span at All</h2><p class="room-text">At the sea where the road ends, the distance between two people <span class="nw">finally disappeared.</span></p></div></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm2/359.jpg 1200w, img2/359.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img2/359.jpg" alt="The Sound of Waves" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">23mm(front) ƒ1.9 1/505 ISO25</span> <i class="sep">·</i> <span class="nw">ProRAW</span> <i class="sep">·</i> <span class="nw">16:37</span> <i class="sep">·</i> <span class="nw">9m</span></span></div></figure>
+<div class="txt"><p class="verse">The waves were too loud <span class="nw">for words,</span><br>so we leaned shoulder <span class="nw">to shoulder.</span></p>
+<p class="meta"><span class="nw ttl">The Sound of Waves</span><i class="sep"> · </i><span class="nw">Muxía</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm2/380.jpg 1200w, img2/380.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img2/380.jpg" alt="The Park on the Last Day" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">23mm(front) ƒ1.9 1/138 ISO25</span> <i class="sep">·</i> <span class="nw">17:07</span> <i class="sep">·</i> <span class="nw">251m</span></span></div></figure>
+<div class="txt"><p class="verse">We kept the cathedral at <span class="nw">a distance</span><br>and each <span class="nw">other close.</span></p>
+<p class="meta"><span class="nw ttl">The Park on the Last Day</span><i class="sep"> · </i><span class="nw">Santiago</span></p></div></article></section>
+<footer><p class="end">Buen Camino.</p>
+<p>Every photograph was taken on a phone. Nothing was removed and nothing was added <span class="nw">in editing.</span></p>
+<p>News of the photo-poem book <i>A Span Together</i> (working title) will be shared here soon.</p>
+<p>The background music was composed for <i>A Span Together</i>.</p>
+<p class="small">© Damiano · <i>A Span Together</i>. All photographs and texts in this exhibition are protected by copyright. They may not be reproduced, distributed or used commercially without permission.</p></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.25});
+document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+const bar=document.getElementById('bar'),nav=document.getElementById('nav'),links=[...nav.querySelectorAll('a:not([lang])')];
+const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+let rq=0;addEventListener('scroll',()=>{if(rq)return;rq=requestAnimationFrame(upd)},{passive:true});let tops=[],dk=[],maxS=1;function meas(){const y=scrollY;tops=secs.map(s=>s.getBoundingClientRect().top+y);dk=[...document.querySelectorAll('section.room,footer')].map(e=>{const r=e.getBoundingClientRect();return [r.top+y,r.bottom+y]});maxS=Math.max(1,document.documentElement.scrollHeight-innerHeight)}meas();addEventListener('resize',meas);addEventListener('load',meas);function upd(){rq=0;const h=document.documentElement;bar.style.transform='scaleX('+(scrollY/maxS)+')';
+nav.classList.toggle('hide',scrollY<innerHeight*.6);const ny=scrollY+24;nav.classList.toggle('dark',dk.some(r=>ny>=r[0]&&ny<r[1]));
+let k=-1;const y=scrollY+innerHeight*.5;tops.forEach((t,i)=>{if(t<y)k=i});links.forEach((a,i)=>a.classList.toggle('on',i===k));}
+const au=document.getElementById('bgm'),sb=document.getElementById('snd'),lb=sb.querySelector('.lb');let on=false,tm=null;
+function ramp(to,ms,done){clearInterval(tm);const st=au.volume,t0=performance.now();tm=setInterval(()=>{const k=Math.min(1,(performance.now()-t0)/ms);au.volume=st+(to-st)*k;if(k>=1){clearInterval(tm);done&&done()}},40)}
+function play(){au.volume=0;au.play().then(()=>{on=true;lb.textContent='Sound off';ramp(.55,3000)}).catch(()=>{})}
+function stop(){on=false;lb.textContent='Sound on';ramp(0,1500,()=>au.pause())}
+sb.onclick=()=>on?stop():play();
+document.getElementById('listen').onclick=()=>{if(!on)play();document.getElementById('prologue').scrollIntoView({behavior:'smooth'})};
+document.addEventListener('visibilitychange',()=>{if(!on)return;if(document.hidden)au.pause();else au.play()});
+const zv=document.createElement('div');zv.id='lb';zv.innerHTML='<img alt=""><button class="x" aria-label="Close">×</button>';document.body.appendChild(zv);const li=zv.querySelector('img');
+function lbClose(){zv.classList.remove('on');document.documentElement.classList.remove('lbon');li.removeAttribute('src')}
+document.addEventListener('click',e=>{const ph=e.target.closest('.ph');if(!ph)return;const im=ph.querySelector('img');if(!im)return;li.alt=im.alt;li.src=im.currentSrc||im.src;
+const big=im.getAttribute('src').replace(/^img\w*\//,'imgL2/');const pre=new Image();pre.onload=()=>{if(zv.classList.contains('on')&&li.dataset.k===big)li.src=big};li.dataset.k=big;pre.src=big;
+zv.classList.add('on');document.documentElement.classList.add('lbon');history.pushState({zv:1},'')});
+zv.addEventListener('click',()=>{if(history.state&&history.state.zv)history.back();else lbClose()});
+addEventListener('popstate',()=>{if(zv.classList.contains('on'))lbClose()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&zv.classList.contains('on'))zv.click()});
+document.addEventListener('contextmenu',e=>{if(e.target.closest('figure,.ph,.cover,#lb'))e.preventDefault()});document.addEventListener('dragstart',e=>{if(e.target.tagName==='IMG')e.preventDefault()});
+</script></body></html>

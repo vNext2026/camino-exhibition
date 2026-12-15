@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><script>(function(){var d=document.documentElement,w=-1,h=-1,moved=false;function s(){var W=innerWidth,H=innerHeight;if(H<200)return;if(W!==w||(!moved&&H!==h)){w=W;h=H;d.style.setProperty('--vh',(H/100)+'px')}}s();addEventListener('resize',s);addEventListener('scroll',function(){if(scrollY>40)moved=true},{passive:true});document.addEventListener('DOMContentLoaded',s);addEventListener('load',s);addEventListener('pageshow',s);[100,300,700,1500].forEach(function(t){setTimeout(s,t)});addEventListener('orientationchange',function(){w=-1;setTimeout(s,300)})})()</script><meta name="author" content="Damiano"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Photographs by Damiano. Seventy-eight photographs from twenty-three summer days in Europe in 2014, the year of our twenty-fifth wedding anniversary, hung in ten rooms — an online exhibition.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Silver Anniversary Journey"><meta property="og:title" content="Silver Anniversary Journey"><meta property="og:description" content="Photographs by Damiano. Seventy-eight photographs from twenty-three summer days in Europe in 2014, the year of our twenty-fifth wedding anniversary, hung in ten rooms — an online exhibition.">
+<meta property="og:url" content="https://vnext2026.github.io/camino-exhibition/eunhon/en.html"><meta property="og:image" content="https://vnext2026.github.io/camino-exhibition/eunhon/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Silver Anniversary Journey"><meta name="twitter:description" content="Photographs by Damiano. Seventy-eight photographs from twenty-three summer days in Europe in 2014, the year of our twenty-fifth wedding anniversary, hung in ten rooms — an online exhibition."><meta name="twitter:image" content="https://vnext2026.github.io/camino-exhibition/eunhon/og.jpg">
+<title>Silver Anniversary Journey</title>
+<style>
+@font-face{font-family:"GowunBatang";src:url(fonts/gowun.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Pretendard";src:url(fonts/pret.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"EBGaramond";src:url(fonts/ebg.woff2) format("woff2");font-weight:400 600;font-display:swap}
+@font-face{font-family:"EBGaramond";src:url(fonts/ebg-i.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+:root{--bg:#f4efe6;--ink:#2b2621;--mute:#8a7f72;--dark:#1d1a17;--line:#d9cfc0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"EBGaramond","Iowan Old Style",Palatino,Georgia,serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;gap:1.4rem;justify-content:center;padding:.9rem 1rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:.78rem;letter-spacing:.04em;background:linear-gradient(var(--bg) 60%,transparent);transition:opacity .4s}
+nav a{color:var(--mute);text-decoration:none} nav a.on{color:var(--ink)}
+nav.hide{opacity:0;pointer-events:none}
+#bar{position:fixed;top:0;left:0;height:2px;background:#b0742f;width:0;z-index:11}
+.cover{height:calc(var(--vh,1vh)*100);position:relative;display:flex;align-items:flex-end;justify-content:center;color:#fff;text-align:center;overflow:hidden}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.62)}
+.cover .t{position:relative;padding-bottom:calc(var(--vh,1vh)*16)}
+.cover h1{font-size:clamp(2.2rem,6vw,4.2rem);font-weight:400;letter-spacing:.03em}
+.cover .sub{margin-top:.8rem;font-size:clamp(.95rem,2vw,1.15rem);letter-spacing:.05em;opacity:.9;font-style:italic}
+.cover .yrs{margin-top:2.4rem;font-size:.8rem;letter-spacing:.18em;opacity:.75}
+.cover .hint{position:absolute;bottom:calc(var(--vh,1vh)*3);left:0;right:0;font-size:.75rem;letter-spacing:.18em;opacity:.7;animation:b 2.4s infinite}
+@keyframes b{50%{transform:translateY(6px)}}
+.room{min-height:calc(var(--vh,1vh)*100);display:flex;align-items:center;justify-content:center;text-align:center;padding:calc(var(--vh,1vh)*12) 8vw;background:var(--dark);color:#efe7da}
+.room .room-no{font-size:.8rem;letter-spacing:.2em;color:#b9a98f;margin-bottom:1.2rem}
+.room h2{font-size:clamp(1.7rem,4vw,2.7rem);font-weight:400;letter-spacing:.01em;margin-bottom:2rem;text-wrap:balance}
+.room-text{max-width:34rem;margin:0 auto;font-size:clamp(1.08rem,1.9vw,1.24rem);color:#d8cdbb;line-height:1.65;text-wrap:pretty}
+.work{min-height:calc(var(--vh,1vh)*100);display:flex;align-items:center;justify-content:center;padding:calc(var(--vh,1vh)*10) 5vw}
+figure{text-align:center}
+.work img{display:block;margin:0 auto;max-width:min(92vw,1400px);max-height:calc(var(--vh,1vh)*78);width:auto;height:auto;box-shadow:0 18px 40px -22px rgba(0,0,0,.45)}
+.verse{margin-top:1.6rem;font-size:clamp(1.15rem,2vw,1.38rem);line-height:1.45}
+.meta{margin-top:1.1rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:min(.74rem,3.05vw);letter-spacing:0;color:var(--mute)}
+.meta .ttl{color:var(--ink)}
+
+.ph{display:table;margin:0 auto}
+.ph .ex{display:table-caption;caption-side:bottom;text-align:right;padding-top:.35rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:min(.56rem,2.4vw);letter-spacing:0;color:var(--mute);opacity:.6;line-height:1.4;white-space:nowrap}
+.ph .ex .sep{opacity:.6}
+.pair>div{width:100%;text-align:center}
+.pair-ttl{font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:.8rem;letter-spacing:.12em;color:var(--mute);margin-bottom:2rem}
+.pair-row{display:flex;gap:2.5vw;justify-content:center;align-items:flex-end}
+.pair-row figure{flex:0 1 auto}
+.pair img{max-width:44vw;max-height:calc(var(--vh,1vh)*66)}
+.tag{margin-top:.9rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:min(.7rem,3.1vw);letter-spacing:0;color:var(--mute)}
+.fade{opacity:0;transform:translateY(24px);transition:opacity 1.4s ease,transform 1.4s ease}
+.fade.in{opacity:1;transform:none}
+footer{padding:calc(var(--vh,1vh)*16) 8vw calc(var(--vh,1vh)*10);text-align:center;background:var(--dark);color:#bfb3a1;font-size:.85rem;line-height:2}
+footer .end{font-size:1.4rem;color:#efe7da;letter-spacing:.02em;margin-bottom:2.5rem}
+footer .small{margin-top:2.5rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:.72rem;color:#8d8272}
+@media (max-width:720px){.pair-row{flex-direction:column;align-items:center;gap:2.2rem}.pair img{max-width:90vw;max-height:calc(var(--vh,1vh)*52)}nav{gap:.9rem;font-size:.7rem}}
+#snd{position:fixed;right:1.2rem;bottom:1.2rem;z-index:12;border:1px solid rgba(120,110,95,.45);background:rgba(244,239,230,.85);backdrop-filter:blur(6px);color:var(--ink);border-radius:999px;padding:.55rem 1rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:.78rem;letter-spacing:.03em;cursor:pointer}
+#snd .ic{display:inline-block;width:.9em;margin-right:.35em}
+.cover .listen{margin-top:2rem;display:inline-block;border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:.5rem 1.3rem;font-size:.85rem;letter-spacing:.08em;color:#fff;background:transparent;cursor:pointer;font-family:inherit}
+
+body{word-break:keep-all;overflow-wrap:break-word;-webkit-hyphens:none;hyphens:none}
+h1,h2,.sub,.yrs,.verse,.pair-ttl,.end{text-wrap:balance}
+.room-text,footer p{text-wrap:pretty}
+.nw{white-space:nowrap}
+.sep{font-style:normal}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media (max-width:360px){nav{gap:.6rem;font-size:.64rem}}
+.ph .ex{max-width:100%}
+/* v19 panel */
+:root{--wall:#e6dfd2;--paper:#fbf8f2;--pd:clamp(14px,3vw,40px)}
+.work{background:var(--wall);padding:calc(var(--vh,1vh)*8) 3vw;min-height:calc(var(--vh,1vh)*100)}
+.panel{background:var(--paper);width:fit-content;max-width:96vw;margin:0 auto;padding:var(--pd) var(--pd) calc(var(--pd)*.9);border:1px solid #ddd3c3;box-shadow:0 1px 2px rgba(60,40,20,.06),0 30px 60px -36px rgba(60,40,20,.5)}
+.phd{display:flex;justify-content:space-between;gap:1rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:min(.62rem,2.7vw);letter-spacing:.12em;color:var(--mute);margin-bottom:calc(var(--pd)*.55);white-space:nowrap}
+.panel figure{text-align:center}
+.work .panel img{max-width:min(calc(96vw - 2*var(--pd) - 2px),1000px);max-height:min(calc(var(--vh,1vh)*58),calc(calc(var(--vh,1vh)*100) - 25rem));box-shadow:none}
+.txt{width:0;min-width:100%;text-align:center}
+.panel .verse{margin:clamp(1.4rem,calc(var(--vh,1vh)*3.5),2.4rem) auto 0;max-width:30em}
+.panel .verse::before{content:"";display:block;width:1.8rem;height:1px;background:#c8b9a2;margin:0 auto 1.2rem}
+.sig{margin-top:clamp(1.2rem,calc(var(--vh,1vh)*3.5),2.2rem);text-align:right}
+.sn{display:inline-flex;align-items:center;gap:.5rem}
+.sig .ttl{font-size:clamp(.95rem,1.7vw,1.08rem);letter-spacing:.03em;color:var(--ink)}
+.seal{display:inline-grid;place-items:center;width:1.3rem;height:1.3rem;border:1.5px solid #a3412f;color:#a3412f;font-family:"GowunBatang",serif;font-size:.72rem;line-height:1;border-radius:2px;transform:rotate(-4deg);opacity:.82}
+.panel .meta{margin-top:.25rem;font-size:min(.66rem,2.9vw);letter-spacing:0;text-align:right}
+.pair .panel .pair-row{display:flex;gap:calc(var(--pd)*.6);align-items:flex-end}
+.work.pair .panel img{max-width:min(calc(46vw - 2*var(--pd)),640px);max-height:min(calc(var(--vh,1vh)*50),calc(calc(var(--vh,1vh)*100) - 25rem))}
+.panel .tag{margin-top:.55rem;text-align:left;font-size:min(.66rem,2.9vw);letter-spacing:0}
+.panel .tag b{font-weight:400;color:var(--ink);margin-right:.35rem}
+.pair-ttl{display:none}
+@media (max-width:720px){.work{padding:calc(var(--vh,1vh)*6) 2vw}.pair .panel .pair-row{flex-direction:column;align-items:center;gap:1.4rem}.work.pair .panel img{max-width:calc(96vw - 2*var(--pd) - 2px);max-height:calc(var(--vh,1vh)*46)}}
+
+/* v21 composed page (no panel frame) */
+.work{background:var(--bg);padding:calc(var(--vh,1vh)*7) 5vw;min-height:calc(var(--vh,1vh)*100);min-height:calc(var(--vh,1vh)*100)}
+.panel{background:none;border:0;box-shadow:none;padding:0;max-width:96vw}
+.work .panel img{max-width:min(90vw,1100px);max-height:min(calc(var(--vh,1vh)*58),calc(calc(var(--vh,1vh)*100) - 23rem));box-shadow:0 22px 44px -30px rgba(40,30,20,.55)}
+.work.pair .panel img{max-width:min(44vw,640px);max-height:min(calc(var(--vh,1vh)*54),calc(calc(var(--vh,1vh)*100) - 22rem))}
+.panel .verse{margin:clamp(1.8rem,calc(var(--vh,1vh)*5),2.8rem) auto 0}
+.panel .verse::before{width:1.4rem;margin:0 auto 1.3rem;background:#cdbfa9}
+.panel .meta{margin-top:clamp(1.1rem,calc(var(--vh,1vh)*3),1.7rem);text-align:center;font-size:min(.78rem,3.05vw)}
+.panel .meta .ttl{color:var(--ink)}
+.panel .tag{text-align:center}
+@media (max-width:720px){.work{padding:calc(var(--vh,1vh)*6) 4vw}.work .panel img{max-width:92vw}.work.pair .panel img{max-width:92vw;max-height:calc(var(--vh,1vh)*40)}}
+
+/* v23 calm scroll: works never move or fade; room titles only a soft opacity fade */
+.work .fade{opacity:1;transform:none;transition:none}
+.room .fade{transform:none;transition:opacity .9s ease}
+html{scroll-behavior:auto}
+
+/* v24 save deterrent */
+img{-webkit-touch-callout:none;-webkit-user-drag:none;user-select:none;-webkit-user-select:none;pointer-events:none}
+
+/* v25 adaptive sizing for wide screens */
+@media (min-width:900px){
+ .work.ls .panel img{max-width:min(84vw,1600px);max-height:min(calc(var(--vh,1vh)*76),calc(calc(var(--vh,1vh)*100) - 15rem))}
+ .work.pair .panel img{max-width:min(45vw,900px);max-height:min(calc(var(--vh,1vh)*70),calc(calc(var(--vh,1vh)*100) - 17rem))}
+}
+@media (min-width:900px){
+ .work.pt .panel img{max-width:84vw;max-height:min(calc(var(--vh,1vh)*80),calc(calc(var(--vh,1vh)*100) - 8rem))}
+}
+
+/* v26 fluid type on wide screens: text grows with the photos */
+@media (min-width:900px){
+ .panel .verse{font-size:clamp(1.32rem,0.65rem + 1.05vw,1.85rem);line-height:1.6}
+ .panel .meta,.panel .tag{font-size:clamp(.8rem,0.3rem + 0.55vw,1rem)}
+ .ph .ex{font-size:clamp(.58rem,0.25rem + 0.4vw,.75rem)}
+ nav{font-size:clamp(.78rem,0.4rem + 0.4vw,.95rem)}
+ .room .room-no{font-size:clamp(.8rem,0.5rem + 0.35vw,1rem)}
+ .room h2{font-size:clamp(1.7rem,1rem + 2vw,3.4rem)}
+ .room-text{font-size:clamp(1.12rem,0.6rem + 0.9vw,1.55rem);max-width:min(44rem,60vw)}
+ footer{font-size:clamp(.85rem,0.55rem + 0.35vw,1.05rem)}
+ #snd{font-size:clamp(.78rem,0.45rem + 0.3vw,.92rem)}
+ .work.ls .panel img{max-height:min(calc(var(--vh,1vh)*76),calc(calc(var(--vh,1vh)*100) - 17rem))}
+}
+/* v33: 사진이 늦게 불러와져도 자리가 미리 잡히도록 — 크기 규칙은 v25–v27과 같음 */
+.ph img{--mw:min(90vw,1100px);--mh:min(calc(var(--vh,1vh)*58),calc(calc(var(--vh,1vh)*100) - 23rem))}
+.work.pair .ph img{--mw:min(44vw,640px);--mh:min(calc(var(--vh,1vh)*54),calc(calc(var(--vh,1vh)*100) - 22rem))}
+@media (max-width:720px){.ph img{--mw:92vw}.work.pair .ph img{--mw:92vw;--mh:calc(var(--vh,1vh)*40)}}
+@media (min-width:900px){.work.ls .ph img{--mw:min(84vw,1600px);--mh:min(calc(var(--vh,1vh)*76),calc(calc(var(--vh,1vh)*100) - 17rem))}.work.pair .ph img{--mw:min(45vw,900px);--mh:min(calc(var(--vh,1vh)*70),calc(calc(var(--vh,1vh)*100) - 17rem))}.work.pt .ph img{--mw:84vw;--mh:min(calc(var(--vh,1vh)*80),calc(calc(var(--vh,1vh)*100) - 8rem))}}
+.work .ph img{width:min(var(--mw),calc(var(--mh) * var(--r)));height:auto;aspect-ratio:var(--r)}
+/* v34: 가로 휴대폰 — 사진이 화면 높이를 거의 채우고, 글은 그 아래 */
+@media (orientation:landscape) and (max-height:540px){
+ .work{padding:3rem 4vw 1.6rem}
+ .work .panel .ph img{--mw:88vw;--mh:calc(calc(var(--vh,1vh)*100) - 5rem);max-width:none;max-height:none}
+ .work.pair .panel .ph img{--mw:44vw;--mh:min(calc(calc(var(--vh,1vh)*100) - 5rem),29vw);max-width:none;max-height:none}
+ .work.pair .pair-row{flex-direction:row;align-items:flex-start;gap:3vw}
+ .panel .verse{font-size:1rem;line-height:1.75;margin-top:1.6rem}
+ .panel .meta,.panel .tag{font-size:.72rem}
+ .panel .meta{margin-top:.9rem}
+ .ph .ex{font-size:.52rem}
+ nav{font-size:.72rem}
+}
+/* v35: 스크롤 부담 줄이기 */
+#bar{width:100%;transform:scaleX(0);transform-origin:0 0}
+#snd{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(244,239,230,.94)}
+/* v36: 세로 휴대폰 최적화 */
+nav{transition:opacity .4s,background-color .3s}
+nav.dark{background:linear-gradient(var(--dark) 60%,transparent)}
+nav.dark a{color:#8f8576}nav.dark a.on{color:#efe7da}
+@media (max-width:720px){
+ .work.pair .ph img{--mh:calc((calc(var(--vh,1vh)*100) - 21rem) / 2)}
+ .work.pair .panel .pair-row{gap:1rem}
+ .work.pair .panel .tag{margin-top:.35rem}
+ .work{padding:4.2rem 4vw 4.5rem}
+ #snd{right:.8rem;bottom:.8rem;padding:.5rem .62rem;letter-spacing:0;background:rgba(244,239,230,.9)}
+ #snd .lb{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ #snd .ic{margin:0;width:1em;text-align:center}
+ .cover h1{letter-spacing:.06em}
+ .cover .sub{letter-spacing:.08em}
+ .cover .yrs{letter-spacing:.12em}
+}
+/* v37: 크게 보기 */
+.ph{cursor:zoom-in}
+#lb{position:fixed;inset:0;z-index:50;background:#0e0c0b;display:none;align-items:center;justify-content:center;cursor:zoom-out}
+#lb.on{display:flex}
+#lb img{display:block;max-width:100vw;max-height:calc(var(--vh,1vh)*100);max-height:calc(var(--vh,1vh)*100);width:auto;height:auto}
+#lb .x{position:absolute;top:max(.5rem,env(safe-area-inset-top));right:.7rem;background:none;border:0;color:#efe7da;opacity:.75;font:300 1.9rem/1 "Pretendard",-apple-system,sans-serif;padding:.4rem .6rem;cursor:pointer}
+html.lbon,html.lbon body{overflow:hidden}
+.cover .by{margin-top:1.3rem;font-size:clamp(.82rem,1.6vw,1rem);letter-spacing:.04em;opacity:.88}
+.cover .by+.yrs{margin-top:1.6rem}
+.cover .by{text-wrap:balance;max-width:min(30rem,90vw);margin-left:auto;margin-right:auto}
+.nw{white-space:nowrap}
+.panel .verse,.room-text{text-wrap:balance}
+
+/* v43: 크게 보기는 실제 보이는 높이에 맞춤 */
+#lb img{max-height:100dvh}
+@media (max-width:720px) and (orientation:portrait){.panel .verse{font-size:calc(4.1vw / var(--tz,1));line-height:1.72}.panel .meta,.panel .tag{font-size:calc(3.05vw / var(--tz,1))}.ph .ex{font-size:calc(2.3vw / var(--tz,1))}.room-text{font-size:calc(3.95vw / var(--tz,1))}}
+nav a{white-space:nowrap}
+
+/* 여름의 결: 등장 애니메이션 없음 — 관 제목도 처음부터 보이고, 안내 글도 흔들리지 않음 */
+.fade,.room .fade,.work .fade{opacity:1;transform:none;transition:none}
+.cover .hint{animation:none}
+:root{--dark:#1c1e1f}
+/* 촬영 정보가 사진보다 길면(가로 휴대폰의 세로 사진) 항목 단위로 줄바꿈 */
+.ph .ex{white-space:normal}
+.nw{white-space:nowrap}
+.panel .verse,.room-text{text-wrap:balance}
+</style><script>(function(){function sp(f){var p=document.querySelector('.panel .verse')||document.body,t=document.createElement('span');t.style.cssText='position:absolute;visibility:hidden;left:-999px;top:0;line-height:1;font-family:serif;white-space:nowrap;font-size:'+f;t.textContent='M';p.appendChild(t);var h=t.getBoundingClientRect().height;t.remove();return h}function m(){if(!document.body)return;var d=document.documentElement,r1=sp('100px')/100,r2=sp('medium')/16/r1;if(!(r1>0.5&&r1<4))r1=1;if(!(r2>0.5&&r2<4))r2=1;if(r1>1.03)d.style.setProperty('--tz',r1.toFixed(3));else d.style.removeProperty('--tz');if(r1*r2>1.03||r1*r2<0.97)d.style.fontSize=(100/(r1*r2)).toFixed(2)+'%';else d.style.fontSize=''}if(document.body)m();document.addEventListener('DOMContentLoaded',m);addEventListener('load',m);[300,1000,2500,5000].forEach(function(x){setTimeout(m,x)});addEventListener('resize',m);document.addEventListener('visibilitychange',function(){if(!document.hidden)m()})})()</script></head><body>
+<div id="bar"></div><audio id="bgm" src="audio/bgm.mp3" loop preload="auto"></audio><button id="snd" aria-label="Background music"><span class="ic">♪</span><span class="lb">Sound on</span></button>
+<nav id="nav" class="hide"><a href="#prologue">Summer</a><a href="#room1">Stone</a><a href="#room2">Looking Up</a><a href="#room3">Roofs</a><a href="#room4">Colour</a><a href="#room5">Line</a><a href="#room6">Windows and Doors</a><a href="#room7">Water</a><a href="#room8">Mountain</a><a href="#room9">Field and Path</a><a href="#room10">Light</a><a href="index.html" lang="ko" onclick="try{localStorage.setItem('hb_lang','ko')}catch(e){}">한국어</a></nav>
+<header class="cover"><img decoding="async" fetchpriority="high" srcset="v7/img_m/cover.jpg 1200w, v7/img/cover.jpg 2200w" sizes="100vw" width="2200" height="1467" src="v7/img/cover.jpg" alt=""><div class="t"><h1>Silver <span class="nw">Anniversary Journey</span></h1><p class="by">Photographs <span class="nw">by Damiano</span></p><p class="yrs">Summer 2014 · Spain · Portugal · France · Monaco · Switzerland · United Kingdom</p><button class="listen" id="listen">♪ View with sound</button></div><p class="hint">Scroll slowly</p></header>
+<section class="room" id="prologue"><div class="fade"><p class="room-no">Foreword</p><h2>Silver Anniversary Journey</h2><p class="room-text">In the summer of our twenty-fifth wedding anniversary, my wife and I spent twenty-three days in Europe. I set aside the order of the journey and kept only photographs that stand on their own: stone and roofs, colour and line, windows and doors, water and mountains, fields and paths, and light. Please look slowly, following the grain that a summer twelve years ago <span class="nw">left behind.</span></p></div></section>
+<section class="room" id="room1"><div class="fade"><p class="room-no">Room 1</p><h2>Stone</h2><p class="room-text">What has endured keeps its silence, and the silence has <span class="nw">a grain.</span></p></div></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/01.jpg 1200w, v7/img/01.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1198" style="--r:1.5025" src="v7/img/01.jpg" alt="Procession of Two Thousand Years" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">54mm ƒ14 1/500 ISO1000</span> <i class="sep">·</i> <span class="nw">09:14</span></span></div></figure>
+<div class="txt"><p class="verse">Stones laid <span class="nw">without mortar</span><br>still walk in <span class="nw">single file.</span></p>
+<p class="meta"><span class="nw ttl">Procession of Two Thousand Years</span><i class="sep"> · </i><span class="nw">27 Jul 2014</span><i class="sep"> · </i><span class="nw">Aqueduct of Segovia</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/02.jpg 1200w, v7/img/02.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/02.jpg" alt="Prow" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ13 1/640 ISO400</span> <i class="sep">·</i> <span class="nw">12:51</span></span></div></figure>
+<div class="txt"><p class="verse">People <span class="nw">of stone</span><br>still walk toward <span class="nw">the sea.</span></p>
+<p class="meta"><span class="nw ttl">Prow</span><i class="sep"> · </i><span class="nw">30 Jul 2014</span><i class="sep"> · </i><span class="nw">Monument to the Discoveries, Lisbon</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/03.jpg 1200w, v7/img/03.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1184" style="--r:1.5203" src="v7/img/03.jpg" alt="Cloister in the Afternoon" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ14 1/250 ISO200</span> <i class="sep">·</i> <span class="nw">15:08</span></span></div></figure>
+<div class="txt"><p class="verse">Arches <span class="nw">holding shade</span><br>cross the <span class="nw">day slowly.</span></p>
+<p class="meta"><span class="nw ttl">Cloister in the Afternoon</span><i class="sep"> · </i><span class="nw">30 Jul 2014</span><i class="sep"> · </i><span class="nw">Jerónimos Monastery, Lisbon</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/04.jpg 1200w, v7/img/04.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/04.jpg" alt="Round Courtyard" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ14 1/1250 ISO1600</span> <i class="sep">·</i> <span class="nw">12:00</span></span></div></figure>
+<div class="txt"><p class="verse">Inside a <span class="nw">square palace</span><br>a circle holds <span class="nw">the sky.</span></p>
+<p class="meta"><span class="nw ttl">Round Courtyard</span><i class="sep"> · </i><span class="nw">2 Aug 2014</span><i class="sep"> · </i><span class="nw">Palace of Charles V, Alhambra, Granada</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/05.jpg 1200w, v7/img/05.jpg 1198w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1198" height="1800" style="--r:0.6656" src="v7/img/05.jpg" alt="Tower of Time" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">35mm ƒ13 1/160 ISO200</span> <i class="sep">·</i> <span class="nw">14:09</span></span></div></figure>
+<div class="txt"><p class="verse">Against a <span class="nw">clouded sky</span><br>time <span class="nw">stands upright.</span></p>
+<p class="meta"><span class="nw ttl">Tower of Time</span><i class="sep"> · </i><span class="nw">12 Aug 2014</span><i class="sep"> · </i><span class="nw">Elizabeth Tower, London</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/06.jpg 1200w, v7/img/06.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1198" style="--r:1.5025" src="v7/img/06.jpg" alt="Clock Tower" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">50mm ƒ14 1/100 ISO250</span> <i class="sep">·</i> <span class="nw">20:13</span></span></div></figure>
+<div class="txt"><p class="verse">Beneath <span class="nw">the flags</span><br>the clock counts <span class="nw">the evening.</span></p>
+<p class="meta"><span class="nw ttl">Clock Tower</span><i class="sep"> · </i><span class="nw">10 Aug 2014</span><i class="sep"> · </i><span class="nw">Hôtel de Ville, Paris</span></p></div></article></section>
+<section class="room" id="room2"><div class="fade"><p class="room-no">Room 2</p><h2>Looking Up</h2><p class="room-text">Look up, and stone weaves <span class="nw">a sky.</span></p></div></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/07.jpg 1200w, v7/img/07.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1176" style="--r:1.5306" src="v7/img/07.jpg" alt="Flower of Stone" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">28mm ƒ5.6 1/200 ISO4000</span> <i class="sep">·</i> <span class="nw">09:52</span></span></div></figure>
+<div class="txt"><p class="verse">The <span class="nw">heaviest thing</span><br>flowered at the <span class="nw">highest place.</span></p>
+<p class="meta"><span class="nw ttl">Flower of Stone</span><i class="sep"> · </i><span class="nw">27 Jul 2014</span><i class="sep"> · </i><span class="nw">Segovia Cathedral</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/08.jpg 1200w, v7/img/08.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/08.jpg" alt="Ribs of Stone" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">70mm ƒ5.6 1/40 ISO4000</span> <i class="sep">·</i> <span class="nw">10:03</span></span></div></figure>
+<div class="txt"><p class="verse">Ribs <span class="nw">of stone</span><br>curve to hold <span class="nw">the sky.</span></p>
+<p class="meta"><span class="nw ttl">Ribs of Stone</span><i class="sep"> · </i><span class="nw">27 Jul 2014</span><i class="sep"> · </i><span class="nw">Segovia Cathedral</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/09.jpg 1200w, v7/img/09.jpg 1174w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1174" height="1800" style="--r:0.6522" src="v7/img/09.jpg" alt="Octagonal Sky" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ6.3 1/10 ISO4000</span> <i class="sep">·</i> <span class="nw">10:53</span></span></div></figure>
+<div class="txt"><p class="verse">Within a <span class="nw">gilded frame</span><br>stars were <span class="nw">folded in.</span></p>
+<p class="meta"><span class="nw ttl">Octagonal Sky</span><i class="sep"> · </i><span class="nw">27 Jul 2014</span><i class="sep"> · </i><span class="nw">Alcázar of Segovia</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/10.jpg 1200w, v7/img/10.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1196" style="--r:1.5050" src="v7/img/10.jpg" alt="Golden Net" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">45mm ƒ6.3 1/100 ISO6400</span> <i class="sep">·</i> <span class="nw">12:13</span></span></div></figure>
+<div class="txt"><p class="verse">Light wove <span class="nw">a net</span><br>of gold thread across <span class="nw">the vault.</span></p>
+<p class="meta"><span class="nw ttl">Golden Net</span><i class="sep"> · </i><span class="nw">1 Aug 2014</span><i class="sep"> · </i><span class="nw">Seville Cathedral</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/11.jpg 1200w, v7/img/11.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/11.jpg" alt="Forest of Stone" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF16-35mm f/2.8L II</span> <i class="sep">·</i> <span class="nw">16mm ƒ14 1/20 ISO3200</span> <i class="sep">·</i> <span class="nw">17:09</span></span></div></figure>
+<div class="txt"><p class="verse">Under <span class="nw">the ceiling</span><br>a forest lets <span class="nw">down light.</span></p>
+<p class="meta"><span class="nw ttl">Forest of Stone</span><i class="sep"> · </i><span class="nw">4 Aug 2014</span><i class="sep"> · </i><span class="nw">Sagrada Família, Barcelona</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/12.jpg 1200w, v7/img/12.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/12.jpg" alt="Blue Well" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ9 1/5 ISO800</span> <i class="sep">·</i> <span class="nw">18:28</span></span></div></figure>
+<div class="txt"><p class="verse">Light <span class="nw">grows bluer</span><br>as it falls <span class="nw">from above.</span></p>
+<p class="meta"><span class="nw ttl">Blue Well</span><i class="sep"> · </i><span class="nw">5 Aug 2014</span><i class="sep"> · </i><span class="nw">Casa Batlló, Barcelona</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/13.jpg 1200w, v7/img/13.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1149" style="--r:1.5666" src="v7/img/13.jpg" alt="Iron Lace" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF16-35mm f/2.8L II</span> <i class="sep">·</i> <span class="nw">16mm ƒ14 1/160 ISO400</span> <i class="sep">·</i> <span class="nw">17:54</span></span></div></figure>
+<div class="txt"><p class="verse">Seen <span class="nw">from below,</span><br>the tower turns <span class="nw">to lace.</span></p>
+<p class="meta"><span class="nw ttl">Iron Lace</span><i class="sep"> · </i><span class="nw">11 Aug 2014</span><i class="sep"> · </i><span class="nw">Eiffel Tower, Paris</span></p></div></article></section>
+<section class="room" id="room3"><div class="fade"><p class="room-no">Room 3</p><h2>Roofs</h2><p class="room-text">Roofs are the palms a city holds up to <span class="nw">the sky.</span></p></div></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/14.jpg 1200w, v7/img/14.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/14.jpg" alt="A Sea of Roofs" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">55mm ƒ14 1/500 ISO400</span> <i class="sep">·</i> <span class="nw">09:17</span></span></div></figure>
+<div class="txt"><p class="verse">Tile <span class="nw">by tile,</span><br>a city becomes <span class="nw">a swell.</span></p>
+<p class="meta"><span class="nw ttl">A Sea of Roofs</span><i class="sep"> · </i><span class="nw">28 Jul 2014</span><i class="sep"> · </i><span class="nw">Toledo</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/15.jpg 1200w, v7/img/15.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/15.jpg" alt="White Hill" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">70mm ƒ14 1/100 ISO100</span> <i class="sep">·</i> <span class="nw">11:29</span></span></div></figure>
+<div class="txt"><p class="verse">Houses leaning on <span class="nw">one another</span><br>became <span class="nw">a hill.</span></p>
+<p class="meta"><span class="nw ttl">White Hill</span><i class="sep"> · </i><span class="nw">2 Aug 2014</span><i class="sep"> · </i><span class="nw">Albaicín, Granada</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/16.jpg 1200w, v7/img/16.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/16.jpg" alt="Sentinel on the Roof" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">32mm ƒ14 1/500 ISO200</span> <i class="sep">·</i> <span class="nw">15:28</span></span></div></figure>
+<div class="txt"><p class="verse">High above <span class="nw">the city,</span><br>a chimney keeps watch on <span class="nw">the clouds.</span></p>
+<p class="meta"><span class="nw ttl">Sentinel on the Roof</span><i class="sep"> · </i><span class="nw">4 Aug 2014</span><i class="sep"> · </i><span class="nw">Casa Milà rooftop, Barcelona</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/17.jpg 1200w, v7/img/17.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/17.jpg" alt="The Dragon&#x27;s Back" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">48mm ƒ14 1/250 ISO200</span> <i class="sep">·</i> <span class="nw">18:38</span></span></div></figure>
+<div class="txt"><p class="verse">The roof raises <span class="nw">its scales;</span><br>the <span class="nw">chimneys bloom.</span></p>
+<p class="meta"><span class="nw ttl">The Dragon&#x27;s Back</span><i class="sep"> · </i><span class="nw">5 Aug 2014</span><i class="sep"> · </i><span class="nw">Casa Batlló, Barcelona</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/18.jpg 1200w, v7/img/18.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/18.jpg" alt="Towers of Broken Tile" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ14 1/500 ISO200</span> <i class="sep">·</i> <span class="nw">17:11</span></span></div></figure>
+<div class="txt"><p class="verse">Gather the <span class="nw">broken pieces</span><br>and the roof bursts <span class="nw">into flower.</span></p>
+<p class="meta"><span class="nw ttl">Towers of Broken Tile</span><i class="sep"> · </i><span class="nw">3 Aug 2014</span><i class="sep"> · </i><span class="nw">Palau Güell rooftop, Barcelona</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/19.jpg 1200w, v7/img/19.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/19.jpg" alt="Beyond the Roof" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">40mm ƒ16 1/80 ISO100</span> <i class="sep">·</i> <span class="nw">09:50</span></span></div></figure>
+<div class="txt"><p class="verse">Where the red <span class="nw">roof ends,</span><br>the <span class="nw">Mediterranean begins.</span></p>
+<p class="meta"><span class="nw ttl">Beyond the Roof</span><i class="sep"> · </i><span class="nw">7 Aug 2014</span><i class="sep"> · </i><span class="nw">Monaco</span></p></div></article></section>
+<section class="room" id="room4"><div class="fade"><p class="room-no">Room 4</p><h2>Colour</h2><p class="room-text">Summer speaks first <span class="nw">in colour.</span></p></div></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/20.jpg 1200w, v7/img/20.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1166" style="--r:1.5437" src="v7/img/20.jpg" alt="Blue Stars" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">40mm ƒ10 1/10 ISO2000</span> <i class="sep">·</i> <span class="nw">12:35</span></span></div></figure>
+<div class="txt"><p class="verse">When one <span class="nw">pattern repeats,</span><br>a wall becomes <span class="nw">a sky.</span></p>
+<p class="meta"><span class="nw ttl">Blue Stars</span><i class="sep"> · </i><span class="nw">29 Jul 2014</span><i class="sep"> · </i><span class="nw">National Palace of Sintra</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/21.jpg 1200w, v7/img/21.jpg 1013w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1013" height="1800" style="--r:0.5628" src="v7/img/21.jpg" alt="Yellow and Red" loading="lazy"><span class="ex"><span class="nw">Galaxy Tab Pro 8.4</span> <i class="sep">·</i> <span class="nw">3.4mm ƒ2.4 1/1656 ISO40</span> <i class="sep">·</i> <span class="nw">16:12</span></span></div></figure>
+<div class="txt"><p class="verse">Fairy tales<br>are built in <span class="nw">primary colours.</span></p>
+<p class="meta"><span class="nw ttl">Yellow and Red</span><i class="sep"> · </i><span class="nw">29 Jul 2014</span><i class="sep"> · </i><span class="nw">Pena Palace, Sintra</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/22.jpg 1200w, v7/img/22.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/22.jpg" alt="House of Tiles" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ6.3 1/6400 ISO3200</span> <i class="sep">·</i> <span class="nw">14:12</span></span></div></figure>
+<div class="txt"><p class="verse">Green and <span class="nw">red tiles</span><br>dressed the house <span class="nw">in pattern.</span></p>
+<p class="meta"><span class="nw ttl">House of Tiles</span><i class="sep"> · </i><span class="nw">4 Aug 2014</span><i class="sep"> · </i><span class="nw">Casa Vicens, Barcelona</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/23.jpg 1200w, v7/img/23.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1196" style="--r:1.5050" src="v7/img/23.jpg" alt="Fans on the Steps" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">70mm ƒ14 1/320 ISO800</span> <i class="sep">·</i> <span class="nw">11:12</span></span></div></figure>
+<div class="txt"><p class="verse">Someone who <span class="nw">sells breezes</span><br>spread summer on <span class="nw">the steps.</span></p>
+<p class="meta"><span class="nw ttl">Fans on the Steps</span><i class="sep"> · </i><span class="nw">1 Aug 2014</span><i class="sep"> · </i><span class="nw">Plaza de España, Seville</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/24.jpg 1200w, v7/img/24.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/24.jpg" alt="Midday Fruit" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">45mm ƒ8 1/250 ISO2000</span> <i class="sep">·</i> <span class="nw">19:12</span></span></div></figure>
+<div class="txt"><p class="verse">Ripe things <span class="nw">are round,</span><br>each in its <span class="nw">own light.</span></p>
+<p class="meta"><span class="nw ttl">Midday Fruit</span><i class="sep"> · </i><span class="nw">5 Aug 2014</span><i class="sep"> · </i><span class="nw">La Boqueria, Barcelona</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/25.jpg 1200w, v7/img/25.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/25.jpg" alt="Summer Grapes" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">67mm ƒ4.5 1/100 ISO400</span> <i class="sep">·</i> <span class="nw">10:27</span></span></div></figure>
+<div class="txt"><p class="verse">In <span class="nw">green berries</span><br>summer gathers <span class="nw">its sweetness.</span></p>
+<p class="meta"><span class="nw ttl">Summer Grapes</span><i class="sep"> · </i><span class="nw">2 Aug 2014</span><i class="sep"> · </i><span class="nw">Generalife, Granada</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/26.jpg 1200w, v7/img/26.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1199" style="--r:1.5013" src="v7/img/26.jpg" alt="Red Windows" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">70mm ƒ13 1/50 ISO200</span> <i class="sep">·</i> <span class="nw">15:23</span></span></div></figure>
+<div class="txt"><p class="verse">Window <span class="nw">after window</span><br>faces the <span class="nw">same river.</span></p>
+<p class="meta"><span class="nw ttl">Red Windows</span><i class="sep"> · </i><span class="nw">12 Aug 2014</span><i class="sep"> · </i><span class="nw">Thames riverside, London</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/27.jpg 1200w, v7/img/27.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1214" style="--r:1.4827" src="v7/img/27.jpg" alt="Geraniums" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ14 1/30 ISO200</span> <i class="sep">·</i> <span class="nw">11:25</span></span></div></figure>
+<div class="txt"><p class="verse">On <span class="nw">black railings</span><br>red flowers light <span class="nw">the street.</span></p>
+<p class="meta"><span class="nw ttl">Geraniums</span><i class="sep"> · </i><span class="nw">12 Aug 2014</span><i class="sep"> · </i><span class="nw">London</span></p></div></article></section>
+<section class="room" id="room5"><div class="fade"><p class="room-no">Room 5</p><h2>Line</h2><p class="room-text">The eye travels far along <span class="nw">a line.</span></p></div></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/28.jpg 1200w, v7/img/28.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/28.jpg" alt="Iron Tower" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ14 1/200 ISO200</span> <i class="sep">·</i> <span class="nw">15:19</span></span></div></figure>
+<div class="txt"><p class="verse">With the sun <span class="nw">behind it,</span><br>iron is <span class="nw">only lines.</span></p>
+<p class="meta"><span class="nw ttl">Iron Tower</span><i class="sep"> · </i><span class="nw">3 Aug 2014</span><i class="sep"> · </i><span class="nw">Port cable car tower, Barcelona</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/29.jpg 1200w, v7/img/29.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/29.jpg" alt="Leaning Columns" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">35mm ƒ8 1/25 ISO3200</span> <i class="sep">·</i> <span class="nw">19:56</span></span></div></figure>
+<div class="txt"><p class="verse">Stone that takes after <span class="nw">the wind</span><br>stands aslant.</p>
+<p class="meta"><span class="nw ttl">Leaning Columns</span><i class="sep"> · </i><span class="nw">4 Aug 2014</span><i class="sep"> · </i><span class="nw">Park Güell, Barcelona</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/30.jpg 1200w, v7/img/30.jpg 1186w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1186" height="1800" style="--r:0.6589" src="v7/img/30.jpg" alt="Curving Gallery" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">46mm ƒ14 1/40 ISO800</span> <i class="sep">·</i> <span class="nw">11:02</span></span></div></figure>
+<div class="txt"><p class="verse">A <span class="nw">curving corridor</span><br>never shows <span class="nw">its end.</span></p>
+<p class="meta"><span class="nw ttl">Curving Gallery</span><i class="sep"> · </i><span class="nw">1 Aug 2014</span><i class="sep"> · </i><span class="nw">Plaza de España, Seville</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/31.jpg 1200w, v7/img/31.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/31.jpg" alt="The Gull&#x27;s Way" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">64mm ƒ11 1/1600 ISO800</span> <i class="sep">·</i> <span class="nw">18:06</span></span></div></figure>
+<div class="txt"><p class="verse">The white lines on <span class="nw">the ground</span><br>are no road for <span class="nw">a gull.</span></p>
+<p class="meta"><span class="nw ttl">The Gull&#x27;s Way</span><i class="sep"> · </i><span class="nw">3 Aug 2014</span><i class="sep"> · </i><span class="nw">Barcelona</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/32.jpg 1200w, v7/img/32.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/32.jpg" alt="Straight Avenue" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">70mm ƒ14 1/50 ISO200</span> <i class="sep">·</i> <span class="nw">11:42</span></span></div></figure>
+<div class="txt"><p class="verse">At the end of the <span class="nw">straight road</span><br>another <span class="nw">gate stands.</span></p>
+<p class="meta"><span class="nw ttl">Straight Avenue</span><i class="sep"> · </i><span class="nw">10 Aug 2014</span><i class="sep"> · </i><span class="nw">From the Arc de Triomphe, Paris</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/33.jpg 1200w, v7/img/33.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/33.jpg" alt="Mountain of Glass" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ14 1/200 ISO100</span> <i class="sep">·</i> <span class="nw">14:16</span></span></div></figure>
+<div class="txt"><p class="verse">Clouds rest<br>inside a triangle <span class="nw">of glass.</span></p>
+<p class="meta"><span class="nw ttl">Mountain of Glass</span><i class="sep"> · </i><span class="nw">10 Aug 2014</span><i class="sep"> · </i><span class="nw">The Louvre, Paris</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/34.jpg 1200w, v7/img/34.jpg 1120w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1120" height="1800" style="--r:0.6222" src="v7/img/34.jpg" alt="Glass Tube" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ8 1/500 ISO4000</span> <i class="sep">·</i> <span class="nw">20:28</span></span></div></figure>
+<div class="txt"><p class="verse">Inside <span class="nw">and outside</span><br>join in a <span class="nw">single tube.</span></p>
+<p class="meta"><span class="nw ttl">Glass Tube</span><i class="sep"> · </i><span class="nw">10 Aug 2014</span><i class="sep"> · </i><span class="nw">Centre Pompidou, Paris</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/35.jpg 1200w, v7/img/35.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/35.jpg" alt="The Wheel" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">32mm ƒ13 1/640 ISO200</span> <i class="sep">·</i> <span class="nw">14:51</span></span></div></figure>
+<div class="txt"><p class="verse">Turning as if <span class="nw">standing still,</span><br>it draws a circle in <span class="nw">the sky.</span></p>
+<p class="meta"><span class="nw ttl">The Wheel</span><i class="sep"> · </i><span class="nw">12 Aug 2014</span><i class="sep"> · </i><span class="nw">London Eye</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/36.jpg 1200w, v7/img/36.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/36.jpg" alt="Angle of a Bridge" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">32mm ƒ13 1/320 ISO200</span> <i class="sep">·</i> <span class="nw">15:09</span></span></div></figure>
+<div class="txt"><p class="verse">Tilt your <span class="nw">head back</span><br>and the bridge spans <span class="nw">the sky.</span></p>
+<p class="meta"><span class="nw ttl">Angle of a Bridge</span><i class="sep"> · </i><span class="nw">12 Aug 2014</span><i class="sep"> · </i><span class="nw">Tower Bridge, London</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/37.jpg 1200w, v7/img/37.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1182" style="--r:1.5228" src="v7/img/37.jpg" alt="Between Two Towers" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">42mm ƒ13 1/400 ISO200</span> <i class="sep">·</i> <span class="nw">15:08</span></span></div></figure>
+<div class="txt"><p class="verse">The <span class="nw">two towers</span><br>hold hands across <span class="nw">a bridge.</span></p>
+<p class="meta"><span class="nw ttl">Between Two Towers</span><i class="sep"> · </i><span class="nw">12 Aug 2014</span><i class="sep"> · </i><span class="nw">Tower Bridge, London</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/38.jpg 1200w, v7/img/38.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1182" style="--r:1.5228" src="v7/img/38.jpg" alt="Lanterns and Clouds" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">27mm ƒ16 1/200 ISO100</span> <i class="sep">·</i> <span class="nw">17:59</span></span></div></figure>
+<div class="txt"><p class="verse">Lanterns hung <span class="nw">at midday</span><br>pretend to light <span class="nw">the clouds.</span></p>
+<p class="meta"><span class="nw ttl">Lanterns and Clouds</span><i class="sep"> · </i><span class="nw">13 Aug 2014</span><i class="sep"> · </i><span class="nw">Garonne riverside, Bordeaux</span></p></div></article></section>
+<section class="room" id="room6"><div class="fade"><p class="room-no">Room 6</p><h2>Windows and Doors</h2><p class="room-text">We look out from within and in from without; between the two stands <span class="nw">a door.</span></p></div></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/39.jpg 1200w, v7/img/39.jpg 1156w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1156" height="1800" style="--r:0.6422" src="v7/img/39.jpg" alt="Two Windows" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">25mm ƒ6.3 1/4000 ISO4000</span> <i class="sep">·</i> <span class="nw">10:56</span></span></div></figure>
+<div class="txt"><p class="verse">The deeper <span class="nw">the dark,</span><br>the brighter a <span class="nw">window opens.</span></p>
+<p class="meta"><span class="nw ttl">Two Windows</span><i class="sep"> · </i><span class="nw">27 Jul 2014</span><i class="sep"> · </i><span class="nw">Alcázar of Segovia</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/40.jpg 1200w, v7/img/40.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1014" style="--r:1.7751" src="v7/img/40.jpg" alt="Three Arches" loading="lazy"><span class="ex"><span class="nw">Galaxy Tab Pro 8.4</span> <i class="sep">·</i> <span class="nw">3.4mm ƒ2.4 1/1552 ISO40</span> <i class="sep">·</i> <span class="nw">16:10</span></span></div></figure>
+<div class="txt"><p class="verse">Beyond <span class="nw">yellow arches</span><br>the land runs on to <span class="nw">the sea.</span></p>
+<p class="meta"><span class="nw ttl">Three Arches</span><i class="sep"> · </i><span class="nw">29 Jul 2014</span><i class="sep"> · </i><span class="nw">Pena Palace, Sintra</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/41.jpg 1200w, v7/img/41.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/41.jpg" alt="Green Doorway" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">40mm ƒ6.3 1/160 ISO100</span> <i class="sep">·</i> <span class="nw">10:14</span></span></div></figure>
+<div class="txt"><p class="verse">A door cut <span class="nw">from trees</span><br>grows back <span class="nw">every year.</span></p>
+<p class="meta"><span class="nw ttl">Green Doorway</span><i class="sep"> · </i><span class="nw">2 Aug 2014</span><i class="sep"> · </i><span class="nw">Generalife, Granada</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/42.jpg 1200w, v7/img/42.jpg 1187w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1187" height="1800" style="--r:0.6594" src="v7/img/42.jpg" alt="Light through Lattice" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">25mm ƒ14 1/60 ISO400</span> <i class="sep">·</i> <span class="nw">12:21</span></span></div></figure>
+<div class="txt"><p class="verse">Light passes through <span class="nw">the lattice</span><br>and is <span class="nw">not cut.</span></p>
+<p class="meta"><span class="nw ttl">Light through Lattice</span><i class="sep"> · </i><span class="nw">1 Aug 2014</span><i class="sep"> · </i><span class="nw">Seville Cathedral</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/43.jpg 1200w, v7/img/43.jpg 1198w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1198" height="1800" style="--r:0.6656" src="v7/img/43.jpg" alt="Golden Gate" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">54mm ƒ18 1/160 ISO100</span> <i class="sep">·</i> <span class="nw">12:23</span></span></div></figure>
+<div class="txt"><p class="verse">Even a <span class="nw">closed gate</span><br>looks open <span class="nw">in sunlight.</span></p>
+<p class="meta"><span class="nw ttl">Golden Gate</span><i class="sep"> · </i><span class="nw">11 Aug 2014</span><i class="sep"> · </i><span class="nw">Palace of Versailles</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/44.jpg 1200w, v7/img/44.jpg 1174w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1174" height="1800" style="--r:0.6522" src="v7/img/44.jpg" alt="Shutters and Flowers" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">35mm ƒ14 1/80 ISO800</span> <i class="sep">·</i> <span class="nw">17:57</span></span></div></figure>
+<div class="txt"><p class="verse">Under <span class="nw">open shutters</span><br>small flowers greet <span class="nw">the street.</span></p>
+<p class="meta"><span class="nw ttl">Shutters and Flowers</span><i class="sep"> · </i><span class="nw">14 Aug 2014</span><i class="sep"> · </i><span class="nw">Saint-Jean-Pied-de-Port</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/45.jpg 1200w, v7/img/45.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1018" style="--r:1.7682" src="v7/img/45.jpg" alt="Morning Window" loading="lazy"><span class="ex"><span class="nw">Galaxy Tab Pro 8.4</span> <i class="sep">·</i> <span class="nw">3.4mm ƒ2.4 1/354 ISO40</span> <i class="sep">·</i> <span class="nw">09:49</span></span></div></figure>
+<div class="txt"><p class="verse">Draw back <span class="nw">the curtains</span><br>and a mountain morning <span class="nw">comes in.</span></p>
+<p class="meta"><span class="nw ttl">Morning Window</span><i class="sep"> · </i><span class="nw">9 Aug 2014</span><i class="sep"> · </i><span class="nw">Bernese Oberland, Switzerland</span></p></div></article></section>
+<section class="room" id="room7"><div class="fade"><p class="room-no">Room 7</p><h2>Water</h2><p class="room-text">Water keeps its place <span class="nw">without staying.</span></p></div></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/46.jpg 1200w, v7/img/46.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1237" style="--r:1.4551" src="v7/img/46.jpg" alt="Water in the Garden" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">32mm ƒ14 1/125 ISO400</span> <i class="sep">·</i> <span class="nw">10:34</span></span></div></figure>
+<div class="txt"><p class="verse">Water<br>was the <span class="nw">garden’s clock.</span></p>
+<p class="meta"><span class="nw ttl">Water in the Garden</span><i class="sep"> · </i><span class="nw">2 Aug 2014</span><i class="sep"> · </i><span class="nw">Generalife, Granada</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/47.jpg 1200w, v7/img/47.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/47.jpg" alt="Fountain of the Three Graces" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">48mm ƒ16 1/100 ISO100</span> <i class="sep">·</i> <span class="nw">18:14</span></span></div></figure>
+<div class="txt"><p class="verse">Water glitters<br>on <span class="nw">bronze shoulders.</span></p>
+<p class="meta"><span class="nw ttl">Fountain of the Three Graces</span><i class="sep"> · </i><span class="nw">13 Aug 2014</span><i class="sep"> · </i><span class="nw">Place de la Bourse, Bordeaux</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/48.jpg 1200w, v7/img/48.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/48.jpg" alt="Moored" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">70mm ƒ13 1/125 ISO100</span> <i class="sep">·</i> <span class="nw">12:43</span></span></div></figure>
+<div class="txt"><p class="verse">Boats that are meant <span class="nw">to leave</span><br>rest side <span class="nw">by side.</span></p>
+<p class="meta"><span class="nw ttl">Moored</span><i class="sep"> · </i><span class="nw">30 Jul 2014</span><i class="sep"> · </i><span class="nw">Belém, Lisbon</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/49.jpg 1200w, v7/img/49.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/49.jpg" alt="Where the Land Ends" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ18 1/125 ISO200</span> <i class="sep">·</i> <span class="nw">17:37</span></span></div></figure>
+<div class="txt"><p class="verse">Where the <span class="nw">land ends,</span><br>the sea <span class="nw">grows deeper.</span></p>
+<p class="meta"><span class="nw ttl">Where the Land Ends</span><i class="sep"> · </i><span class="nw">29 Jul 2014</span><i class="sep"> · </i><span class="nw">Cabo da Roca</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/50.jpg 1200w, v7/img/50.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/50.jpg" alt="Shade under the Bridge" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">70mm ƒ14 1/160 ISO200</span> <i class="sep">·</i> <span class="nw">16:24</span></span></div></figure>
+<div class="txt"><p class="verse">Gold <span class="nw">shines brighter</span><br>above shade.</p>
+<p class="meta"><span class="nw ttl">Shade under the Bridge</span><i class="sep"> · </i><span class="nw">11 Aug 2014</span><i class="sep"> · </i><span class="nw">Pont Alexandre III, Paris</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/51.jpg 1200w, v7/img/51.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/51.jpg" alt="Ship without Sails" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ16 1/500 ISO200</span> <i class="sep">·</i> <span class="nw">16:58</span></span></div></figure>
+<div class="txt"><p class="verse">A ship that has left <span class="nw">the sea</span><br>raises its masts to <span class="nw">the clouds.</span></p>
+<p class="meta"><span class="nw ttl">Ship without Sails</span><i class="sep"> · </i><span class="nw">12 Aug 2014</span><i class="sep"> · </i><span class="nw">Greenwich, London</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/52.jpg 1200w, v7/img/52.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1206" style="--r:1.4925" src="v7/img/52.jpg" alt="Houses by the River" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">34mm ƒ14 1/160 ISO800</span> <i class="sep">·</i> <span class="nw">17:38</span></span></div></figure>
+<div class="txt"><p class="verse">The river<br>builds the <span class="nw">village twice.</span></p>
+<p class="meta"><span class="nw ttl">Houses by the River</span><i class="sep"> · </i><span class="nw">14 Aug 2014</span><i class="sep"> · </i><span class="nw">Saint-Jean-Pied-de-Port</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/53.jpg 1200w, v7/img/53.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1176" style="--r:1.5306" src="v7/img/53.jpg" alt="Pier at the Blue Hour" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">48mm ƒ11 1/10 ISO4000</span> <i class="sep">·</i> <span class="nw">21:02</span></span></div></figure>
+<div class="txt"><p class="verse">After sunset<br>the sea turns blue <span class="nw">once more.</span></p>
+<p class="meta"><span class="nw ttl">Pier at the Blue Hour</span><i class="sep"> · </i><span class="nw">6 Aug 2014</span><i class="sep"> · </i><span class="nw">Cannes</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/54.jpg 1200w, v7/img/54.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/54.jpg" alt="Evening Sea" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">70mm ƒ6.3 1/6 ISO16000</span> <i class="sep">·</i> <span class="nw">21:14</span></span></div></figure>
+<div class="txt"><p class="verse">Two people<br>were watching the <span class="nw">same horizon.</span></p>
+<p class="meta"><span class="nw ttl">Evening Sea</span><i class="sep"> · </i><span class="nw">6 Aug 2014</span><i class="sep"> · </i><span class="nw">Cannes beach</span></p></div></article></section>
+<section class="room" id="room8"><div class="fade"><p class="room-no">Room 8</p><h2>Mountain</h2><p class="room-text">What is far away widens <span class="nw">the heart.</span></p></div></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/55.jpg 1200w, v7/img/55.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1198" style="--r:1.5025" src="v7/img/55.jpg" alt="Serrated Mountain" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ14 1/200 ISO200</span> <i class="sep">·</i> <span class="nw">11:54</span></span></div></figure>
+<div class="txt"><p class="verse">Beneath stone carved <span class="nw">by wind,</span><br>stone laid by hands <span class="nw">looks small.</span></p>
+<p class="meta"><span class="nw ttl">Serrated Mountain</span><i class="sep"> · </i><span class="nw">5 Aug 2014</span><i class="sep"> · </i><span class="nw">Montserrat</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/56.jpg 1200w, v7/img/56.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1344" style="--r:1.3393" src="v7/img/56.jpg" alt="Red Rock" loading="lazy"><span class="ex"><span class="nw">iPhone 4</span> <i class="sep">·</i> <span class="nw">3.85mm ƒ2.8 1/914 ISO80</span> <i class="sep">·</i> <span class="nw">19:10</span></span></div></figure>
+<div class="txt"><p class="verse">The <span class="nw">evening sun</span><br>shows the red inside <span class="nw">the rock.</span></p>
+<p class="meta"><span class="nw ttl">Red Rock</span><i class="sep"> · </i><span class="nw">6 Aug 2014</span><i class="sep"> · </i><span class="nw">Rocher de Roquebrune, Provence</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/57.jpg 1200w, v7/img/57.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1344" style="--r:1.3393" src="v7/img/57.jpg" alt="Glacier Lake" loading="lazy"><span class="ex"><span class="nw">iPhone 4</span> <i class="sep">·</i> <span class="nw">3.85mm ƒ2.8 1/120 ISO80</span> <i class="sep">·</i> <span class="nw">19:16</span></span></div></figure>
+<div class="txt"><p class="verse">Where the <span class="nw">glacier withdrew,</span><br>a milky <span class="nw">lake remained.</span></p>
+<p class="meta"><span class="nw ttl">Glacier Lake</span><i class="sep"> · </i><span class="nw">7 Aug 2014</span><i class="sep"> · </i><span class="nw">Susten Pass, Switzerland</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/58.jpg 1200w, v7/img/58.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/58.jpg" alt="Meadow below the Peaks" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">64mm ƒ14 1/160 ISO200</span> <i class="sep">·</i> <span class="nw">10:17</span></span></div></figure>
+<div class="txt"><p class="verse">Beneath the <span class="nw">snowy peaks</span><br>summer <span class="nw">stays green.</span></p>
+<p class="meta"><span class="nw ttl">Meadow below the Peaks</span><i class="sep"> · </i><span class="nw">8 Aug 2014</span><i class="sep"> · </i><span class="nw">Jungfrau region, Switzerland</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/59.jpg 1200w, v7/img/59.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/59.jpg" alt="Mountain of Clouds" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">51mm ƒ14 1/250 ISO200</span> <i class="sep">·</i> <span class="nw">10:51</span></span></div></figure>
+<div class="txt"><p class="verse">While the clouds <span class="nw">went by,</span><br>the mountain <span class="nw">never moved.</span></p>
+<p class="meta"><span class="nw ttl">Mountain of Clouds</span><i class="sep"> · </i><span class="nw">8 Aug 2014</span><i class="sep"> · </i><span class="nw">Below the Jungfrau</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/60.jpg 1200w, v7/img/60.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/60.jpg" alt="Wall of Ice" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">70mm ƒ14 1/80 ISO200</span> <i class="sep">·</i> <span class="nw">10:54</span></span></div></figure>
+<div class="txt"><p class="verse">Even <span class="nw">in midsummer</span><br>the mountain keeps <span class="nw">its winter.</span></p>
+<p class="meta"><span class="nw ttl">Wall of Ice</span><i class="sep"> · </i><span class="nw">8 Aug 2014</span><i class="sep"> · </i><span class="nw">Jungfrau region, Switzerland</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/61.jpg 1200w, v7/img/61.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/61.jpg" alt="White Fall" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF16-35mm f/2.8L II</span> <i class="sep">·</i> <span class="nw">35mm ƒ16 1/60 ISO100</span> <i class="sep">·</i> <span class="nw">17:32</span></span></div></figure>
+<div class="txt"><p class="verse">The mountain<br>measures its height <span class="nw">in water.</span></p>
+<p class="meta"><span class="nw ttl">White Fall</span><i class="sep"> · </i><span class="nw">8 Aug 2014</span><i class="sep"> · </i><span class="nw">Trail below the Eiger Glacier</span></p></div></article></section>
+<section class="room" id="room9"><div class="fade"><p class="room-no">Room 9</p><h2>Field and Path</h2><p class="room-text">A path does not divide a field; it <span class="nw">crosses it.</span></p></div></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/62.jpg 1200w, v7/img/62.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/62.jpg" alt="Village below the Castle" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">46mm ƒ13 1/200 ISO400</span> <i class="sep">·</i> <span class="nw">11:03</span></span></div></figure>
+<div class="txt"><p class="verse">Seen from <span class="nw">the castle,</span><br>the village is a <span class="nw">single map.</span></p>
+<p class="meta"><span class="nw ttl">Village below the Castle</span><i class="sep"> · </i><span class="nw">27 Jul 2014</span><i class="sep"> · </i><span class="nw">From the Alcázar of Segovia</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/63.jpg 1200w, v7/img/63.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1178" style="--r:1.5280" src="v7/img/63.jpg" alt="Sunflower Field" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">42mm ƒ14 1/320 ISO400</span> <i class="sep">·</i> <span class="nw">11:22</span></span></div></figure>
+<div class="txt"><p class="verse">Above <span class="nw">bowing sunflowers</span><br>a road stops in <span class="nw">the sky.</span></p>
+<p class="meta"><span class="nw ttl">Sunflower Field</span><i class="sep"> · </i><span class="nw">31 Jul 2014</span><i class="sep"> · </i><span class="nw">On the road from Portugal to Spain</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/64.jpg 1200w, v7/img/64.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/64.jpg" alt="Wind in the Grass" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF16-35mm f/2.8L II</span> <i class="sep">·</i> <span class="nw">16mm ƒ14 1/125 ISO400</span> <i class="sep">·</i> <span class="nw">19:00</span></span></div></figure>
+<div class="txt"><p class="verse">The wind <span class="nw">is unseen;</span><br>the grass draws <span class="nw">its shape.</span></p>
+<p class="meta"><span class="nw ttl">Wind in the Grass</span><i class="sep"> · </i><span class="nw">29 Jul 2014</span><i class="sep"> · </i><span class="nw">Cabo da Roca</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/65.jpg 1200w, v7/img/65.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/65.jpg" alt="Path under Blossoms" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">70mm ƒ11 1/50 ISO1600</span> <i class="sep">·</i> <span class="nw">10:03</span></span></div></figure>
+<div class="txt"><p class="verse">When flowers become <span class="nw">a roof,</span><br>a path is <span class="nw">walked slowly.</span></p>
+<p class="meta"><span class="nw ttl">Path under Blossoms</span><i class="sep"> · </i><span class="nw">2 Aug 2014</span><i class="sep"> · </i><span class="nw">Generalife, Granada</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/66.jpg 1200w, v7/img/66.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/66.jpg" alt="End of the Garden" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">65mm ƒ14 1/400 ISO400</span> <i class="sep">·</i> <span class="nw">13:49</span></span></div></figure>
+<div class="txt"><p class="verse">A straight path <span class="nw">feels long</span><br>because it shows <span class="nw">its end.</span></p>
+<p class="meta"><span class="nw ttl">End of the Garden</span><i class="sep"> · </i><span class="nw">11 Aug 2014</span><i class="sep"> · </i><span class="nw">Gardens of Versailles</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/67.jpg 1200w, v7/img/67.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/67.jpg" alt="Corridor of Trees" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">70mm ƒ14 1/10 ISO800</span> <i class="sep">·</i> <span class="nw">18:55</span></span></div></figure>
+<div class="txt"><p class="verse">When trees stand <span class="nw">in rows,</span><br>even shade becomes <span class="nw">a path.</span></p>
+<p class="meta"><span class="nw ttl">Corridor of Trees</span><i class="sep"> · </i><span class="nw">13 Aug 2014</span><i class="sep"> · </i><span class="nw">Bordeaux</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/68.jpg 1200w, v7/img/68.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/68.jpg" alt="Empty Benches" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ14 1/160 ISO200</span> <i class="sep">·</i> <span class="nw">07:34</span></span></div></figure>
+<div class="txt"><p class="verse">A morning no one has <span class="nw">sat in</span><br>faces <span class="nw">the mountains.</span></p>
+<p class="meta"><span class="nw ttl">Empty Benches</span><i class="sep"> · </i><span class="nw">8 Aug 2014</span><i class="sep"> · </i><span class="nw">Axalp, above Lake Brienz</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/69.jpg 1200w, v7/img/69.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1013" style="--r:1.7769" src="v7/img/69.jpg" alt="One Tree" loading="lazy"><span class="ex"><span class="nw">Galaxy Tab Pro 8.4</span> <i class="sep">·</i> <span class="nw">3.4mm ƒ2.4 1/1020 ISO40</span> <i class="sep">·</i> <span class="nw">16:26</span></span></div></figure>
+<div class="txt"><p class="verse">At the end of an <span class="nw">overcast road</span><br>stood a <span class="nw">single tree.</span></p>
+<p class="meta"><span class="nw ttl">One Tree</span><i class="sep"> · </i><span class="nw">14 Aug 2014</span><i class="sep"> · </i><span class="nw">Toward the Pyrenees, south-west France</span></p></div></article></section>
+<section class="room" id="room10"><div class="fade"><p class="room-no">Room 10</p><h2>Light</h2><p class="room-text">Light is seen only where there <span class="nw">is dark.</span></p></div></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/70.jpg 1200w, v7/img/70.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="981" style="--r:1.8349" src="v7/img/70.jpg" alt="Sunset on Departure" loading="lazy"><span class="ex"><span class="nw">Galaxy Tab Pro 8.4</span> <i class="sep">·</i> <span class="nw">3.4mm ƒ2.4 1/60 ISO50</span> <i class="sep">·</i> <span class="nw">21:51</span></span></div></figure>
+<div class="txt"><p class="verse">The first <span class="nw">day’s sun</span><br>hung from <span class="nw">the wingtip.</span></p>
+<p class="meta"><span class="nw ttl">Sunset on Departure</span><i class="sep"> · </i><span class="nw">25 Jul 2014</span><i class="sep"> · </i><span class="nw">In the sky on the way to Madrid</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/71.jpg 1200w, v7/img/71.jpg 1159w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1159" height="1800" style="--r:0.6439" src="v7/img/71.jpg" alt="Arched Corridor" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">70mm ƒ7.1 1/640 ISO3200</span> <i class="sep">·</i> <span class="nw">19:21</span></span></div></figure>
+<div class="txt"><p class="verse">Light <span class="nw">and shade</span><br>take turns <span class="nw">counting steps.</span></p>
+<p class="meta"><span class="nw ttl">Arched Corridor</span><i class="sep"> · </i><span class="nw">3 Aug 2014</span><i class="sep"> · </i><span class="nw">Montjuïc, Barcelona</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/72.jpg 1200w, v7/img/72.jpg 1129w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1129" height="1800" style="--r:0.6272" src="v7/img/72.jpg" alt="Brick Hollow" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">28mm ƒ4.5 1/8 ISO6400</span> <i class="sep">·</i> <span class="nw">17:32</span></span></div></figure>
+<div class="txt"><p class="verse">Even underground<br>a warm <span class="nw">light lives.</span></p>
+<p class="meta"><span class="nw ttl">Brick Hollow</span><i class="sep"> · </i><span class="nw">3 Aug 2014</span><i class="sep"> · </i><span class="nw">Palau Güell, Barcelona</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/73.jpg 1200w, v7/img/73.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1196" style="--r:1.5050" src="v7/img/73.jpg" alt="On the Bridge" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">52mm ƒ11 1/60 ISO4000</span> <i class="sep">·</i> <span class="nw">21:23</span></span></div></figure>
+<div class="txt"><p class="verse">While the sun <span class="nw">went down</span><br>someone stood on <span class="nw">the bridge.</span></p>
+<p class="meta"><span class="nw ttl">On the Bridge</span><i class="sep"> · </i><span class="nw">10 Aug 2014</span><i class="sep"> · </i><span class="nw">The Seine, Paris</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/74.jpg 1200w, v7/img/74.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/74.jpg" alt="Moon and River" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">51mm ƒ14 8s ISO200</span> <i class="sep">·</i> <span class="nw">21:33</span></span></div></figure>
+<div class="txt"><p class="verse">The <span class="nw">moon rises;</span><br>the river lays a road <span class="nw">of light.</span></p>
+<p class="meta"><span class="nw ttl">Moon and River</span><i class="sep"> · </i><span class="nw">10 Aug 2014</span><i class="sep"> · </i><span class="nw">The Seine by the Louvre, Paris</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/75.jpg 1200w, v7/img/75.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1198" style="--r:1.5025" src="v7/img/75.jpg" alt="Station at Dusk" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ11 1/20 ISO4000</span> <i class="sep">·</i> <span class="nw">21:21</span></span></div></figure>
+<div class="txt"><p class="verse">At a station the trains <span class="nw">have left,</span><br>the moon had <span class="nw">arrived first.</span></p>
+<p class="meta"><span class="nw ttl">Station at Dusk</span><i class="sep"> · </i><span class="nw">10 Aug 2014</span><i class="sep"> · </i><span class="nw">Musée d’Orsay, Paris</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/76.jpg 1200w, v7/img/76.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1000" style="--r:1.8000" src="v7/img/76.jpg" alt="Sunset under the Overpass" loading="lazy"><span class="ex"><span class="nw">Galaxy Tab Pro 8.4</span> <i class="sep">·</i> <span class="nw">3.4mm ƒ2.4 1/120 ISO80</span> <i class="sep">·</i> <span class="nw">21:08</span></span></div></figure>
+<div class="txt"><p class="verse">The end of <span class="nw">a day</span><br>passes beneath <span class="nw">the bridge.</span></p>
+<p class="meta"><span class="nw ttl">Sunset under the Overpass</span><i class="sep"> · </i><span class="nw">14 Aug 2014</span><i class="sep"> · </i><span class="nw">On the road to Madrid</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/77.jpg 1200w, v7/img/77.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1009" style="--r:1.7839" src="v7/img/77.jpg" alt="Wet Apron" loading="lazy"><span class="ex"><span class="nw">Galaxy Tab Pro 8.4</span> <i class="sep">·</i> <span class="nw">3.4mm ƒ2.4 1/15 ISO400</span> <i class="sep">·</i> <span class="nw">09:15</span></span></div></figure>
+<div class="txt"><p class="verse">Wet ground<br>shows every <span class="nw">light twice.</span></p>
+<p class="meta"><span class="nw ttl">Wet Apron</span><i class="sep"> · </i><span class="nw">15 Aug 2014</span><i class="sep"> · </i><span class="nw">Sheremetyevo Airport, Moscow</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/78.jpg 1200w, v7/img/78.jpg 1344w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1344" height="1800" style="--r:0.7467" src="v7/img/78.jpg" alt="The Way Home" loading="lazy"><span class="ex"><span class="nw">iPhone 4</span> <i class="sep">·</i> <span class="nw">3.85mm ƒ2.8 1/413 ISO80</span> <i class="sep">·</i> <span class="nw">02:11</span></span></div></figure>
+<div class="txt"><p class="verse">One <span class="nw">round window</span><br>held <span class="nw">twenty-three days.</span></p>
+<p class="meta"><span class="nw ttl">The Way Home</span><i class="sep"> · </i><span class="nw">16 Aug 2014</span><i class="sep"> · </i><span class="nw">In the sky on the way back to Incheon</span></p></div></article></section>
+<footer><p class="end">Summer passes; its grain remains.</p>
+<p>All photographs were taken in the summer of 2014. Nothing was removed and nothing was added <span class="nw">in editing.</span></p>
+<p>Shooting data come from the original files; times are given in local time.</p>
+<p>The background music was composed for this exhibition.</p>
+<p class="small">© 2026 Damiano · Silver Anniversary Journey. The photographs and texts in this exhibition are protected by copyright. They may not be copied, distributed or used commercially without permission.</p></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.25});
+document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+const bar=document.getElementById('bar'),nav=document.getElementById('nav'),links=[...nav.querySelectorAll('a:not([lang])')];
+const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+let rq=0;addEventListener('scroll',()=>{if(rq)return;rq=requestAnimationFrame(upd)},{passive:true});let tops=[],dk=[],maxS=1;function meas(){const y=scrollY;tops=secs.map(s=>s.getBoundingClientRect().top+y);dk=[...document.querySelectorAll('section.room,footer')].map(e=>{const r=e.getBoundingClientRect();return [r.top+y,r.bottom+y]});maxS=Math.max(1,document.documentElement.scrollHeight-innerHeight)}meas();addEventListener('resize',meas);addEventListener('load',meas);function upd(){rq=0;const h=document.documentElement;bar.style.transform='scaleX('+(scrollY/maxS)+')';
+nav.classList.toggle('hide',scrollY<innerHeight*.6);const ny=scrollY+24;nav.classList.toggle('dark',dk.some(r=>ny>=r[0]&&ny<r[1]));
+let k=-1;const y=scrollY+innerHeight*.5;tops.forEach((t,i)=>{if(t<y)k=i});links.forEach((a,i)=>a.classList.toggle('on',i===k));}
+const au=document.getElementById('bgm'),sb=document.getElementById('snd'),lb=sb.querySelector('.lb');let on=false,tm=null;
+function ramp(to,ms,done){clearInterval(tm);const st=au.volume,t0=performance.now();tm=setInterval(()=>{const k=Math.min(1,(performance.now()-t0)/ms);au.volume=st+(to-st)*k;if(k>=1){clearInterval(tm);done&&done()}},40)}
+function play(){au.volume=0;au.play().then(()=>{on=true;lb.textContent='Sound off';ramp(.55,3000)}).catch(()=>{})}
+function stop(){on=false;lb.textContent='Sound on';ramp(0,1500,()=>au.pause())}
+sb.onclick=()=>on?stop():play();
+document.getElementById('listen').onclick=()=>{if(!on)play();document.getElementById('prologue').scrollIntoView({behavior:'smooth'})};
+document.addEventListener('visibilitychange',()=>{if(!on)return;if(document.hidden)au.pause();else au.play()});
+const zv=document.createElement('div');zv.id='lb';zv.innerHTML='<img alt=""><button class="x" aria-label="Close">×</button>';document.body.appendChild(zv);const li=zv.querySelector('img');
+function lbClose(){zv.classList.remove('on');document.documentElement.classList.remove('lbon');li.removeAttribute('src')}
+document.addEventListener('click',e=>{const ph=e.target.closest('.ph');if(!ph)return;const im=ph.querySelector('img');if(!im)return;li.alt=im.alt;li.src=im.currentSrc||im.src;
+const big=im.getAttribute('src').replace(/^v7\/img(_m)?\//,'v7/img_l/');const pre=new Image();pre.onload=()=>{if(zv.classList.contains('on')&&li.dataset.k===big)li.src=big};li.dataset.k=big;pre.src=big;
+zv.classList.add('on');document.documentElement.classList.add('lbon');history.pushState({zv:1},'')});
+zv.addEventListener('click',()=>{if(history.state&&history.state.zv)history.back();else lbClose()});
+addEventListener('popstate',()=>{if(zv.classList.contains('on'))lbClose()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&zv.classList.contains('on'))zv.click()});
+document.addEventListener('contextmenu',e=>{if(e.target.closest('figure,.ph,.cover,#lb'))e.preventDefault()});document.addEventListener('dragstart',e=>{if(e.target.tagName==='IMG')e.preventDefault()});
+</script></body></html>

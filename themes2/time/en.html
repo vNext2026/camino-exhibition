@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><script>(function(){var d=document.documentElement,w=-1,h=-1,moved=false;function s(){var W=innerWidth,H=innerHeight;if(H<200)return;if(W!==w||(!moved&&H!==h)){w=W;h=H;d.style.setProperty('--vh',(H/100)+'px')}}s();addEventListener('resize',s);addEventListener('scroll',function(){if(scrollY>40)moved=true},{passive:true});document.addEventListener('DOMContentLoaded',s);addEventListener('load',s);addEventListener('pageshow',s);[100,300,700,1500].forEach(function(t){setTimeout(s,t)});addEventListener('orientationchange',function(){w=-1;setTimeout(s,300)})})()</script><meta name="author" content="Damiano"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Time — one of four theme books (second series) from A Span of the Camino. Photographs and words by Damiano. Two pilgrimages, Camino Francés 800 km.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="A Span of Camino · Time II"><meta property="og:title" content="A Span of Camino · Time II"><meta property="og:description" content="Time — one of four theme books (second series) from A Span of the Camino. Photographs and words by Damiano. Two pilgrimages, Camino Francés 800 km.">
+<meta property="og:url" content="https://vnext2026.github.io/camino-exhibition/themes2/time/en.html"><meta property="og:image" content="https://vnext2026.github.io/camino-exhibition/themes2/time/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="A Span of Camino · Time II"><meta name="twitter:description" content="Time — one of four theme books (second series) from A Span of the Camino. Photographs and words by Damiano. Two pilgrimages, Camino Francés 800 km."><meta name="twitter:image" content="https://vnext2026.github.io/camino-exhibition/themes2/time/og.jpg">
+<title>A Span of Camino · Time II</title>
+<style>
+@font-face{font-family:"GowunBatang";src:url(fonts/gowun_tb2_v2.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Pretendard";src:url(fonts/pret_tb2_v2.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"EBGaramond";src:url(fonts/ebg.woff2) format("woff2");font-weight:400 600;font-display:swap}
+@font-face{font-family:"EBGaramond";src:url(fonts/ebg-i.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+:root{--bg:#f4efe6;--ink:#2b2621;--mute:#8a7f72;--dark:#1d1a17;--line:#d9cfc0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"EBGaramond","Iowan Old Style",Palatino,Georgia,serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;gap:1.4rem;justify-content:center;padding:.9rem 1rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:.78rem;letter-spacing:.04em;background:linear-gradient(var(--bg) 60%,transparent);transition:opacity .4s}
+nav a{color:var(--mute);text-decoration:none} nav a.on{color:var(--ink)}
+nav.hide{opacity:0;pointer-events:none}
+#bar{position:fixed;top:0;left:0;height:2px;background:#b0742f;width:0;z-index:11}
+.cover{height:calc(var(--vh,1vh)*100);position:relative;display:flex;align-items:flex-end;justify-content:center;color:#fff;text-align:center;overflow:hidden}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.62)}
+.cover .t{position:relative;padding-bottom:calc(var(--vh,1vh)*16)}
+.cover h1{font-size:clamp(2.2rem,6vw,4.2rem);font-weight:400;letter-spacing:.03em}
+.cover .sub{margin-top:.8rem;font-size:clamp(.95rem,2vw,1.15rem);letter-spacing:.05em;opacity:.9;font-style:italic}
+.cover .yrs{margin-top:2.4rem;font-size:.8rem;letter-spacing:.18em;opacity:.75}
+.cover .hint{position:absolute;bottom:calc(var(--vh,1vh)*3);left:0;right:0;font-size:.75rem;letter-spacing:.18em;opacity:.7;animation:b 2.4s infinite}
+@keyframes b{50%{transform:translateY(6px)}}
+.room{min-height:calc(var(--vh,1vh)*100);display:flex;align-items:center;justify-content:center;text-align:center;padding:calc(var(--vh,1vh)*12) 8vw;background:var(--dark);color:#efe7da}
+.room .room-no{font-size:.8rem;letter-spacing:.2em;color:#b9a98f;margin-bottom:1.2rem}
+.room h2{font-size:clamp(1.7rem,4vw,2.7rem);font-weight:400;letter-spacing:.01em;margin-bottom:2rem;text-wrap:balance}
+.room-text{max-width:34rem;margin:0 auto;font-size:clamp(1.08rem,1.9vw,1.24rem);color:#d8cdbb;line-height:1.65;text-wrap:pretty}
+.work{min-height:calc(var(--vh,1vh)*100);display:flex;align-items:center;justify-content:center;padding:calc(var(--vh,1vh)*10) 5vw}
+figure{text-align:center}
+.work img{display:block;margin:0 auto;max-width:min(92vw,1400px);max-height:calc(var(--vh,1vh)*78);width:auto;height:auto;box-shadow:0 18px 40px -22px rgba(0,0,0,.45)}
+.verse{margin-top:1.6rem;font-size:clamp(1.15rem,2vw,1.38rem);line-height:1.45}
+.meta{margin-top:1.1rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:min(.74rem,3.05vw);letter-spacing:0;color:var(--mute)}
+.meta .ttl{color:var(--ink)}
+
+.ph{display:table;margin:0 auto}
+.ph .ex{display:table-caption;caption-side:bottom;text-align:right;padding-top:.35rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:min(.56rem,2.4vw);letter-spacing:0;color:var(--mute);opacity:.6;line-height:1.4;white-space:nowrap}
+.ph .ex .sep{opacity:.6}
+.pair>div{width:100%;text-align:center}
+.pair-ttl{font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:.8rem;letter-spacing:.12em;color:var(--mute);margin-bottom:2rem}
+.pair-row{display:flex;gap:2.5vw;justify-content:center;align-items:flex-end}
+.pair-row figure{flex:0 1 auto}
+.pair img{max-width:44vw;max-height:calc(var(--vh,1vh)*66)}
+.tag{margin-top:.9rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:min(.7rem,3.1vw);letter-spacing:0;color:var(--mute)}
+.fade{opacity:0;transform:translateY(24px);transition:opacity 1.4s ease,transform 1.4s ease}
+.fade.in{opacity:1;transform:none}
+footer{padding:calc(var(--vh,1vh)*16) 8vw calc(var(--vh,1vh)*10);text-align:center;background:var(--dark);color:#bfb3a1;font-size:.85rem;line-height:2}
+footer .end{font-size:1.4rem;color:#efe7da;letter-spacing:.02em;margin-bottom:2.5rem}
+footer .small{margin-top:2.5rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:.72rem;color:#8d8272}
+@media (max-width:720px){.pair-row{flex-direction:column;align-items:center;gap:2.2rem}.pair img{max-width:90vw;max-height:calc(var(--vh,1vh)*52)}nav{gap:.9rem;font-size:.7rem}}
+#snd{position:fixed;right:1.2rem;bottom:1.2rem;z-index:12;border:1px solid rgba(120,110,95,.45);background:rgba(244,239,230,.85);backdrop-filter:blur(6px);color:var(--ink);border-radius:999px;padding:.55rem 1rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:.78rem;letter-spacing:.03em;cursor:pointer}
+#snd .ic{display:inline-block;width:.9em;margin-right:.35em}
+.cover .listen{margin-top:2rem;display:inline-block;border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:.5rem 1.3rem;font-size:.85rem;letter-spacing:.08em;color:#fff;background:transparent;cursor:pointer;font-family:inherit}
+
+body{word-break:keep-all;overflow-wrap:break-word;-webkit-hyphens:none;hyphens:none}
+h1,h2,.sub,.yrs,.verse,.pair-ttl,.end{text-wrap:balance}
+.room-text,footer p{text-wrap:pretty}
+.nw{white-space:nowrap}
+.sep{font-style:normal}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media (max-width:360px){nav{gap:.6rem;font-size:.64rem}}
+.ph .ex{max-width:100%}
+/* v19 panel */
+:root{--wall:#e6dfd2;--paper:#fbf8f2;--pd:clamp(14px,3vw,40px)}
+.work{background:var(--wall);padding:calc(var(--vh,1vh)*8) 3vw;min-height:calc(var(--vh,1vh)*100)}
+.panel{background:var(--paper);width:fit-content;max-width:96vw;margin:0 auto;padding:var(--pd) var(--pd) calc(var(--pd)*.9);border:1px solid #ddd3c3;box-shadow:0 1px 2px rgba(60,40,20,.06),0 30px 60px -36px rgba(60,40,20,.5)}
+.phd{display:flex;justify-content:space-between;gap:1rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:min(.62rem,2.7vw);letter-spacing:.12em;color:var(--mute);margin-bottom:calc(var(--pd)*.55);white-space:nowrap}
+.panel figure{text-align:center}
+.work .panel img{max-width:min(calc(96vw - 2*var(--pd) - 2px),1000px);max-height:min(calc(var(--vh,1vh)*58),calc(calc(var(--vh,1vh)*100) - 25rem));box-shadow:none}
+.txt{width:0;min-width:100%;text-align:center}
+.panel .verse{margin:clamp(1.4rem,calc(var(--vh,1vh)*3.5),2.4rem) auto 0;max-width:30em}
+.panel .verse::before{content:"";display:block;width:1.8rem;height:1px;background:#c8b9a2;margin:0 auto 1.2rem}
+.sig{margin-top:clamp(1.2rem,calc(var(--vh,1vh)*3.5),2.2rem);text-align:right}
+.sn{display:inline-flex;align-items:center;gap:.5rem}
+.sig .ttl{font-size:clamp(.95rem,1.7vw,1.08rem);letter-spacing:.03em;color:var(--ink)}
+.seal{display:inline-grid;place-items:center;width:1.3rem;height:1.3rem;border:1.5px solid #a3412f;color:#a3412f;font-family:"GowunBatang",serif;font-size:.72rem;line-height:1;border-radius:2px;transform:rotate(-4deg);opacity:.82}
+.panel .meta{margin-top:.25rem;font-size:min(.66rem,2.9vw);letter-spacing:0;text-align:right}
+.pair .panel .pair-row{display:flex;gap:calc(var(--pd)*.6);align-items:flex-end}
+.work.pair .panel img{max-width:min(calc(46vw - 2*var(--pd)),640px);max-height:min(calc(var(--vh,1vh)*50),calc(calc(var(--vh,1vh)*100) - 25rem))}
+.panel .tag{margin-top:.55rem;text-align:left;font-size:min(.66rem,2.9vw);letter-spacing:0}
+.panel .tag b{font-weight:400;color:var(--ink);margin-right:.35rem}
+.pair-ttl{display:none}
+@media (max-width:720px){.work{padding:calc(var(--vh,1vh)*6) 2vw}.pair .panel .pair-row{flex-direction:column;align-items:center;gap:1.4rem}.work.pair .panel img{max-width:calc(96vw - 2*var(--pd) - 2px);max-height:calc(var(--vh,1vh)*46)}}
+
+/* v21 composed page (no panel frame) */
+.work{background:var(--bg);padding:calc(var(--vh,1vh)*7) 5vw;min-height:calc(var(--vh,1vh)*100);min-height:calc(var(--vh,1vh)*100)}
+.panel{background:none;border:0;box-shadow:none;padding:0;max-width:96vw}
+.work .panel img{max-width:min(90vw,1100px);max-height:min(calc(var(--vh,1vh)*58),calc(calc(var(--vh,1vh)*100) - 23rem));box-shadow:0 22px 44px -30px rgba(40,30,20,.55)}
+.work.pair .panel img{max-width:min(44vw,640px);max-height:min(calc(var(--vh,1vh)*54),calc(calc(var(--vh,1vh)*100) - 22rem))}
+.panel .verse{margin:clamp(1.8rem,calc(var(--vh,1vh)*5),2.8rem) auto 0}
+.panel .verse::before{width:1.4rem;margin:0 auto 1.3rem;background:#cdbfa9}
+.panel .meta{margin-top:clamp(1.1rem,calc(var(--vh,1vh)*3),1.7rem);text-align:center;font-size:min(.78rem,3.05vw)}
+.panel .meta .ttl{color:var(--ink)}
+.panel .tag{text-align:center}
+@media (max-width:720px){.work{padding:calc(var(--vh,1vh)*6) 4vw}.work .panel img{max-width:92vw}.work.pair .panel img{max-width:92vw;max-height:calc(var(--vh,1vh)*40)}}
+
+/* v23 calm scroll: works never move or fade; room titles only a soft opacity fade */
+.work .fade{opacity:1;transform:none;transition:none}
+.room .fade{transform:none;transition:opacity .9s ease}
+html{scroll-behavior:auto}
+
+/* v24 save deterrent */
+img{-webkit-touch-callout:none;-webkit-user-drag:none;user-select:none;-webkit-user-select:none;pointer-events:none}
+
+/* v25 adaptive sizing for wide screens */
+@media (min-width:900px){
+ .work.ls .panel img{max-width:min(84vw,1600px);max-height:min(calc(var(--vh,1vh)*76),calc(calc(var(--vh,1vh)*100) - 15rem))}
+ .work.pair .panel img{max-width:min(45vw,900px);max-height:min(calc(var(--vh,1vh)*70),calc(calc(var(--vh,1vh)*100) - 17rem))}
+}
+@media (min-width:900px){
+ .work.pt .panel img{max-width:84vw;max-height:min(calc(var(--vh,1vh)*80),calc(calc(var(--vh,1vh)*100) - 8rem))}
+}
+
+/* v26 fluid type on wide screens: text grows with the photos */
+@media (min-width:900px){
+ .panel .verse{font-size:clamp(1.32rem,0.65rem + 1.05vw,1.85rem);line-height:1.6}
+ .panel .meta,.panel .tag{font-size:clamp(.8rem,0.3rem + 0.55vw,1rem)}
+ .ph .ex{font-size:clamp(.58rem,0.25rem + 0.4vw,.75rem)}
+ nav{font-size:clamp(.78rem,0.4rem + 0.4vw,.95rem)}
+ .room .room-no{font-size:clamp(.8rem,0.5rem + 0.35vw,1rem)}
+ .room h2{font-size:clamp(1.7rem,1rem + 2vw,3.4rem)}
+ .room-text{font-size:clamp(1.12rem,0.6rem + 0.9vw,1.55rem);max-width:min(44rem,60vw)}
+ footer{font-size:clamp(.85rem,0.55rem + 0.35vw,1.05rem)}
+ #snd{font-size:clamp(.78rem,0.45rem + 0.3vw,.92rem)}
+ .work.ls .panel img{max-height:min(calc(var(--vh,1vh)*76),calc(calc(var(--vh,1vh)*100) - 17rem))}
+}
+/* v33: 사진이 늦게 불러와져도 자리가 미리 잡히도록 — 크기 규칙은 v25–v27과 같음 */
+.ph img{--mw:min(90vw,1100px);--mh:min(calc(var(--vh,1vh)*58),calc(calc(var(--vh,1vh)*100) - 23rem))}
+.work.pair .ph img{--mw:min(44vw,640px);--mh:min(calc(var(--vh,1vh)*54),calc(calc(var(--vh,1vh)*100) - 22rem))}
+@media (max-width:720px){.ph img{--mw:92vw}.work.pair .ph img{--mw:92vw;--mh:calc(var(--vh,1vh)*40)}}
+@media (min-width:900px){.work.ls .ph img{--mw:min(84vw,1600px);--mh:min(calc(var(--vh,1vh)*76),calc(calc(var(--vh,1vh)*100) - 17rem))}.work.pair .ph img{--mw:min(45vw,900px);--mh:min(calc(var(--vh,1vh)*70),calc(calc(var(--vh,1vh)*100) - 17rem))}.work.pt .ph img{--mw:84vw;--mh:min(calc(var(--vh,1vh)*80),calc(calc(var(--vh,1vh)*100) - 8rem))}}
+.work .ph img{width:min(var(--mw),calc(var(--mh) * var(--r)));height:auto;aspect-ratio:var(--r)}
+/* v34: 가로 휴대폰 — 사진이 화면 높이를 거의 채우고, 글은 그 아래 */
+@media (orientation:landscape) and (max-height:540px){
+ .work{padding:3rem 4vw 1.6rem}
+ .work .panel .ph img{--mw:88vw;--mh:calc(calc(var(--vh,1vh)*100) - 5rem);max-width:none;max-height:none}
+ .work.pair .panel .ph img{--mw:44vw;--mh:min(calc(calc(var(--vh,1vh)*100) - 5rem),29vw);max-width:none;max-height:none}
+ .work.pair .pair-row{flex-direction:row;align-items:flex-start;gap:3vw}
+ .panel .verse{font-size:1rem;line-height:1.75;margin-top:1.6rem}
+ .panel .meta,.panel .tag{font-size:.72rem}
+ .panel .meta{margin-top:.9rem}
+ .ph .ex{font-size:.52rem}
+ nav{font-size:.72rem}
+}
+/* v35: 스크롤 부담 줄이기 */
+#bar{width:100%;transform:scaleX(0);transform-origin:0 0}
+#snd{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(244,239,230,.94)}
+/* v36: 세로 휴대폰 최적화 */
+nav{transition:opacity .4s,background-color .3s}
+nav.dark{background:linear-gradient(var(--dark) 60%,transparent)}
+nav.dark a{color:#8f8576}nav.dark a.on{color:#efe7da}
+@media (max-width:720px){
+ .work.pair .ph img{--mh:calc((calc(var(--vh,1vh)*100) - 21rem) / 2)}
+ .work.pair .panel .pair-row{gap:1rem}
+ .work.pair .panel .tag{margin-top:.35rem}
+ .work{padding:4.2rem 4vw 4.5rem}
+ #snd{right:.8rem;bottom:.8rem;padding:.5rem .62rem;letter-spacing:0;background:rgba(244,239,230,.9)}
+ #snd .lb{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ #snd .ic{margin:0;width:1em;text-align:center}
+ .cover h1{letter-spacing:.06em}
+ .cover .sub{letter-spacing:.08em}
+ .cover .yrs{letter-spacing:.12em}
+}
+/* v37: 크게 보기 */
+.ph{cursor:zoom-in}
+#lb{position:fixed;inset:0;z-index:50;background:#0e0c0b;display:none;align-items:center;justify-content:center;cursor:zoom-out}
+#lb.on{display:flex}
+#lb img{display:block;max-width:100vw;max-height:calc(var(--vh,1vh)*100);max-height:calc(var(--vh,1vh)*100);width:auto;height:auto}
+#lb .x{position:absolute;top:max(.5rem,env(safe-area-inset-top));right:.7rem;background:none;border:0;color:#efe7da;opacity:.75;font:300 1.9rem/1 "Pretendard",-apple-system,sans-serif;padding:.4rem .6rem;cursor:pointer}
+html.lbon,html.lbon body{overflow:hidden}
+.cover .by{margin-top:1.3rem;font-size:clamp(.82rem,1.6vw,1rem);letter-spacing:.04em;opacity:.88}
+.cover .by+.yrs{margin-top:1.6rem}
+.cover .by{text-wrap:balance;max-width:min(30rem,90vw);margin-left:auto;margin-right:auto}
+.nw{white-space:nowrap}
+.panel .verse,.room-text{text-wrap:balance}
+
+/* v43: 크게 보기는 실제 보이는 높이에 맞춤 */
+#lb img{max-height:100dvh}
+@media (max-width:720px) and (orientation:portrait){.panel .verse{font-size:calc(4.1vw / var(--tz,1));line-height:1.72}.panel .meta,.panel .tag{font-size:calc(3.05vw / var(--tz,1))}.ph .ex{font-size:calc(2.3vw / var(--tz,1))}.room-text{font-size:calc(3.95vw / var(--tz,1))}}
+nav a{white-space:nowrap}
+</style><script>(function(){function sp(f){var p=document.querySelector('.panel .verse')||document.body,t=document.createElement('span');t.style.cssText='position:absolute;visibility:hidden;left:-999px;top:0;line-height:1;font-family:serif;white-space:nowrap;font-size:'+f;t.textContent='M';p.appendChild(t);var h=t.getBoundingClientRect().height;t.remove();return h}function m(){if(!document.body)return;var d=document.documentElement,r1=sp('100px')/100,r2=sp('medium')/16/r1;if(!(r1>0.5&&r1<4))r1=1;if(!(r2>0.5&&r2<4))r2=1;if(r1>1.03)d.style.setProperty('--tz',r1.toFixed(3));else d.style.removeProperty('--tz');if(r1*r2>1.03||r1*r2<0.97)d.style.fontSize=(100/(r1*r2)).toFixed(2)+'%';else d.style.fontSize=''}if(document.body)m();document.addEventListener('DOMContentLoaded',m);addEventListener('load',m);[300,1000,2500,5000].forEach(function(x){setTimeout(m,x)});addEventListener('resize',m);document.addEventListener('visibilitychange',function(){if(!document.hidden)m()})})()</script></head><body>
+<div id="bar"></div><audio id="bgm" src="audio/bgm.mp3" loop preload="auto"></audio><button id="snd" aria-label="Background music"><span class="ic">♪</span><span class="lb">Sound on</span></button>
+<nav id="nav" class="hide"><a href="#room1">Dark</a><a href="#room2">Sunrise</a><a href="#room3">Noon to Night</a><a href="#room4">Twice</a><a href="index.html" lang="ko" onclick="try{localStorage.setItem('hb_lang','ko')}catch(e){}">한국어</a></nav>
+<header class="cover"><img decoding="async" fetchpriority="high" srcset="imgm/T22.jpg 1200w, img/T22.jpg 2200w" sizes="100vw" width="2200" height="1650" src="img/T22.jpg" alt="" style="object-position:50% 50%"><div class="t"><p class="yrs">A Span of the Camino · Theme Books II</p><h1>Time</h1><p class="by">Photographs and words <span class="nw">by Damiano</span></p><p class="yrs">Two pilgrimages · Camino Francés, 800 km</p><button class="listen" id="listen">♪ View with sound</button></div><p class="hint">Scroll slowly</p></header>
+<section class="room" id="room1"><div class="fade"><p class="room-no">Chapter 1</p><h2>While It Is Still Dark</h2><p class="room-text">A pilgrim rises before the sun. We shouldered our packs while stars, moon and streetlamps still lit <span class="nw">the road.</span></p></div></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T57.jpg 1200w, img/T57.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/T57.jpg" alt="Stars Before Sunrise" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">24mm(1×) ƒ1.8 1/1 ISO12500</span> <i class="sep">·</i> <span class="nw">ProRAW</span> <i class="sep">·</i> <span class="nw">06:41</span> <i class="sep">·</i> <span class="nw">1,300m</span></span></div></figure>
+<div class="txt"><p class="verse">On the mountaintop, with the village <span class="nw">lights out,</span><br>the stars were still lighting <span class="nw">the road.</span></p>
+<p class="meta"><span class="nw ttl">Stars Before Sunrise</span><i class="sep"> · </i><span class="nw">O Cebreiro</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T150.jpg 1200w, img/T150.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/T150.jpg" alt="Moonlit Path" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">14mm(0.5×) ƒ2.2 1/2 ISO3200</span> <i class="sep">·</i> <span class="nw">06:13</span> <i class="sep">·</i> <span class="nw">952m</span></span></div></figure>
+<div class="txt"><p class="verse">When I switched off <span class="nw">the torch,</span><br>the moon lit the dirt <span class="nw">road white.</span></p>
+<p class="meta"><span class="nw ttl">Moonlit Path</span><i class="sep"> · </i><span class="nw">Atapuerca</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T109.jpg 1200w, img/T109.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/T109.jpg" alt="Leaving Before Dawn" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">26mm(1×) ƒ1.6 1/18 ISO640</span> <i class="sep">·</i> <span class="nw">06:02</span> <i class="sep">·</i> <span class="nw">450m</span></span></div></figure>
+<div class="txt"><p class="verse">Only a few streetlamps <span class="nw">were awake.</span><br>The village never knew <span class="nw">we left.</span></p>
+<p class="meta"><span class="nw ttl">Leaving Before Dawn</span><i class="sep"> · </i><span class="nw">Los Arcos</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T90.jpg 1200w, img/T90.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/T90.jpg" alt="The Last Streetlamp" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">103mm(4.3×) ƒ1.8 1/40 ISO500</span> <i class="sep">·</i> <span class="nw">07:36</span> <i class="sep">·</i> <span class="nw">732m</span></span></div></figure>
+<div class="txt"><p class="verse">The village ends at <span class="nw">this light.</span><br>After that, it was the sky’s turn <span class="nw">to brighten.</span></p>
+<p class="meta"><span class="nw ttl">The Last Streetlamp</span><i class="sep"> · </i><span class="nw">Grañón</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T56.jpg 1200w, img/T56.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/T56.jpg" alt="Moonset" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">204mm(7.8×) ƒ2.2 1/60 ISO500</span> <i class="sep">·</i> <span class="nw">06:49</span> <i class="sep">·</i> <span class="nw">483m</span></span></div></figure>
+<div class="txt"><p class="verse">The moon settles over <span class="nw">the wheat,</span><br>as if making room for <span class="nw">the sun.</span></p>
+<p class="meta"><span class="nw ttl">Moonset</span><i class="sep"> · </i><span class="nw">near Villatuerta</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T40.jpg 1200w, img/T40.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/T40.jpg" alt="First Light" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">29mm(1.2×) ƒ1.8 1/64 ISO200</span> <i class="sep">·</i> <span class="nw">07:12</span> <i class="sep">·</i> <span class="nw">863m</span></span></div></figure>
+<div class="txt"><p class="verse">Looking back, I saw the sky brightening beyond <span class="nw">the hills.</span><br>On the first day, the sun rose <span class="nw">behind us.</span></p>
+<p class="meta"><span class="nw ttl">First Light</span><i class="sep"> · </i><span class="nw">on the way to Orisson</span></p></div></article></section>
+<section class="room" id="room2"><div class="fade"><p class="room-no">Chapter 2</p><h2>Where the Sun Comes From</h2><p class="room-text">For someone walking west, the sun always comes from behind. So I kept <span class="nw">turning around.</span></p></div></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T48.jpg 1200w, img/T48.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="786" style="--r:2.2901" src="img/T48.jpg" alt="Sun on the Pass" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">26mm(1×) ƒ1.6 1/796 ISO125</span> <i class="sep">·</i> <span class="nw">07:07</span> <i class="sep">·</i> <span class="nw">744m</span></span></div></figure>
+<div class="txt"><p class="verse">The sun reached the top of <span class="nw">the pass.</span><br>The path, cold all night, grew <span class="nw">warm again.</span></p>
+<p class="meta"><span class="nw ttl">Sun on the Pass</span><i class="sep"> · </i><span class="nw">Alto del Perdón</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T117.jpg 1200w, img/T117.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/T117.jpg" alt="Dawn Channel" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">25mm(1×) ƒ2.4 1/197 ISO32</span> <i class="sep">·</i> <span class="nw">07:07</span> <i class="sep">·</i> <span class="nw">546m</span></span></div></figure>
+<div class="txt"><p class="verse">The water channel runs straight to <span class="nw">the horizon.</span><br>The dawn light walked along <span class="nw">it first.</span></p>
+<p class="meta"><span class="nw ttl">Dawn Channel</span><i class="sep"> · </i><span class="nw">Azofra</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T63.jpg 1200w, img/T63.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/T63.jpg" alt="Over the Fence" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">207mm(8×) ƒ2.2 1/388 ISO20</span> <i class="sep">·</i> <span class="nw">07:18</span> <i class="sep">·</i> <span class="nw">971m</span></span></div></figure>
+<div class="txt"><p class="verse">The sun rose beyond <span class="nw">the fence.</span><br>The boundary stayed put; the light came over <span class="nw">it all.</span></p>
+<p class="meta"><span class="nw ttl">Over the Fence</span><i class="sep"> · </i><span class="nw">near Atapuerca</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T23.jpg 1200w, img/T23.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/T23.jpg" alt="Sun Above the Woods" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">128mm(4.9×) ƒ2.2 1/241 ISO20</span> <i class="sep">·</i> <span class="nw">07:53</span> <i class="sep">·</i> <span class="nw">494m</span></span></div></figure>
+<div class="txt"><p class="verse">The sun had half risen above <span class="nw">the woods.</span><br>Mist still lingered among <span class="nw">the trees.</span></p>
+<p class="meta"><span class="nw ttl">Sun Above the Woods</span><i class="sep"> · </i><span class="nw">on the way to Gonzar</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T34.jpg 1200w, img/T34.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/T34.jpg" alt="Clouds on Fire" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">41mm(1.6×) ƒ1.6 1/121 ISO50</span> <i class="sep">·</i> <span class="nw">07:39</span> <i class="sep">·</i> <span class="nw">547m</span></span></div></figure>
+<div class="txt"><p class="verse">The clouds caught fire before <span class="nw">the sun.</span><br>Sometimes a morning begins like <span class="nw">an evening.</span></p>
+<p class="meta"><span class="nw ttl">Clouds on Fire</span><i class="sep"> · </i><span class="nw">Columbrianos</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T2.jpg 1200w, img/T2.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/T2.jpg" alt="Red Sun" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">605mm(25.2×) ƒ2.8 1/3509 ISO50</span> <i class="sep">·</i> <span class="nw">08:00</span> <i class="sep">·</i> <span class="nw">466m</span></span></div></figure>
+<div class="txt"><p class="verse">The sun coming over <span class="nw">the ridge</span><br>had set out earlier than us <span class="nw">again today.</span></p>
+<p class="meta"><span class="nw ttl">Red Sun</span><i class="sep"> · </i><span class="nw">near Sansol</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T149.jpg 1200w, img/T149.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/T149.jpg" alt="The Mountain Wakes First" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">53mm(2.2×) ƒ1.8 1/792 ISO64</span> <i class="sep">·</i> <span class="nw">08:04</span> <i class="sep">·</i> <span class="nw">547m</span></span></div></figure>
+<div class="txt"><p class="verse">The flat-topped mountain in the distance <span class="nw">reddened first.</span><br>The morning sun wakes the high <span class="nw">places first.</span></p>
+<p class="meta"><span class="nw ttl">The Mountain Wakes First</span><i class="sep"> · </i><span class="nw">near Azqueta</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T24.jpg 1200w, img/T24.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/T24.jpg" alt="Light in the Grass" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">76mm(2.9×) ƒ2.2 1/4386 ISO20</span> <i class="sep">·</i> <span class="nw">08:06</span> <i class="sep">·</i> <span class="nw">829m</span></span></div></figure>
+<div class="txt"><p class="verse">The sun set fire to the tip of every <span class="nw">dry grass.</span><br>It was a morning of walking <span class="nw">into light.</span></p>
+<p class="meta"><span class="nw ttl">Light in the Grass</span><i class="sep"> · </i><span class="nw">before the Órbigo bridge</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T147.jpg 1200w, img/T147.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/T147.jpg" alt="Red Horizon" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">163mm(6.8×) ƒ2.8 1/99 ISO80</span> <i class="sep">·</i> <span class="nw">08:06</span> <i class="sep">·</i> <span class="nw">795m</span></span></div></figure>
+<div class="txt"><p class="verse">The trees stood in a <span class="nw">black line,</span><br>and behind them the sky <span class="nw">split red.</span></p>
+<p class="meta"><span class="nw ttl">Red Horizon</span><i class="sep"> · </i><span class="nw">near Mansilla de las Mulas</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T38.jpg 1200w, img/T38.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/T38.jpg" alt="The Long Shadow of a Tree" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">38mm(1.5×) ƒ1.6 1/6993 ISO50</span> <i class="sep">·</i> <span class="nw">08:11</span> <i class="sep">·</i> <span class="nw">594m</span></span></div></figure>
+<div class="txt"><p class="verse">The shadow of a <span class="nw">single tree</span><br>lay stretched to the end of <span class="nw">the field.</span></p>
+<p class="meta"><span class="nw ttl">The Long Shadow of a Tree</span><i class="sep"> · </i><span class="nw">on the way to Barbadelo</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T65.jpg 1200w, img/T65.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/T65.jpg" alt="Farmhouse at Dawn" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">79mm(3.3×) ƒ1.8 1/121 ISO80</span> <i class="sep">·</i> <span class="nw">08:20</span> <i class="sep">·</i> <span class="nw">867m</span></span></div></figure>
+<div class="txt"><p class="verse">Beyond the farmhouse roof the sky <span class="nw">was burning.</span><br>Inside, no one was <span class="nw">awake yet.</span></p>
+<p class="meta"><span class="nw ttl">Farmhouse at Dawn</span><i class="sep"> · </i><span class="nw">near San Martín del Camino</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T61.jpg 1200w, img/T61.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/T61.jpg" alt="Morning Sky over the City" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">154mm(6.4×) ƒ2.8 1/155 ISO50</span> <i class="sep">·</i> <span class="nw">08:30</span> <i class="sep">·</i> <span class="nw">827m</span></span></div></figure>
+<div class="txt"><p class="verse">Beyond the leaves the clouds <span class="nw">took colour.</span><br>Even in the city, the morning sky was the sky of <span class="nw">the fields.</span></p>
+<p class="meta"><span class="nw ttl">Morning Sky over the City</span><i class="sep"> · </i><span class="nw">León</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T93.jpg 1200w, img/T93.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/T93.jpg" alt="Pink Sky" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">48mm(2×) ƒ1.8 1/121 ISO100</span> <i class="sep">·</i> <span class="nw">08:40</span> <i class="sep">·</i> <span class="nw">600m</span></span></div></figure>
+<div class="txt"><p class="verse">Through the branches the sky <span class="nw">was pink.</span><br>We set off before the <span class="nw">colour faded.</span></p>
+<p class="meta"><span class="nw ttl">Pink Sky</span><i class="sep"> · </i><span class="nw">on the way to Samos</span></p></div></article></section>
+<section class="room" id="room3"><div class="fade"><p class="room-no">Chapter 3</p><h2>From Noon to Night</h2><p class="room-text">At noon it was cool inside the stone walls; at evening the sky coloured the whole day’s road at once. Then the moon <span class="nw">rose again.</span></p></div></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T146.jpg 1200w, img/T146.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/T146.jpg" alt="One Window" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">104mm(4.3×) ƒ1.8 1/531 ISO64</span> <i class="sep">·</i> <span class="nw">12:38</span> <i class="sep">·</i> <span class="nw">409m</span></span></div></figure>
+<div class="txt"><p class="verse">One window in a thick <span class="nw">stone wall.</span><br>Even the noon light grows <span class="nw">quiet inside.</span></p>
+<p class="meta"><span class="nw ttl">One Window</span><i class="sep"> · </i><span class="nw">Melide</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T69.jpg 1200w, img/T69.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/T69.jpg" alt="Daytime Moon" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">480mm(20×) ƒ2.8 1/1969 ISO50</span> <i class="sep">·</i> <span class="nw">13:18</span> <i class="sep">·</i> <span class="nw">792m</span></span></div></figure>
+<div class="txt"><p class="verse">The moon is up even <span class="nw">at noon.</span><br>Some things are always there; we just do <span class="nw">not look.</span></p>
+<p class="meta"><span class="nw ttl">Daytime Moon</span><i class="sep"> · </i><span class="nw">Castrojeriz</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T120.jpg 1200w, img/T120.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/T120.jpg" alt="Arrow Slit" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">56mm(2.3×) ƒ1.8 1/451 ISO64</span> <i class="sep">·</i> <span class="nw">16:12</span> <i class="sep">·</i> <span class="nw">532m</span></span></div></figure>
+<div class="txt"><p class="verse">Through a narrow slit in the wall, the <span class="nw">outside showed.</span><br>Its guards too must have watched the seasons <span class="nw">through it.</span></p>
+<p class="meta"><span class="nw ttl">Arrow Slit</span><i class="sep"> · </i><span class="nw">Ponferrada Castle</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T7.jpg 1200w, img/T7.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/T7.jpg" alt="After Sunset" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">201mm(8.4×) ƒ2.8 1/33 ISO800</span> <i class="sep">·</i> <span class="nw">ProRAW</span> <i class="sep">·</i> <span class="nw">20:28</span> <i class="sep">·</i> <span class="nw">1,140m</span></span></div></figure>
+<div class="txt"><p class="verse">The sun went down beyond <span class="nw">the ridge.</span><br>The last red line stayed a <span class="nw">long time.</span></p>
+<p class="meta"><span class="nw ttl">After Sunset</span><i class="sep"> · </i><span class="nw">El Acebo</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T44.jpg 1200w, img/T44.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/T44.jpg" alt="Trees Against the Glow" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">120mm(5×) ƒ2.8 1/40 ISO1000</span> <i class="sep">·</i> <span class="nw">20:29</span> <i class="sep">·</i> <span class="nw">853m</span></span></div></figure>
+<div class="txt"><p class="verse">The trees stood black against <span class="nw">the sunset.</span><br>The day went down <span class="nw">among them.</span></p>
+<p class="meta"><span class="nw ttl">Trees Against the Glow</span><i class="sep"> · </i><span class="nw">Bercianos del Real Camino</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T110.jpg 1200w, img/T110.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/T110.jpg" alt="Sunset over the Roofs" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">356mm(14.8×) ƒ2.8 1/99 ISO50</span> <i class="sep">·</i> <span class="nw">20:00</span> <i class="sep">·</i> <span class="nw">877m</span></span></div></figure>
+<div class="txt"><p class="verse">Above the low roofs the <span class="nw">sky burned.</span><br>All of today’s road lay in <span class="nw">that light.</span></p>
+<p class="meta"><span class="nw ttl">Sunset over the Roofs</span><i class="sep"> · </i><span class="nw">Terradillos de los Templarios</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T14.jpg 1200w, img/T14.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/T14.jpg" alt="City Lights" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">14mm(0.5×) ƒ2.2 1/10 ISO2500</span> <i class="sep">·</i> <span class="nw">20:49</span> <i class="sep">·</i> <span class="nw">464m</span></span></div></figure>
+<div class="txt"><p class="verse">Only after sunset did the <span class="nw">city shine.</span><br>Somewhere in those lights is tomorrow’s <span class="nw">way out.</span></p>
+<p class="meta"><span class="nw ttl">City Lights</span><i class="sep"> · </i><span class="nw">Logroño</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T138.jpg 1200w, img/T138.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/T138.jpg" alt="Moon in the Clouds" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">214mm(8.9×) ƒ2.8 1/33 ISO800</span> <i class="sep">·</i> <span class="nw">20:36</span> <i class="sep">·</i> <span class="nw">292m</span></span></div></figure>
+<div class="txt"><p class="verse">The clouds hide the moon and give <span class="nw">it back.</span><br>The last night passed <span class="nw">that slowly.</span></p>
+<p class="meta"><span class="nw ttl">Moon in the Clouds</span><i class="sep"> · </i><span class="nw">O Pedrouzo</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="imgm/T123.jpg 1200w, img/T123.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/T123.jpg" alt="Half Moon" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">667mm(27.8×) ƒ2.8 1/100 ISO160</span> <i class="sep">·</i> <span class="nw">21:42</span> <i class="sep">·</i> <span class="nw">450m</span></span></div></figure>
+<div class="txt"><p class="verse">A half <span class="nw">moon rose.</span><br>We decided to fill in the rest <span class="nw">by walking.</span></p>
+<p class="meta"><span class="nw ttl">Half Moon</span><i class="sep"> · </i><span class="nw">Pamplona</span></p></div></article></section>
+<section class="room" id="room4"><div class="fade"><p class="room-no">Chapter 4</p><h2>Where I Stood Twice</h2><p class="room-text">On the first pilgrimage and on the second, I stood in the same places. What changed was the season, the light, and who stood <span class="nw">beside me.</span></p></div></section>
+<section class="work pair"><article class="panel fade"><div class="pair-row">
+<figure><div class="ph"><img decoding="async" srcset="imgm/P33a.jpg 1200w, img/P33a.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/P33a.jpg" alt="The Stone Pillar, Then" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">14mm(0.5×) ƒ2.4 1/922 ISO25</span> <i class="sep">·</i> <span class="nw">15:40</span> <i class="sep">·</i> <span class="nw">789m</span></span></div><p class="tag"><b>Then</b><i class="sep"> · </i><span class="nw">Boadilla del Camino</span></p></figure>
+<figure><div class="ph"><img decoding="async" srcset="imgm/P33b.jpg 1200w, img/P33b.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/P33b.jpg" alt="The Stone Pillar, Now" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">14mm(0.5×) ƒ2.2 1/386 ISO40</span> <i class="sep">·</i> <span class="nw">10:03</span> <i class="sep">·</i> <span class="nw">784m</span></span></div><p class="tag"><b>Now</b><i class="sep"> · </i><span class="nw">Boadilla del Camino</span></p></figure></div>
+<div class="txt"><p class="verse">The pillar stayed put, greeting only <span class="nw">different suns.</span><br>We walked the road twice to stand <span class="nw">before it.</span></p>
+<p class="meta"><span class="nw ttl">The Stone Pillar</span></p></div></article></section>
+<section class="work pair"><article class="panel fade"><div class="pair-row">
+<figure><div class="ph"><img decoding="async" srcset="imgm/P8a.jpg 1200w, img/P8a.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/P8a.jpg" alt="The Bishop’s Palace, Then" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">26mm(1×) ƒ1.6 1/2597 ISO32</span> <i class="sep">·</i> <span class="nw">17:01</span> <i class="sep">·</i> <span class="nw">869m</span></span></div><p class="tag"><b>Then</b><i class="sep"> · </i><span class="nw">Astorga</span></p></figure>
+<figure><div class="ph"><img decoding="async" srcset="imgm/P8b.jpg 1200w, img/P8b.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/P8b.jpg" alt="The Bishop’s Palace, Now" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">14mm(0.5×) ƒ2.2 1/1395 ISO40</span> <i class="sep">·</i> <span class="nw">17:37</span> <i class="sep">·</i> <span class="nw">869m</span></span></div><p class="tag"><b>Now</b><i class="sep"> · </i><span class="nw">Astorga</span></p></figure></div>
+<div class="txt"><p class="verse">The building wore the same face <span class="nw">both times.</span><br>Only the clouds passed in <span class="nw">different shapes.</span></p>
+<p class="meta"><span class="nw ttl">The Bishop’s Palace</span></p></div></article></section>
+<section class="work pair"><article class="panel fade"><div class="pair-row">
+<figure><div class="ph"><img decoding="async" srcset="imgm/P17a.jpg 1200w, img/P17a.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="600" style="--r:3.0000" src="img/P17a.jpg" alt="The Field on the Pass, Then" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">26mm(1×) ƒ1.6 1/4049 ISO32</span> <i class="sep">·</i> <span class="nw">11:40</span> <i class="sep">·</i> <span class="nw">1,172m</span></span></div><p class="tag"><b>Then</b><i class="sep"> · </i><span class="nw">near Filloval</span></p></figure>
+<figure><div class="ph"><img decoding="async" srcset="imgm/P17b.jpg 1200w, img/P17b.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="699" style="--r:2.5751" src="img/P17b.jpg" alt="The Field on the Pass, Now" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">24mm(1×) ƒ1.8 1/5556 ISO80</span> <i class="sep">·</i> <span class="nw">12:31</span> <i class="sep">·</i> <span class="nw">1,167m</span></span></div><p class="tag"><b>Now</b><i class="sep"> · </i><span class="nw">near Filloval</span></p></figure></div>
+<div class="txt"><p class="verse">Beyond the stone wall, the mountains were unchanged <span class="nw">both times.</span><br>What changed was the grass and <span class="nw">the clouds.</span></p>
+<p class="meta"><span class="nw ttl">The Field on the Pass</span></p></div></article></section>
+<section class="work pair"><article class="panel fade"><div class="pair-row">
+<figure><div class="ph"><img decoding="async" srcset="imgm/P3a.jpg 1200w, img/P3a.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/P3a.jpg" alt="Before the Monastery, Then" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">33mm(1.3×) ƒ1.6 1/364 ISO32</span> <i class="sep">·</i> <span class="nw">09:24</span> <i class="sep">·</i> <span class="nw">534m</span></span></div><p class="tag"><b>Then</b><i class="sep"> · </i><span class="nw">Samos</span></p></figure>
+<figure><div class="ph"><img decoding="async" srcset="imgm/P3b.jpg 1200w, img/P3b.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="img/P3b.jpg" alt="Before the Monastery, Now" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">24mm(1×) ƒ1.8 1/442 ISO100</span> <i class="sep">·</i> <span class="nw">ProRAW</span> <i class="sep">·</i> <span class="nw">10:34</span> <i class="sep">·</i> <span class="nw">532m</span></span></div><p class="tag"><b>Now</b><i class="sep"> · </i><span class="nw">Samos</span></p></figure></div>
+<div class="txt"><p class="verse">The monastery went on praying in the <span class="nw">same place.</span><br>Only those passing by <span class="nw">had changed.</span></p>
+<p class="meta"><span class="nw ttl">Before the Monastery</span></p></div></article></section>
+<section class="work pair"><article class="panel fade"><div class="pair-row">
+<figure><div class="ph"><img decoding="async" srcset="imgm/P39a.jpg 1200w, img/P39a.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/P39a.jpg" alt="Under the Bell Tower, Then" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">26mm(1×) ƒ1.6 1/916 ISO32</span> <i class="sep">·</i> <span class="nw">20:52</span> <i class="sep">·</i> <span class="nw">473m</span></span></div><p class="tag"><b>Then</b><i class="sep"> · </i><span class="nw">Sarria</span></p></figure>
+<figure><div class="ph"><img decoding="async" srcset="imgm/P39b.jpg 1200w, img/P39b.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/P39b.jpg" alt="Under the Bell Tower, Now" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">24mm(1×) ƒ2.2 1/804 ISO40</span> <i class="sep">·</i> <span class="nw">17:59</span> <i class="sep">·</i> <span class="nw">471m</span></span></div><p class="tag"><b>Now</b><i class="sep"> · </i><span class="nw">Sarria</span></p></figure></div>
+<div class="txt"><p class="verse">The same church, the <span class="nw">same spot.</span><br>Only the light differed, by <span class="nw">a season.</span></p>
+<p class="meta"><span class="nw ttl">Under the Bell Tower</span></p></div></article></section>
+<section class="work pair"><article class="panel fade"><div class="pair-row">
+<figure><div class="ph"><img decoding="async" srcset="imgm/P18a.jpg 1200w, img/P18a.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/P18a.jpg" alt="The Birch, Then" loading="lazy"><span class="ex"><span class="nw">iP12 PM</span> <i class="sep">·</i> <span class="nw">26mm(1×) ƒ1.6 1/2717 ISO32</span> <i class="sep">·</i> <span class="nw">09:59</span> <i class="sep">·</i> <span class="nw">691m</span></span></div><p class="tag"><b>Then</b><i class="sep"> · </i><span class="nw">near Castromaior</span></p></figure>
+<figure><div class="ph"><img decoding="async" srcset="imgm/P18b.jpg 1200w, img/P18b.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1440" height="1800" style="--r:0.8000" src="img/P18b.jpg" alt="The Birch, Now" loading="lazy"><span class="ex"><span class="nw">iP15 PM</span> <i class="sep">·</i> <span class="nw">24mm(1×) ƒ1.8 1/3413 ISO80</span> <i class="sep">·</i> <span class="nw">11:23</span> <i class="sep">·</i> <span class="nw">689m</span></span></div><p class="tag"><b>Now</b><i class="sep"> · </i><span class="nw">near Castromaior</span></p></figure></div>
+<div class="txt"><p class="verse">On the first pilgrimage the tree <span class="nw">stood alone.</span><br>On the second, someone was walking past <span class="nw">beneath it.</span></p>
+<p class="meta"><span class="nw ttl">The Birch</span></p></div></article></section>
+<footer><p class="end">Buen Camino.</p>
+<p>Cover: misty sunrise near Arzúa. Every photograph was taken on a phone. Nothing was removed and nothing was added <span class="nw">in editing.</span></p>
+<p>None of the photographs in this book appear in the exhibition or in the earlier books. Each was developed the way a photographer develops a picture: only as much as it needed.</p>
+<p>The background music is the music of the exhibition <i>A Span of the Camino</i>.</p>
+<p class="small">© Damiano · <i>A Span of the Camino</i>. All photographs and texts in this book are protected by copyright. They may not be reproduced, distributed or used commercially without permission.</p></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.25});
+document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+const bar=document.getElementById('bar'),nav=document.getElementById('nav'),links=[...nav.querySelectorAll('a:not([lang])')];
+const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+let rq=0;addEventListener('scroll',()=>{if(rq)return;rq=requestAnimationFrame(upd)},{passive:true});let tops=[],dk=[],maxS=1;function meas(){const y=scrollY;tops=secs.map(s=>s.getBoundingClientRect().top+y);dk=[...document.querySelectorAll('section.room,footer')].map(e=>{const r=e.getBoundingClientRect();return [r.top+y,r.bottom+y]});maxS=Math.max(1,document.documentElement.scrollHeight-innerHeight)}meas();addEventListener('resize',meas);addEventListener('load',meas);function upd(){rq=0;const h=document.documentElement;bar.style.transform='scaleX('+(scrollY/maxS)+')';
+nav.classList.toggle('hide',scrollY<innerHeight*.6);const ny=scrollY+24;nav.classList.toggle('dark',dk.some(r=>ny>=r[0]&&ny<r[1]));
+let k=-1;const y=scrollY+innerHeight*.5;tops.forEach((t,i)=>{if(t<y)k=i});links.forEach((a,i)=>a.classList.toggle('on',i===k));}
+const au=document.getElementById('bgm'),sb=document.getElementById('snd'),lb=sb.querySelector('.lb');let on=false,tm=null;
+function ramp(to,ms,done){clearInterval(tm);const st=au.volume,t0=performance.now();tm=setInterval(()=>{const k=Math.min(1,(performance.now()-t0)/ms);au.volume=st+(to-st)*k;if(k>=1){clearInterval(tm);done&&done()}},40)}
+function play(){au.volume=0;au.play().then(()=>{on=true;lb.textContent='Sound off';ramp(.55,3000)}).catch(()=>{})}
+function stop(){on=false;lb.textContent='Sound on';ramp(0,1500,()=>au.pause())}
+sb.onclick=()=>on?stop():play();
+document.getElementById('listen').onclick=()=>{if(!on)play();document.getElementById('prologue').scrollIntoView({behavior:'smooth'})};
+document.addEventListener('visibilitychange',()=>{if(!on)return;if(document.hidden)au.pause();else au.play()});
+const zv=document.createElement('div');zv.id='lb';zv.innerHTML='<img alt=""><button class="x" aria-label="Close">×</button>';document.body.appendChild(zv);const li=zv.querySelector('img');
+function lbClose(){zv.classList.remove('on');document.documentElement.classList.remove('lbon');li.removeAttribute('src')}
+document.addEventListener('click',e=>{const ph=e.target.closest('.ph');if(!ph)return;const im=ph.querySelector('img');if(!im)return;li.alt=im.alt;li.src=im.currentSrc||im.src;
+const big=im.getAttribute('src').replace(/^img\w*\//,'imgL/');const pre=new Image();pre.onload=()=>{if(zv.classList.contains('on')&&li.dataset.k===big)li.src=big};li.dataset.k=big;pre.src=big;
+zv.classList.add('on');document.documentElement.classList.add('lbon');history.pushState({zv:1},'')});
+zv.addEventListener('click',()=>{if(history.state&&history.state.zv)history.back();else lbClose()});
+addEventListener('popstate',()=>{if(zv.classList.contains('on'))lbClose()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&zv.classList.contains('on'))zv.click()});
+document.addEventListener('contextmenu',e=>{if(e.target.closest('figure,.ph,.cover,#lb'))e.preventDefault()});document.addEventListener('dragstart',e=>{if(e.target.tagName==='IMG')e.preventDefault()});
+</script></body></html>

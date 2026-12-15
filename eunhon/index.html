@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><script>(function(){var d=document.documentElement,w=-1,h=-1,moved=false;function s(){var W=innerWidth,H=innerHeight;if(H<200)return;if(W!==w||(!moved&&H!==h)){w=W;h=H;d.style.setProperty('--vh',(H/100)+'px')}}s();addEventListener('resize',s);addEventListener('scroll',function(){if(scrollY>40)moved=true},{passive:true});document.addEventListener('DOMContentLoaded',s);addEventListener('load',s);addEventListener('pageshow',s);[100,300,700,1500].forEach(function(t){setTimeout(s,t)});addEventListener('orientationchange',function(){w=-1;setTimeout(s,300)})})()</script><meta name="author" content="다미아노 (Damiano)"><meta name="viewport" content="width=device-width,initial-scale=1"><script>(function(){try{var p=localStorage.getItem('hb_lang');if(/[?&]lang=ko/.test(location.search)){localStorage.setItem('hb_lang','ko');return}if(p==='ko')return;if(p==='en'){location.replace('en.html'+location.hash);return}var L=[].concat(navigator.languages||[],navigator.language||[]);try{L.push(Intl.DateTimeFormat().resolvedOptions().locale)}catch(e){}var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){}var kr=tz==='Asia/Seoul'||L.some(function(x){x=String(x).toLowerCase();return x.slice(0,2)==='ko'||/[-_]kr\b/.test(x)});if(!kr)location.replace('en.html'+location.hash)}catch(e){}})()</script>
+<meta name="description" content="사진 다미아노. 결혼 25주년을 맞은 2014년 여름, 유럽 스물세 날 동안 찍은 사진 가운데 일흔여덟 점을 골라 열 관에 건 온라인 사진전.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="은혼여행"><meta property="og:title" content="은혼여행"><meta property="og:description" content="사진 다미아노. 결혼 25주년을 맞은 2014년 여름, 유럽 스물세 날 동안 찍은 사진 가운데 일흔여덟 점을 골라 열 관에 건 온라인 사진전.">
+<meta property="og:url" content="https://vnext2026.github.io/camino-exhibition/eunhon/"><meta property="og:image" content="https://vnext2026.github.io/camino-exhibition/eunhon/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="은혼여행"><meta name="twitter:description" content="사진 다미아노. 결혼 25주년을 맞은 2014년 여름, 유럽 스물세 날 동안 찍은 사진 가운데 일흔여덟 점을 골라 열 관에 건 온라인 사진전."><meta name="twitter:image" content="https://vnext2026.github.io/camino-exhibition/eunhon/og.jpg">
+<title>은혼여행</title>
+<style>
+@font-face{font-family:"GowunBatang";src:url(fonts/gowun.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Pretendard";src:url(fonts/pret.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"EBGaramond";src:url(fonts/ebg.woff2) format("woff2");font-weight:400 600;font-display:swap}
+@font-face{font-family:"EBGaramond";src:url(fonts/ebg-i.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+:root{--bg:#f4efe6;--ink:#2b2621;--mute:#8a7f72;--dark:#1d1a17;--line:#d9cfc0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"GowunBatang","AppleMyungjo","Nanum Myeongjo","Batang",serif;line-height:1.8;-webkit-font-smoothing:antialiased}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;gap:1.4rem;justify-content:center;padding:.9rem 1rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:.78rem;letter-spacing:.08em;background:linear-gradient(var(--bg) 60%,transparent);transition:opacity .4s}
+nav a{color:var(--mute);text-decoration:none} nav a.on{color:var(--ink)}
+nav.hide{opacity:0;pointer-events:none}
+#bar{position:fixed;top:0;left:0;height:2px;background:#b0742f;width:0;z-index:11}
+.cover{height:calc(var(--vh,1vh)*100);position:relative;display:flex;align-items:flex-end;justify-content:center;color:#fff;text-align:center;overflow:hidden}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.62)}
+.cover .t{position:relative;padding-bottom:calc(var(--vh,1vh)*16)}
+.cover h1{font-size:clamp(2.2rem,6vw,4.2rem);font-weight:400;letter-spacing:.12em}
+.cover .sub{margin-top:.8rem;font-size:clamp(.95rem,2vw,1.15rem);letter-spacing:.2em;opacity:.9}
+.cover .yrs{margin-top:2.4rem;font-size:.8rem;letter-spacing:.3em;opacity:.75}
+.cover .hint{position:absolute;bottom:calc(var(--vh,1vh)*3);left:0;right:0;font-size:.75rem;letter-spacing:.3em;opacity:.7;animation:b 2.4s infinite}
+@keyframes b{50%{transform:translateY(6px)}}
+.room{min-height:calc(var(--vh,1vh)*100);display:flex;align-items:center;justify-content:center;text-align:center;padding:calc(var(--vh,1vh)*12) 8vw;background:var(--dark);color:#efe7da}
+.room .room-no{font-size:.8rem;letter-spacing:.4em;color:#b9a98f;margin-bottom:1.2rem}
+.room h2{font-size:clamp(1.7rem,4vw,2.7rem);font-weight:400;letter-spacing:.08em;margin-bottom:2.2rem}
+.room-text{max-width:34rem;margin:0 auto;font-size:clamp(1rem,1.8vw,1.15rem);color:#d8cdbb}
+.work{min-height:calc(var(--vh,1vh)*100);display:flex;align-items:center;justify-content:center;padding:calc(var(--vh,1vh)*10) 5vw}
+figure{text-align:center}
+.work img{display:block;margin:0 auto;max-width:min(92vw,1400px);max-height:calc(var(--vh,1vh)*78);width:auto;height:auto;box-shadow:0 18px 40px -22px rgba(0,0,0,.45)}
+.verse{margin-top:1.6rem;font-size:clamp(1.02rem,1.9vw,1.25rem);line-height:1.75}
+.meta{margin-top:1.1rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:min(.74rem,3.3vw);letter-spacing:.02em;color:var(--mute)}
+.meta .ttl{color:var(--ink)}
+
+.ph{display:table;margin:0 auto}
+.ph .ex{display:table-caption;caption-side:bottom;text-align:right;padding-top:.35rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:min(.56rem,2.4vw);letter-spacing:-.01em;color:var(--mute);opacity:.6;line-height:1.4;white-space:nowrap}
+.ph .ex .sep{opacity:.6}
+.pair>div{width:100%;text-align:center}
+.pair-ttl{font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:.8rem;letter-spacing:.25em;color:var(--mute);margin-bottom:2rem}
+.pair-row{display:flex;gap:2.5vw;justify-content:center;align-items:flex-end}
+.pair-row figure{flex:0 1 auto}
+.pair img{max-width:44vw;max-height:calc(var(--vh,1vh)*66)}
+.tag{margin-top:.9rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:min(.7rem,3.1vw);letter-spacing:.02em;color:var(--mute)}
+.fade{opacity:0;transform:translateY(24px);transition:opacity 1.4s ease,transform 1.4s ease}
+.fade.in{opacity:1;transform:none}
+footer{padding:calc(var(--vh,1vh)*16) 8vw calc(var(--vh,1vh)*10);text-align:center;background:var(--dark);color:#bfb3a1;font-size:.85rem;line-height:2}
+footer .end{font-size:1.4rem;color:#efe7da;letter-spacing:.1em;margin-bottom:2.5rem}
+footer .small{margin-top:2.5rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:.72rem;color:#8d8272}
+@media (max-width:720px){.pair-row{flex-direction:column;align-items:center;gap:2.2rem}.pair img{max-width:90vw;max-height:calc(var(--vh,1vh)*52)}nav{gap:.9rem;font-size:.7rem}}
+#snd{position:fixed;right:1.2rem;bottom:1.2rem;z-index:12;border:1px solid rgba(120,110,95,.45);background:rgba(244,239,230,.85);backdrop-filter:blur(6px);color:var(--ink);border-radius:999px;padding:.55rem 1rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:.78rem;letter-spacing:.06em;cursor:pointer}
+#snd .ic{display:inline-block;width:.9em;margin-right:.35em}
+.cover .listen{margin-top:2rem;display:inline-block;border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:.5rem 1.3rem;font-size:.85rem;letter-spacing:.15em;color:#fff;background:transparent;cursor:pointer;font-family:inherit}
+
+body{word-break:keep-all;overflow-wrap:break-word;-webkit-hyphens:none;hyphens:none}
+h1,h2,.sub,.yrs,.verse,.pair-ttl,.end{text-wrap:balance}
+.room-text,footer p{text-wrap:pretty}
+.nw{white-space:nowrap}
+.sep{font-style:normal}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media (max-width:360px){nav{gap:.6rem;font-size:.64rem}}
+.ph .ex{max-width:100%}
+/* v19 panel */
+:root{--wall:#e6dfd2;--paper:#fbf8f2;--pd:clamp(14px,3vw,40px)}
+.work{background:var(--wall);padding:calc(var(--vh,1vh)*8) 3vw;min-height:calc(var(--vh,1vh)*100)}
+.panel{background:var(--paper);width:fit-content;max-width:96vw;margin:0 auto;padding:var(--pd) var(--pd) calc(var(--pd)*.9);border:1px solid #ddd3c3;box-shadow:0 1px 2px rgba(60,40,20,.06),0 30px 60px -36px rgba(60,40,20,.5)}
+.phd{display:flex;justify-content:space-between;gap:1rem;font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Helvetica Neue",Arial,sans-serif;font-size:min(.62rem,2.7vw);letter-spacing:.12em;color:var(--mute);margin-bottom:calc(var(--pd)*.55);white-space:nowrap}
+.panel figure{text-align:center}
+.work .panel img{max-width:min(calc(96vw - 2*var(--pd) - 2px),1000px);max-height:min(calc(var(--vh,1vh)*58),calc(calc(var(--vh,1vh)*100) - 25rem));box-shadow:none}
+.txt{width:0;min-width:100%;text-align:center}
+.panel .verse{margin:clamp(1.4rem,calc(var(--vh,1vh)*3.5),2.4rem) auto 0;max-width:30em}
+.panel .verse::before{content:"";display:block;width:1.8rem;height:1px;background:#c8b9a2;margin:0 auto 1.2rem}
+.sig{margin-top:clamp(1.2rem,calc(var(--vh,1vh)*3.5),2.2rem);text-align:right}
+.sn{display:inline-flex;align-items:center;gap:.5rem}
+.sig .ttl{font-size:clamp(.95rem,1.7vw,1.08rem);letter-spacing:.03em;color:var(--ink)}
+.seal{display:inline-grid;place-items:center;width:1.3rem;height:1.3rem;border:1.5px solid #a3412f;color:#a3412f;font-family:"GowunBatang",serif;font-size:.72rem;line-height:1;border-radius:2px;transform:rotate(-4deg);opacity:.82}
+.panel .meta{margin-top:.25rem;font-size:min(.66rem,2.9vw);letter-spacing:0;text-align:right}
+.pair .panel .pair-row{display:flex;gap:calc(var(--pd)*.6);align-items:flex-end}
+.work.pair .panel img{max-width:min(calc(46vw - 2*var(--pd)),640px);max-height:min(calc(var(--vh,1vh)*50),calc(calc(var(--vh,1vh)*100) - 25rem))}
+.panel .tag{margin-top:.55rem;text-align:left;font-size:min(.66rem,2.9vw);letter-spacing:0}
+.panel .tag b{font-weight:400;color:var(--ink);margin-right:.35rem}
+.pair-ttl{display:none}
+@media (max-width:720px){.work{padding:calc(var(--vh,1vh)*6) 2vw}.pair .panel .pair-row{flex-direction:column;align-items:center;gap:1.4rem}.work.pair .panel img{max-width:calc(96vw - 2*var(--pd) - 2px);max-height:calc(var(--vh,1vh)*46)}}
+
+/* v21 composed page (no panel frame) */
+.work{background:var(--bg);padding:calc(var(--vh,1vh)*7) 5vw;min-height:calc(var(--vh,1vh)*100);min-height:calc(var(--vh,1vh)*100)}
+.panel{background:none;border:0;box-shadow:none;padding:0;max-width:96vw}
+.work .panel img{max-width:min(90vw,1100px);max-height:min(calc(var(--vh,1vh)*58),calc(calc(var(--vh,1vh)*100) - 23rem));box-shadow:0 22px 44px -30px rgba(40,30,20,.55)}
+.work.pair .panel img{max-width:min(44vw,640px);max-height:min(calc(var(--vh,1vh)*54),calc(calc(var(--vh,1vh)*100) - 22rem))}
+.panel .verse{margin:clamp(1.8rem,calc(var(--vh,1vh)*5),2.8rem) auto 0}
+.panel .verse::before{width:1.4rem;margin:0 auto 1.3rem;background:#cdbfa9}
+.panel .meta{margin-top:clamp(1.1rem,calc(var(--vh,1vh)*3),1.7rem);text-align:center;font-size:min(.78rem,3.05vw)}
+.panel .meta .ttl{color:var(--ink)}
+.panel .tag{text-align:center}
+@media (max-width:720px){.work{padding:calc(var(--vh,1vh)*6) 4vw}.work .panel img{max-width:92vw}.work.pair .panel img{max-width:92vw;max-height:calc(var(--vh,1vh)*40)}}
+
+/* v23 calm scroll: works never move or fade; room titles only a soft opacity fade */
+.work .fade{opacity:1;transform:none;transition:none}
+.room .fade{transform:none;transition:opacity .9s ease}
+html{scroll-behavior:auto}
+
+/* v24 save deterrent */
+img{-webkit-touch-callout:none;-webkit-user-drag:none;user-select:none;-webkit-user-select:none;pointer-events:none}
+
+/* v25 adaptive sizing for wide screens */
+@media (min-width:900px){
+ .work.ls .panel img{max-width:min(84vw,1600px);max-height:min(calc(var(--vh,1vh)*76),calc(calc(var(--vh,1vh)*100) - 15rem))}
+ .work.pair .panel img{max-width:min(45vw,900px);max-height:min(calc(var(--vh,1vh)*70),calc(calc(var(--vh,1vh)*100) - 17rem))}
+}
+@media (min-width:900px){
+ .work.pt .panel img{max-width:84vw;max-height:min(calc(var(--vh,1vh)*80),calc(calc(var(--vh,1vh)*100) - 8rem))}
+}
+
+/* v26 fluid type on wide screens: text grows with the photos */
+@media (min-width:900px){
+ .panel .verse{font-size:clamp(1.2rem,0.55rem + 1.05vw,1.75rem);line-height:1.6}
+ .panel .meta,.panel .tag{font-size:clamp(.8rem,0.3rem + 0.55vw,1rem)}
+ .ph .ex{font-size:clamp(.58rem,0.25rem + 0.4vw,.75rem)}
+ nav{font-size:clamp(.78rem,0.4rem + 0.4vw,.95rem)}
+ .room .room-no{font-size:clamp(.8rem,0.5rem + 0.35vw,1rem)}
+ .room h2{font-size:clamp(1.7rem,1rem + 2vw,3.4rem)}
+ .room-text{font-size:clamp(1rem,0.5rem + 0.9vw,1.45rem);max-width:min(44rem,60vw)}
+ footer{font-size:clamp(.85rem,0.55rem + 0.35vw,1.05rem)}
+ #snd{font-size:clamp(.78rem,0.45rem + 0.3vw,.92rem)}
+ .work.ls .panel img{max-height:min(calc(var(--vh,1vh)*76),calc(calc(var(--vh,1vh)*100) - 17rem))}
+}
+/* v33: 사진이 늦게 불러와져도 자리가 미리 잡히도록 — 크기 규칙은 v25–v27과 같음 */
+.ph img{--mw:min(90vw,1100px);--mh:min(calc(var(--vh,1vh)*58),calc(calc(var(--vh,1vh)*100) - 23rem))}
+.work.pair .ph img{--mw:min(44vw,640px);--mh:min(calc(var(--vh,1vh)*54),calc(calc(var(--vh,1vh)*100) - 22rem))}
+@media (max-width:720px){.ph img{--mw:92vw}.work.pair .ph img{--mw:92vw;--mh:calc(var(--vh,1vh)*40)}}
+@media (min-width:900px){.work.ls .ph img{--mw:min(84vw,1600px);--mh:min(calc(var(--vh,1vh)*76),calc(calc(var(--vh,1vh)*100) - 17rem))}.work.pair .ph img{--mw:min(45vw,900px);--mh:min(calc(var(--vh,1vh)*70),calc(calc(var(--vh,1vh)*100) - 17rem))}.work.pt .ph img{--mw:84vw;--mh:min(calc(var(--vh,1vh)*80),calc(calc(var(--vh,1vh)*100) - 8rem))}}
+.work .ph img{width:min(var(--mw),calc(var(--mh) * var(--r)));height:auto;aspect-ratio:var(--r)}
+/* v34: 가로 휴대폰 — 사진이 화면 높이를 거의 채우고, 글은 그 아래 */
+@media (orientation:landscape) and (max-height:540px){
+ .work{padding:3rem 4vw 1.6rem}
+ .work .panel .ph img{--mw:88vw;--mh:calc(calc(var(--vh,1vh)*100) - 5rem);max-width:none;max-height:none}
+ .work.pair .panel .ph img{--mw:44vw;--mh:min(calc(calc(var(--vh,1vh)*100) - 5rem),29vw);max-width:none;max-height:none}
+ .work.pair .pair-row{flex-direction:row;align-items:flex-start;gap:3vw}
+ .panel .verse{font-size:1rem;line-height:1.75;margin-top:1.6rem}
+ .panel .meta,.panel .tag{font-size:.72rem}
+ .panel .meta{margin-top:.9rem}
+ .ph .ex{font-size:.52rem}
+ nav{font-size:.72rem}
+}
+/* v35: 스크롤 부담 줄이기 */
+#bar{width:100%;transform:scaleX(0);transform-origin:0 0}
+#snd{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(244,239,230,.94)}
+/* v36: 세로 휴대폰 최적화 */
+nav{transition:opacity .4s,background-color .3s}
+nav.dark{background:linear-gradient(var(--dark) 60%,transparent)}
+nav.dark a{color:#8f8576}nav.dark a.on{color:#efe7da}
+@media (max-width:720px){
+ .work.pair .ph img{--mh:calc((calc(var(--vh,1vh)*100) - 21rem) / 2)}
+ .work.pair .panel .pair-row{gap:1rem}
+ .work.pair .panel .tag{margin-top:.35rem}
+ .work{padding:4.2rem 4vw 4.5rem}
+ #snd{right:.8rem;bottom:.8rem;padding:.5rem .62rem;letter-spacing:0;background:rgba(244,239,230,.9)}
+ #snd .lb{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+ #snd .ic{margin:0;width:1em;text-align:center}
+ .cover h1{letter-spacing:.06em}
+ .cover .sub{letter-spacing:.08em}
+ .cover .yrs{letter-spacing:.12em}
+}
+/* v37: 크게 보기 */
+.ph{cursor:zoom-in}
+#lb{position:fixed;inset:0;z-index:50;background:#0e0c0b;display:none;align-items:center;justify-content:center;cursor:zoom-out}
+#lb.on{display:flex}
+#lb img{display:block;max-width:100vw;max-height:calc(var(--vh,1vh)*100);max-height:calc(var(--vh,1vh)*100);width:auto;height:auto}
+#lb .x{position:absolute;top:max(.5rem,env(safe-area-inset-top));right:.7rem;background:none;border:0;color:#efe7da;opacity:.75;font:300 1.9rem/1 "Pretendard",-apple-system,sans-serif;padding:.4rem .6rem;cursor:pointer}
+html.lbon,html.lbon body{overflow:hidden}
+.cover .by{margin-top:1.3rem;font-size:clamp(.82rem,1.6vw,1rem);letter-spacing:.04em;opacity:.88}
+.cover .by+.yrs{margin-top:1.6rem}
+.cover .by{text-wrap:balance;max-width:min(30rem,90vw);margin-left:auto;margin-right:auto}
+.nw{white-space:nowrap}
+.panel .verse,.room-text{text-wrap:balance}
+
+/* v43: 크게 보기는 실제 보이는 높이에 맞춤 */
+#lb img{max-height:100dvh}
+@media (max-width:720px) and (orientation:portrait){.panel .verse{font-size:calc(4.1vw / var(--tz,1));line-height:1.72}.panel .meta,.panel .tag{font-size:calc(3.05vw / var(--tz,1))}.ph .ex{font-size:calc(2.3vw / var(--tz,1))}.room-text{font-size:calc(3.95vw / var(--tz,1))}}
+nav a{white-space:nowrap}
+
+/* 여름의 결: 등장 애니메이션 없음 — 관 제목도 처음부터 보이고, 안내 글도 흔들리지 않음 */
+.fade,.room .fade,.work .fade{opacity:1;transform:none;transition:none}
+.cover .hint{animation:none}
+:root{--dark:#1c1e1f}
+/* 촬영 정보가 사진보다 길면(가로 휴대폰의 세로 사진) 항목 단위로 줄바꿈 */
+.ph .ex{white-space:normal}
+.nw{white-space:nowrap}
+.panel .verse,.room-text{text-wrap:balance}
+</style><script>(function(){function sp(f){var p=document.querySelector('.panel .verse')||document.body,t=document.createElement('span');t.style.cssText='position:absolute;visibility:hidden;left:-999px;top:0;line-height:1;font-family:serif;white-space:nowrap;font-size:'+f;t.textContent='M';p.appendChild(t);var h=t.getBoundingClientRect().height;t.remove();return h}function m(){if(!document.body)return;var d=document.documentElement,r1=sp('100px')/100,r2=sp('medium')/16/r1;if(!(r1>0.5&&r1<4))r1=1;if(!(r2>0.5&&r2<4))r2=1;if(r1>1.03)d.style.setProperty('--tz',r1.toFixed(3));else d.style.removeProperty('--tz');if(r1*r2>1.03||r1*r2<0.97)d.style.fontSize=(100/(r1*r2)).toFixed(2)+'%';else d.style.fontSize=''}if(document.body)m();document.addEventListener('DOMContentLoaded',m);addEventListener('load',m);[300,1000,2500,5000].forEach(function(x){setTimeout(m,x)});addEventListener('resize',m);document.addEventListener('visibilitychange',function(){if(!document.hidden)m()})})()</script></head><body>
+<div id="bar"></div><audio id="bgm" src="audio/bgm.mp3" loop preload="auto"></audio><button id="snd" aria-label="배경 음악"><span class="ic">♪</span><span class="lb">소리 켜기</span></button>
+<nav id="nav" class="hide"><a href="#prologue">여름</a><a href="#room1">돌</a><a href="#room2">올려다보다</a><a href="#room3">지붕</a><a href="#room4">색</a><a href="#room5">선</a><a href="#room6">창과 문</a><a href="#room7">물</a><a href="#room8">산</a><a href="#room9">들과 길</a><a href="#room10">빛</a><a href="en.html" lang="en" onclick="try{localStorage.setItem('hb_lang','en')}catch(e){}">EN</a></nav>
+<header class="cover"><img decoding="async" fetchpriority="high" srcset="v7/img_m/cover.jpg 1200w, v7/img/cover.jpg 2200w" sizes="100vw" width="2200" height="1467" src="v7/img/cover.jpg" alt=""><div class="t"><h1>은혼여행</h1><p class="by">사진 다미아노</p><p class="yrs">2014 여름 · 스페인 · 포르투갈 · 프랑스 · 모나코 · 스위스 · 영국</p><button class="listen" id="listen">♪ 소리와 함께 보기</button></div><p class="hint">아래로 천천히</p></header>
+<section class="room" id="prologue"><div class="fade"><p class="room-no">여는 말</p><h2>은혼여행</h2><p class="room-text">결혼 스물다섯 해를 맞은 여름, 아내와 함께 유럽을 스물세 날 다녔다. 여행의 순서는 버리고, 한 장으로 서는 사진만 남겼다. 돌과 지붕, 색과 선, 창과 문, 물과 산, 들과 길, 그리고 빛. 열두 해 전 그 여름이 남긴 결을 따라 천천히 보아 <span class="nw">주시기를 바란다.</span></p></div></section>
+<section class="room" id="room1"><div class="fade"><p class="room-no">1관</p><h2>돌</h2><p class="room-text">오래 버틴 것들은 말이 없다. 그 침묵에 <span class="nw">결이 있다.</span></p></div></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/01.jpg 1200w, v7/img/01.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1198" style="--r:1.5025" src="v7/img/01.jpg" alt="이천 년의 행렬" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">54mm ƒ14 1/500 ISO1000</span> <i class="sep">·</i> <span class="nw">09:14</span></span></div></figure>
+<div class="txt"><p class="verse">이음매 없이 <span class="nw">쌓은 돌이</span><br>오늘도 한 <span class="nw">줄로 걸어간다.</span></p>
+<p class="meta"><span class="nw ttl">이천 년의 행렬</span><i class="sep"> · </i><span class="nw">2014년 7월 27일</span><i class="sep"> · </i><span class="nw">세고비아 수도교</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/02.jpg 1200w, v7/img/02.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/02.jpg" alt="뱃머리" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ13 1/640 ISO400</span> <i class="sep">·</i> <span class="nw">12:51</span></span></div></figure>
+<div class="txt"><p class="verse">돌의 사람들이<br>아직도 바다 <span class="nw">쪽으로 걷는다.</span></p>
+<p class="meta"><span class="nw ttl">뱃머리</span><i class="sep"> · </i><span class="nw">2014년 7월 30일</span><i class="sep"> · </i><span class="nw">리스본 발견기념비</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/03.jpg 1200w, v7/img/03.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1184" style="--r:1.5203" src="v7/img/03.jpg" alt="회랑의 오후" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ14 1/250 ISO200</span> <i class="sep">·</i> <span class="nw">15:08</span></span></div></figure>
+<div class="txt"><p class="verse">그늘을 <span class="nw">품은 아치가</span><br>한낮을 <span class="nw">천천히 건넌다.</span></p>
+<p class="meta"><span class="nw ttl">회랑의 오후</span><i class="sep"> · </i><span class="nw">2014년 7월 30일</span><i class="sep"> · </i><span class="nw">리스본 제로니무스 수도원</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/04.jpg 1200w, v7/img/04.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/04.jpg" alt="둥근 마당" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ14 1/1250 ISO1600</span> <i class="sep">·</i> <span class="nw">12:00</span></span></div></figure>
+<div class="txt"><p class="verse">네모난 <span class="nw">궁 안에</span><br>하늘을 담는 <span class="nw">원이 있었다.</span></p>
+<p class="meta"><span class="nw ttl">둥근 마당</span><i class="sep"> · </i><span class="nw">2014년 8월 2일</span><i class="sep"> · </i><span class="nw">그라나다 알함브라, 카를로스 5세 궁전</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/05.jpg 1200w, v7/img/05.jpg 1198w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1198" height="1800" style="--r:0.6656" src="v7/img/05.jpg" alt="시간의 탑" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">35mm ƒ13 1/160 ISO200</span> <i class="sep">·</i> <span class="nw">14:09</span></span></div></figure>
+<div class="txt"><p class="verse">구름 <span class="nw">낀 하늘에</span><br>시간이 <span class="nw">서 있다.</span></p>
+<p class="meta"><span class="nw ttl">시간의 탑</span><i class="sep"> · </i><span class="nw">2014년 8월 12일</span><i class="sep"> · </i><span class="nw">런던 엘리자베스 타워</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/06.jpg 1200w, v7/img/06.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1198" style="--r:1.5025" src="v7/img/06.jpg" alt="시청의 시계탑" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">50mm ƒ14 1/100 ISO250</span> <i class="sep">·</i> <span class="nw">20:13</span></span></div></figure>
+<div class="txt"><p class="verse">깃발 아래서<br>시계가 <span class="nw">저녁을 센다.</span></p>
+<p class="meta"><span class="nw ttl">시청의 시계탑</span><i class="sep"> · </i><span class="nw">2014년 8월 10일</span><i class="sep"> · </i><span class="nw">파리 시청</span></p></div></article></section>
+<section class="room" id="room2"><div class="fade"><p class="room-no">2관</p><h2>올려다보다</h2><p class="room-text">고개를 들면, 돌이 <span class="nw">하늘을 짠다.</span></p></div></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/07.jpg 1200w, v7/img/07.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1176" style="--r:1.5306" src="v7/img/07.jpg" alt="돌의 꽃" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">28mm ƒ5.6 1/200 ISO4000</span> <i class="sep">·</i> <span class="nw">09:52</span></span></div></figure>
+<div class="txt"><p class="verse">가장 <span class="nw">무거운 것이</span><br>가장 높은 곳에서 <span class="nw">꽃이 되었다.</span></p>
+<p class="meta"><span class="nw ttl">돌의 꽃</span><i class="sep"> · </i><span class="nw">2014년 7월 27일</span><i class="sep"> · </i><span class="nw">세고비아 대성당</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/08.jpg 1200w, v7/img/08.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/08.jpg" alt="돌의 갈비뼈" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">70mm ƒ5.6 1/40 ISO4000</span> <i class="sep">·</i> <span class="nw">10:03</span></span></div></figure>
+<div class="txt"><p class="verse">돌의 갈비뼈가<br>하늘을 <span class="nw">품고 휜다.</span></p>
+<p class="meta"><span class="nw ttl">돌의 갈비뼈</span><i class="sep"> · </i><span class="nw">2014년 7월 27일</span><i class="sep"> · </i><span class="nw">세고비아 대성당</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/09.jpg 1200w, v7/img/09.jpg 1174w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1174" height="1800" style="--r:0.6522" src="v7/img/09.jpg" alt="팔각의 하늘" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ6.3 1/10 ISO4000</span> <i class="sep">·</i> <span class="nw">10:53</span></span></div></figure>
+<div class="txt"><p class="verse">금빛 <span class="nw">테두리 안에</span><br>별을 <span class="nw">접어 넣었다.</span></p>
+<p class="meta"><span class="nw ttl">팔각의 하늘</span><i class="sep"> · </i><span class="nw">2014년 7월 27일</span><i class="sep"> · </i><span class="nw">세고비아 알카사르</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/10.jpg 1200w, v7/img/10.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1196" style="--r:1.5050" src="v7/img/10.jpg" alt="금빛 그물" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">45mm ƒ6.3 1/100 ISO6400</span> <i class="sep">·</i> <span class="nw">12:13</span></span></div></figure>
+<div class="txt"><p class="verse">빛은 천장에<br>금실로 <span class="nw">그물을 짰다.</span></p>
+<p class="meta"><span class="nw ttl">금빛 그물</span><i class="sep"> · </i><span class="nw">2014년 8월 1일</span><i class="sep"> · </i><span class="nw">세비야 대성당</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/11.jpg 1200w, v7/img/11.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/11.jpg" alt="돌의 숲" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF16-35mm f/2.8L II</span> <i class="sep">·</i> <span class="nw">16mm ƒ14 1/20 ISO3200</span> <i class="sep">·</i> <span class="nw">17:09</span></span></div></figure>
+<div class="txt"><p class="verse">천장 아래서<br>숲이 <span class="nw">빛을 내린다.</span></p>
+<p class="meta"><span class="nw ttl">돌의 숲</span><i class="sep"> · </i><span class="nw">2014년 8월 4일</span><i class="sep"> · </i><span class="nw">바르셀로나 사그라다 파밀리아</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/12.jpg 1200w, v7/img/12.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/12.jpg" alt="푸른 우물" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ9 1/5 ISO800</span> <i class="sep">·</i> <span class="nw">18:28</span></span></div></figure>
+<div class="txt"><p class="verse">빛은 <span class="nw">위에서 내려오며</span><br>조금씩 <span class="nw">더 푸르러진다.</span></p>
+<p class="meta"><span class="nw ttl">푸른 우물</span><i class="sep"> · </i><span class="nw">2014년 8월 5일</span><i class="sep"> · </i><span class="nw">바르셀로나 카사 바트요</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/13.jpg 1200w, v7/img/13.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1149" style="--r:1.5666" src="v7/img/13.jpg" alt="쇠의 레이스" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF16-35mm f/2.8L II</span> <i class="sep">·</i> <span class="nw">16mm ƒ14 1/160 ISO400</span> <i class="sep">·</i> <span class="nw">17:54</span></span></div></figure>
+<div class="txt"><p class="verse">아래서 올려다보면<br>탑은 <span class="nw">레이스가 된다.</span></p>
+<p class="meta"><span class="nw ttl">쇠의 레이스</span><i class="sep"> · </i><span class="nw">2014년 8월 11일</span><i class="sep"> · </i><span class="nw">파리 에펠탑</span></p></div></article></section>
+<section class="room" id="room3"><div class="fade"><p class="room-no">3관</p><h2>지붕</h2><p class="room-text">지붕은 도시가 하늘에 <span class="nw">내미는 손바닥이다.</span></p></div></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/14.jpg 1200w, v7/img/14.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/14.jpg" alt="지붕의 바다" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">55mm ƒ14 1/500 ISO400</span> <i class="sep">·</i> <span class="nw">09:17</span></span></div></figure>
+<div class="txt"><p class="verse">기와 한 장 한 <span class="nw">장이 모여</span><br>한 도시의 <span class="nw">물결이 된다.</span></p>
+<p class="meta"><span class="nw ttl">지붕의 바다</span><i class="sep"> · </i><span class="nw">2014년 7월 28일</span><i class="sep"> · </i><span class="nw">톨레도</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/15.jpg 1200w, v7/img/15.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/15.jpg" alt="흰 언덕" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">70mm ƒ14 1/100 ISO100</span> <i class="sep">·</i> <span class="nw">11:29</span></span></div></figure>
+<div class="txt"><p class="verse">집들이 <span class="nw">서로 기대어</span><br>언덕 <span class="nw">하나가 되었다.</span></p>
+<p class="meta"><span class="nw ttl">흰 언덕</span><i class="sep"> · </i><span class="nw">2014년 8월 2일</span><i class="sep"> · </i><span class="nw">그라나다 알바이신</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/16.jpg 1200w, v7/img/16.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/16.jpg" alt="옥상의 파수꾼" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">32mm ƒ14 1/500 ISO200</span> <i class="sep">·</i> <span class="nw">15:28</span></span></div></figure>
+<div class="txt"><p class="verse">도시 위에서<br>굴뚝이 <span class="nw">구름을 지킨다.</span></p>
+<p class="meta"><span class="nw ttl">옥상의 파수꾼</span><i class="sep"> · </i><span class="nw">2014년 8월 4일</span><i class="sep"> · </i><span class="nw">바르셀로나 카사 밀라 옥상</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/17.jpg 1200w, v7/img/17.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/17.jpg" alt="용의 등" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">48mm ƒ14 1/250 ISO200</span> <i class="sep">·</i> <span class="nw">18:38</span></span></div></figure>
+<div class="txt"><p class="verse">지붕은 <span class="nw">비늘을 세우고</span><br>굴뚝은 <span class="nw">꽃처럼 핀다.</span></p>
+<p class="meta"><span class="nw ttl">용의 등</span><i class="sep"> · </i><span class="nw">2014년 8월 5일</span><i class="sep"> · </i><span class="nw">바르셀로나 카사 바트요</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/18.jpg 1200w, v7/img/18.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/18.jpg" alt="깨진 타일의 탑" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ14 1/500 ISO200</span> <i class="sep">·</i> <span class="nw">17:11</span></span></div></figure>
+<div class="txt"><p class="verse">깨진 <span class="nw">조각을 모으면</span><br>지붕에 <span class="nw">꽃이 핀다.</span></p>
+<p class="meta"><span class="nw ttl">깨진 타일의 탑</span><i class="sep"> · </i><span class="nw">2014년 8월 3일</span><i class="sep"> · </i><span class="nw">바르셀로나 구엘 저택 옥상</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/19.jpg 1200w, v7/img/19.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/19.jpg" alt="지붕 너머 바다" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">40mm ƒ16 1/80 ISO100</span> <i class="sep">·</i> <span class="nw">09:50</span></span></div></figure>
+<div class="txt"><p class="verse">붉은 지붕이 <span class="nw">끝나는 곳에서</span><br>지중해가 시작된다.</p>
+<p class="meta"><span class="nw ttl">지붕 너머 바다</span><i class="sep"> · </i><span class="nw">2014년 8월 7일</span><i class="sep"> · </i><span class="nw">모나코</span></p></div></article></section>
+<section class="room" id="room4"><div class="fade"><p class="room-no">4관</p><h2>색</h2><p class="room-text">여름은 색으로 먼저 <span class="nw">말을 건다.</span></p></div></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/20.jpg 1200w, v7/img/20.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1166" style="--r:1.5437" src="v7/img/20.jpg" alt="푸른 별" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">40mm ƒ10 1/10 ISO2000</span> <i class="sep">·</i> <span class="nw">12:35</span></span></div></figure>
+<div class="txt"><p class="verse">같은 무늬가 <span class="nw">거듭될 때</span><br>벽은 <span class="nw">하늘이 된다.</span></p>
+<p class="meta"><span class="nw ttl">푸른 별</span><i class="sep"> · </i><span class="nw">2014년 7월 29일</span><i class="sep"> · </i><span class="nw">신트라 왕궁</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/21.jpg 1200w, v7/img/21.jpg 1013w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1013" height="1800" style="--r:0.5628" src="v7/img/21.jpg" alt="노랑과 빨강" loading="lazy"><span class="ex"><span class="nw">Galaxy Tab Pro 8.4</span> <i class="sep">·</i> <span class="nw">3.4mm ƒ2.4 1/1656 ISO40</span> <i class="sep">·</i> <span class="nw">16:12</span></span></div></figure>
+<div class="txt"><p class="verse">동화는<br>원색으로 지어진다.</p>
+<p class="meta"><span class="nw ttl">노랑과 빨강</span><i class="sep"> · </i><span class="nw">2014년 7월 29일</span><i class="sep"> · </i><span class="nw">신트라 페나 궁전</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/22.jpg 1200w, v7/img/22.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/22.jpg" alt="타일의 집" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ6.3 1/6400 ISO3200</span> <i class="sep">·</i> <span class="nw">14:12</span></span></div></figure>
+<div class="txt"><p class="verse">초록과 <span class="nw">붉은 타일이</span><br>집에 무늬 <span class="nw">옷을 입혔다.</span></p>
+<p class="meta"><span class="nw ttl">타일의 집</span><i class="sep"> · </i><span class="nw">2014년 8월 4일</span><i class="sep"> · </i><span class="nw">바르셀로나 카사 비센스</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/23.jpg 1200w, v7/img/23.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1196" style="--r:1.5050" src="v7/img/23.jpg" alt="계단의 부채" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">70mm ƒ14 1/320 ISO800</span> <i class="sep">·</i> <span class="nw">11:12</span></span></div></figure>
+<div class="txt"><p class="verse">바람을 <span class="nw">파는 사람이</span><br>계단에 여름을 <span class="nw">펼쳐 두었다.</span></p>
+<p class="meta"><span class="nw ttl">계단의 부채</span><i class="sep"> · </i><span class="nw">2014년 8월 1일</span><i class="sep"> · </i><span class="nw">세비야 스페인 광장</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/24.jpg 1200w, v7/img/24.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/24.jpg" alt="한낮의 과일" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">45mm ƒ8 1/250 ISO2000</span> <i class="sep">·</i> <span class="nw">19:12</span></span></div></figure>
+<div class="txt"><p class="verse">익은 것들은<br>저마다의 <span class="nw">빛으로 둥글다.</span></p>
+<p class="meta"><span class="nw ttl">한낮의 과일</span><i class="sep"> · </i><span class="nw">2014년 8월 5일</span><i class="sep"> · </i><span class="nw">바르셀로나 보케리아 시장</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/25.jpg 1200w, v7/img/25.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/25.jpg" alt="여름 포도" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">67mm ƒ4.5 1/100 ISO400</span> <i class="sep">·</i> <span class="nw">10:27</span></span></div></figure>
+<div class="txt"><p class="verse">푸른 <span class="nw">알갱이 속에서</span><br>여름이 <span class="nw">단맛을 모은다.</span></p>
+<p class="meta"><span class="nw ttl">여름 포도</span><i class="sep"> · </i><span class="nw">2014년 8월 2일</span><i class="sep"> · </i><span class="nw">그라나다 헤네랄리페</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/26.jpg 1200w, v7/img/26.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1199" style="--r:1.5013" src="v7/img/26.jpg" alt="붉은 창" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">70mm ƒ13 1/50 ISO200</span> <i class="sep">·</i> <span class="nw">15:23</span></span></div></figure>
+<div class="txt"><p class="verse">창들이 줄지어<br>같은 <span class="nw">강을 바라본다.</span></p>
+<p class="meta"><span class="nw ttl">붉은 창</span><i class="sep"> · </i><span class="nw">2014년 8월 12일</span><i class="sep"> · </i><span class="nw">런던 템스강 변</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/27.jpg 1200w, v7/img/27.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1214" style="--r:1.4827" src="v7/img/27.jpg" alt="창가의 제라늄" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ14 1/30 ISO200</span> <i class="sep">·</i> <span class="nw">11:25</span></span></div></figure>
+<div class="txt"><p class="verse">검은 <span class="nw">난간 위에서</span><br>붉은 꽃이 <span class="nw">거리를 밝힌다.</span></p>
+<p class="meta"><span class="nw ttl">창가의 제라늄</span><i class="sep"> · </i><span class="nw">2014년 8월 12일</span><i class="sep"> · </i><span class="nw">런던</span></p></div></article></section>
+<section class="room" id="room5"><div class="fade"><p class="room-no">5관</p><h2>선</h2><p class="room-text">눈은 선을 따라 <span class="nw">멀리 간다.</span></p></div></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/28.jpg 1200w, v7/img/28.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/28.jpg" alt="철의 탑" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ14 1/200 ISO200</span> <i class="sep">·</i> <span class="nw">15:19</span></span></div></figure>
+<div class="txt"><p class="verse">해를 등지면<br>쇠는 <span class="nw">선만 남는다.</span></p>
+<p class="meta"><span class="nw ttl">철의 탑</span><i class="sep"> · </i><span class="nw">2014년 8월 3일</span><i class="sep"> · </i><span class="nw">바르셀로나 항구 케이블카 탑</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/29.jpg 1200w, v7/img/29.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/29.jpg" alt="기울어진 기둥" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">35mm ƒ8 1/25 ISO3200</span> <i class="sep">·</i> <span class="nw">19:56</span></span></div></figure>
+<div class="txt"><p class="verse">바람을 <span class="nw">닮은 돌은</span><br>비스듬히 선다.</p>
+<p class="meta"><span class="nw ttl">기울어진 기둥</span><i class="sep"> · </i><span class="nw">2014년 8월 4일</span><i class="sep"> · </i><span class="nw">바르셀로나 구엘공원</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/30.jpg 1200w, v7/img/30.jpg 1186w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1186" height="1800" style="--r:0.6589" src="v7/img/30.jpg" alt="휘어진 회랑" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">46mm ƒ14 1/40 ISO800</span> <i class="sep">·</i> <span class="nw">11:02</span></span></div></figure>
+<div class="txt"><p class="verse">휘어진 복도는<br>끝을 보여 <span class="nw">주지 않는다.</span></p>
+<p class="meta"><span class="nw ttl">휘어진 회랑</span><i class="sep"> · </i><span class="nw">2014년 8월 1일</span><i class="sep"> · </i><span class="nw">세비야 스페인 광장</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/31.jpg 1200w, v7/img/31.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/31.jpg" alt="갈매기의 길" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">64mm ƒ11 1/1600 ISO800</span> <i class="sep">·</i> <span class="nw">18:06</span></span></div></figure>
+<div class="txt"><p class="verse">바닥의 <span class="nw">흰 선은</span><br>갈매기의 <span class="nw">길이 아니다.</span></p>
+<p class="meta"><span class="nw ttl">갈매기의 길</span><i class="sep"> · </i><span class="nw">2014년 8월 3일</span><i class="sep"> · </i><span class="nw">바르셀로나</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/32.jpg 1200w, v7/img/32.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/32.jpg" alt="곧은 길" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">70mm ƒ14 1/50 ISO200</span> <i class="sep">·</i> <span class="nw">11:42</span></span></div></figure>
+<div class="txt"><p class="verse">곧게 뻗은 <span class="nw">길 끝에</span><br>또 하나의 문이 <span class="nw">서 있다.</span></p>
+<p class="meta"><span class="nw ttl">곧은 길</span><i class="sep"> · </i><span class="nw">2014년 8월 10일</span><i class="sep"> · </i><span class="nw">파리 개선문 위에서</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/33.jpg 1200w, v7/img/33.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/33.jpg" alt="유리의 산" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ14 1/200 ISO100</span> <i class="sep">·</i> <span class="nw">14:16</span></span></div></figure>
+<div class="txt"><p class="verse">구름이<br>유리 삼각형 <span class="nw">안에서 쉰다.</span></p>
+<p class="meta"><span class="nw ttl">유리의 산</span><i class="sep"> · </i><span class="nw">2014년 8월 10일</span><i class="sep"> · </i><span class="nw">파리 루브르</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/34.jpg 1200w, v7/img/34.jpg 1120w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1120" height="1800" style="--r:0.6222" src="v7/img/34.jpg" alt="유리 관" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ8 1/500 ISO4000</span> <i class="sep">·</i> <span class="nw">20:28</span></span></div></figure>
+<div class="txt"><p class="verse">안과 밖이<br>한 줄의 <span class="nw">관으로 이어진다.</span></p>
+<p class="meta"><span class="nw ttl">유리 관</span><i class="sep"> · </i><span class="nw">2014년 8월 10일</span><i class="sep"> · </i><span class="nw">파리 퐁피두 센터</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/35.jpg 1200w, v7/img/35.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/35.jpg" alt="바퀴" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">32mm ƒ13 1/640 ISO200</span> <i class="sep">·</i> <span class="nw">14:51</span></span></div></figure>
+<div class="txt"><p class="verse">멈춘 듯 <span class="nw">도는 것이</span><br>하늘에 <span class="nw">원을 긋는다.</span></p>
+<p class="meta"><span class="nw ttl">바퀴</span><i class="sep"> · </i><span class="nw">2014년 8월 12일</span><i class="sep"> · </i><span class="nw">런던 아이</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/36.jpg 1200w, v7/img/36.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/36.jpg" alt="다리의 각도" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">32mm ƒ13 1/320 ISO200</span> <i class="sep">·</i> <span class="nw">15:09</span></span></div></figure>
+<div class="txt"><p class="verse">고개를 젖히면<br>다리는 <span class="nw">하늘에 놓인다.</span></p>
+<p class="meta"><span class="nw ttl">다리의 각도</span><i class="sep"> · </i><span class="nw">2014년 8월 12일</span><i class="sep"> · </i><span class="nw">런던 타워브리지</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/37.jpg 1200w, v7/img/37.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1182" style="--r:1.5228" src="v7/img/37.jpg" alt="두 탑 사이" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">42mm ƒ13 1/400 ISO200</span> <i class="sep">·</i> <span class="nw">15:08</span></span></div></figure>
+<div class="txt"><p class="verse">두 탑은<br>다리 하나로 <span class="nw">손을 잡았다.</span></p>
+<p class="meta"><span class="nw ttl">두 탑 사이</span><i class="sep"> · </i><span class="nw">2014년 8월 12일</span><i class="sep"> · </i><span class="nw">런던 타워브리지</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/38.jpg 1200w, v7/img/38.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1182" style="--r:1.5228" src="v7/img/38.jpg" alt="구름 등불" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">27mm ƒ16 1/200 ISO100</span> <i class="sep">·</i> <span class="nw">17:59</span></span></div></figure>
+<div class="txt"><p class="verse">한낮에 <span class="nw">걸린 등불이</span><br>구름을 <span class="nw">비추는 척한다.</span></p>
+<p class="meta"><span class="nw ttl">구름 등불</span><i class="sep"> · </i><span class="nw">2014년 8월 13일</span><i class="sep"> · </i><span class="nw">보르도 가론강 변</span></p></div></article></section>
+<section class="room" id="room6"><div class="fade"><p class="room-no">6관</p><h2>창과 문</h2><p class="room-text">안에서 밖을, 밖에서 안을 본다. 그 사이에 <span class="nw">문이 있다.</span></p></div></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/39.jpg 1200w, v7/img/39.jpg 1156w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1156" height="1800" style="--r:0.6422" src="v7/img/39.jpg" alt="두 개의 창" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">25mm ƒ6.3 1/4000 ISO4000</span> <i class="sep">·</i> <span class="nw">10:56</span></span></div></figure>
+<div class="txt"><p class="verse">어둠이 깊을수록<br>창은 <span class="nw">밝게 열린다.</span></p>
+<p class="meta"><span class="nw ttl">두 개의 창</span><i class="sep"> · </i><span class="nw">2014년 7월 27일</span><i class="sep"> · </i><span class="nw">세고비아 알카사르</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/40.jpg 1200w, v7/img/40.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1014" style="--r:1.7751" src="v7/img/40.jpg" alt="세 개의 아치" loading="lazy"><span class="ex"><span class="nw">Galaxy Tab Pro 8.4</span> <i class="sep">·</i> <span class="nw">3.4mm ƒ2.4 1/1552 ISO40</span> <i class="sep">·</i> <span class="nw">16:10</span></span></div></figure>
+<div class="txt"><p class="verse">노란 <span class="nw">아치 너머로</span><br>들이 <span class="nw">바다까지 이어진다.</span></p>
+<p class="meta"><span class="nw ttl">세 개의 아치</span><i class="sep"> · </i><span class="nw">2014년 7월 29일</span><i class="sep"> · </i><span class="nw">신트라 페나 궁전</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/41.jpg 1200w, v7/img/41.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/41.jpg" alt="초록의 문" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">40mm ƒ6.3 1/160 ISO100</span> <i class="sep">·</i> <span class="nw">10:14</span></span></div></figure>
+<div class="txt"><p class="verse">나무를 깎아 <span class="nw">낸 문은</span><br>해마다 <span class="nw">다시 자란다.</span></p>
+<p class="meta"><span class="nw ttl">초록의 문</span><i class="sep"> · </i><span class="nw">2014년 8월 2일</span><i class="sep"> · </i><span class="nw">그라나다 헤네랄리페</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/42.jpg 1200w, v7/img/42.jpg 1187w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1187" height="1800" style="--r:0.6594" src="v7/img/42.jpg" alt="격자의 빛" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">25mm ƒ14 1/60 ISO400</span> <i class="sep">·</i> <span class="nw">12:21</span></span></div></figure>
+<div class="txt"><p class="verse">빛은<br>격자를 지나도 <span class="nw">잘리지 않는다.</span></p>
+<p class="meta"><span class="nw ttl">격자의 빛</span><i class="sep"> · </i><span class="nw">2014년 8월 1일</span><i class="sep"> · </i><span class="nw">세비야 대성당</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/43.jpg 1200w, v7/img/43.jpg 1198w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1198" height="1800" style="--r:0.6656" src="v7/img/43.jpg" alt="금빛 문" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">54mm ƒ18 1/160 ISO100</span> <i class="sep">·</i> <span class="nw">12:23</span></span></div></figure>
+<div class="txt"><p class="verse">닫힌 문도<br>햇빛 아래서는 <span class="nw">열려 보인다.</span></p>
+<p class="meta"><span class="nw ttl">금빛 문</span><i class="sep"> · </i><span class="nw">2014년 8월 11일</span><i class="sep"> · </i><span class="nw">베르사유 궁전</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/44.jpg 1200w, v7/img/44.jpg 1174w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1174" height="1800" style="--r:0.6522" src="v7/img/44.jpg" alt="덧창과 꽃" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">35mm ƒ14 1/80 ISO800</span> <i class="sep">·</i> <span class="nw">17:57</span></span></div></figure>
+<div class="txt"><p class="verse">열린 <span class="nw">덧창 아래</span><br>작은 꽃들이 <span class="nw">길을 맞는다.</span></p>
+<p class="meta"><span class="nw ttl">덧창과 꽃</span><i class="sep"> · </i><span class="nw">2014년 8월 14일</span><i class="sep"> · </i><span class="nw">생장피에드포르</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/45.jpg 1200w, v7/img/45.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1018" style="--r:1.7682" src="v7/img/45.jpg" alt="아침 창" loading="lazy"><span class="ex"><span class="nw">Galaxy Tab Pro 8.4</span> <i class="sep">·</i> <span class="nw">3.4mm ƒ2.4 1/354 ISO40</span> <i class="sep">·</i> <span class="nw">09:49</span></span></div></figure>
+<div class="txt"><p class="verse">커튼을 걷으면<br>산마을의 <span class="nw">아침이 들어온다.</span></p>
+<p class="meta"><span class="nw ttl">아침 창</span><i class="sep"> · </i><span class="nw">2014년 8월 9일</span><i class="sep"> · </i><span class="nw">스위스 베르너 오버란트</span></p></div></article></section>
+<section class="room" id="room7"><div class="fade"><p class="room-no">7관</p><h2>물</h2><p class="room-text">물은 머물지 않고도 <span class="nw">제자리를 지킨다.</span></p></div></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/46.jpg 1200w, v7/img/46.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1237" style="--r:1.4551" src="v7/img/46.jpg" alt="정원의 물소리" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">32mm ƒ14 1/125 ISO400</span> <i class="sep">·</i> <span class="nw">10:34</span></span></div></figure>
+<div class="txt"><p class="verse">물은<br>정원의 시계였다.</p>
+<p class="meta"><span class="nw ttl">정원의 물소리</span><i class="sep"> · </i><span class="nw">2014년 8월 2일</span><i class="sep"> · </i><span class="nw">그라나다 헤네랄리페</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/47.jpg 1200w, v7/img/47.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/47.jpg" alt="세 여신의 샘" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">48mm ƒ16 1/100 ISO100</span> <i class="sep">·</i> <span class="nw">18:14</span></span></div></figure>
+<div class="txt"><p class="verse">물은<br>청동 어깨 <span class="nw">위에서 반짝인다.</span></p>
+<p class="meta"><span class="nw ttl">세 여신의 샘</span><i class="sep"> · </i><span class="nw">2014년 8월 13일</span><i class="sep"> · </i><span class="nw">보르도 부르스 광장</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/48.jpg 1200w, v7/img/48.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/48.jpg" alt="정박" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">70mm ƒ13 1/125 ISO100</span> <i class="sep">·</i> <span class="nw">12:43</span></span></div></figure>
+<div class="txt"><p class="verse">떠날 배들이<br>나란히 <span class="nw">쉬고 있다.</span></p>
+<p class="meta"><span class="nw ttl">정박</span><i class="sep"> · </i><span class="nw">2014년 7월 30일</span><i class="sep"> · </i><span class="nw">리스본 벨렝</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/49.jpg 1200w, v7/img/49.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/49.jpg" alt="땅끝의 물빛" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ18 1/125 ISO200</span> <i class="sep">·</i> <span class="nw">17:37</span></span></div></figure>
+<div class="txt"><p class="verse">땅이 <span class="nw">끝나는 곳에서</span><br>바다는 <span class="nw">더 깊어진다.</span></p>
+<p class="meta"><span class="nw ttl">땅끝의 물빛</span><i class="sep"> · </i><span class="nw">2014년 7월 29일</span><i class="sep"> · </i><span class="nw">로카곶</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/50.jpg 1200w, v7/img/50.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/50.jpg" alt="다리 아래 그늘" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">70mm ƒ14 1/160 ISO200</span> <i class="sep">·</i> <span class="nw">16:24</span></span></div></figure>
+<div class="txt"><p class="verse">금빛은<br>그늘 위에서 <span class="nw">더 빛난다.</span></p>
+<p class="meta"><span class="nw ttl">다리 아래 그늘</span><i class="sep"> · </i><span class="nw">2014년 8월 11일</span><i class="sep"> · </i><span class="nw">파리 알렉상드르 3세 다리</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/51.jpg 1200w, v7/img/51.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/51.jpg" alt="돛 없는 배" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ16 1/500 ISO200</span> <i class="sep">·</i> <span class="nw">16:58</span></span></div></figure>
+<div class="txt"><p class="verse">바다를 <span class="nw">떠난 배가</span><br>구름 쪽으로 <span class="nw">돛대를 세운다.</span></p>
+<p class="meta"><span class="nw ttl">돛 없는 배</span><i class="sep"> · </i><span class="nw">2014년 8월 12일</span><i class="sep"> · </i><span class="nw">런던 그리니치</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/52.jpg 1200w, v7/img/52.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1206" style="--r:1.4925" src="v7/img/52.jpg" alt="강가의 집들" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">34mm ƒ14 1/160 ISO800</span> <i class="sep">·</i> <span class="nw">17:38</span></span></div></figure>
+<div class="txt"><p class="verse">강은<br>마을을 두 <span class="nw">번 짓는다.</span></p>
+<p class="meta"><span class="nw ttl">강가의 집들</span><i class="sep"> · </i><span class="nw">2014년 8월 14일</span><i class="sep"> · </i><span class="nw">생장피에드포르</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/53.jpg 1200w, v7/img/53.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1176" style="--r:1.5306" src="v7/img/53.jpg" alt="푸른 시간의 잔교" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">48mm ƒ11 1/10 ISO4000</span> <i class="sep">·</i> <span class="nw">21:02</span></span></div></figure>
+<div class="txt"><p class="verse">해가 <span class="nw">진 뒤</span><br>바다는 한 번 <span class="nw">더 파래진다.</span></p>
+<p class="meta"><span class="nw ttl">푸른 시간의 잔교</span><i class="sep"> · </i><span class="nw">2014년 8월 6일</span><i class="sep"> · </i><span class="nw">칸</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/54.jpg 1200w, v7/img/54.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/54.jpg" alt="저녁 바다" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">70mm ƒ6.3 1/6 ISO16000</span> <i class="sep">·</i> <span class="nw">21:14</span></span></div></figure>
+<div class="txt"><p class="verse">두 사람이<br>같은 수평선을 <span class="nw">보고 있었다.</span></p>
+<p class="meta"><span class="nw ttl">저녁 바다</span><i class="sep"> · </i><span class="nw">2014년 8월 6일</span><i class="sep"> · </i><span class="nw">칸 해변</span></p></div></article></section>
+<section class="room" id="room8"><div class="fade"><p class="room-no">8관</p><h2>산</h2><p class="room-text">멀리 있는 것이 <span class="nw">마음을 넓힌다.</span></p></div></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/55.jpg 1200w, v7/img/55.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1198" style="--r:1.5025" src="v7/img/55.jpg" alt="톱니의 산" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ14 1/200 ISO200</span> <i class="sep">·</i> <span class="nw">11:54</span></span></div></figure>
+<div class="txt"><p class="verse">바람이 깎은 <span class="nw">돌 아래</span><br>사람이 쌓은 <span class="nw">돌은 작다.</span></p>
+<p class="meta"><span class="nw ttl">톱니의 산</span><i class="sep"> · </i><span class="nw">2014년 8월 5일</span><i class="sep"> · </i><span class="nw">몬세라트</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/56.jpg 1200w, v7/img/56.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1344" style="--r:1.3393" src="v7/img/56.jpg" alt="붉은 바위" loading="lazy"><span class="ex"><span class="nw">iPhone 4</span> <i class="sep">·</i> <span class="nw">3.85mm ƒ2.8 1/914 ISO80</span> <i class="sep">·</i> <span class="nw">19:10</span></span></div></figure>
+<div class="txt"><p class="verse">저녁 해가<br>바위의 붉은 속을 <span class="nw">꺼내 보인다.</span></p>
+<p class="meta"><span class="nw ttl">붉은 바위</span><i class="sep"> · </i><span class="nw">2014년 8월 6일</span><i class="sep"> · </i><span class="nw">프로방스, 로크브륀 바위산</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/57.jpg 1200w, v7/img/57.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1344" style="--r:1.3393" src="v7/img/57.jpg" alt="빙하의 호수" loading="lazy"><span class="ex"><span class="nw">iPhone 4</span> <i class="sep">·</i> <span class="nw">3.85mm ƒ2.8 1/120 ISO80</span> <i class="sep">·</i> <span class="nw">19:16</span></span></div></figure>
+<div class="txt"><p class="verse">빙하가 <span class="nw">물러난 자리에</span><br>우윳빛 <span class="nw">호수가 남았다.</span></p>
+<p class="meta"><span class="nw ttl">빙하의 호수</span><i class="sep"> · </i><span class="nw">2014년 8월 7일</span><i class="sep"> · </i><span class="nw">스위스 수스텐 고개</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/58.jpg 1200w, v7/img/58.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/58.jpg" alt="봉우리 아래 초원" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">64mm ƒ14 1/160 ISO200</span> <i class="sep">·</i> <span class="nw">10:17</span></span></div></figure>
+<div class="txt"><p class="verse">눈 덮인 <span class="nw">봉우리 아래</span><br>여름은 <span class="nw">초록으로 머문다.</span></p>
+<p class="meta"><span class="nw ttl">봉우리 아래 초원</span><i class="sep"> · </i><span class="nw">2014년 8월 8일</span><i class="sep"> · </i><span class="nw">스위스 융프라우 지역</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/59.jpg 1200w, v7/img/59.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/59.jpg" alt="구름의 산" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">51mm ƒ14 1/250 ISO200</span> <i class="sep">·</i> <span class="nw">10:51</span></span></div></figure>
+<div class="txt"><p class="verse">구름이 <span class="nw">지나가는 동안</span><br>산은 한 번도 <span class="nw">움직이지 않았다.</span></p>
+<p class="meta"><span class="nw ttl">구름의 산</span><i class="sep"> · </i><span class="nw">2014년 8월 8일</span><i class="sep"> · </i><span class="nw">융프라우 아래</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/60.jpg 1200w, v7/img/60.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/60.jpg" alt="얼음의 벽" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">70mm ƒ14 1/80 ISO200</span> <i class="sep">·</i> <span class="nw">10:54</span></span></div></figure>
+<div class="txt"><p class="verse">한여름에도<br>산은 겨울을 <span class="nw">내려놓지 않는다.</span></p>
+<p class="meta"><span class="nw ttl">얼음의 벽</span><i class="sep"> · </i><span class="nw">2014년 8월 8일</span><i class="sep"> · </i><span class="nw">스위스 융프라우 지역</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/61.jpg 1200w, v7/img/61.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/61.jpg" alt="흰 낙하" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF16-35mm f/2.8L II</span> <i class="sep">·</i> <span class="nw">35mm ƒ16 1/60 ISO100</span> <i class="sep">·</i> <span class="nw">17:32</span></span></div></figure>
+<div class="txt"><p class="verse">산은<br>물로 제 <span class="nw">높이를 잰다.</span></p>
+<p class="meta"><span class="nw ttl">흰 낙하</span><i class="sep"> · </i><span class="nw">2014년 8월 8일</span><i class="sep"> · </i><span class="nw">아이거 빙하 아래 산길</span></p></div></article></section>
+<section class="room" id="room9"><div class="fade"><p class="room-no">9관</p><h2>들과 길</h2><p class="room-text">길은 들판을 가르지 <span class="nw">않고 건넌다.</span></p></div></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/62.jpg 1200w, v7/img/62.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/62.jpg" alt="성 아래 마을" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">46mm ƒ13 1/200 ISO400</span> <i class="sep">·</i> <span class="nw">11:03</span></span></div></figure>
+<div class="txt"><p class="verse">성에서 내려다보면<br>마을은 한 <span class="nw">장의 지도다.</span></p>
+<p class="meta"><span class="nw ttl">성 아래 마을</span><i class="sep"> · </i><span class="nw">2014년 7월 27일</span><i class="sep"> · </i><span class="nw">세고비아 알카사르에서</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/63.jpg 1200w, v7/img/63.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1178" style="--r:1.5280" src="v7/img/63.jpg" alt="해바라기 들판" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">42mm ƒ14 1/320 ISO400</span> <i class="sep">·</i> <span class="nw">11:22</span></span></div></figure>
+<div class="txt"><p class="verse">고개 숙인 <span class="nw">해바라기 위로</span><br>길이 <span class="nw">하늘에서 멈췄다.</span></p>
+<p class="meta"><span class="nw ttl">해바라기 들판</span><i class="sep"> · </i><span class="nw">2014년 7월 31일</span><i class="sep"> · </i><span class="nw">포르투갈에서 스페인으로 가는 길</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/64.jpg 1200w, v7/img/64.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/64.jpg" alt="바람의 풀밭" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF16-35mm f/2.8L II</span> <i class="sep">·</i> <span class="nw">16mm ƒ14 1/125 ISO400</span> <i class="sep">·</i> <span class="nw">19:00</span></span></div></figure>
+<div class="txt"><p class="verse">바람은 <span class="nw">보이지 않고</span><br>풀이 그 <span class="nw">모양을 그린다.</span></p>
+<p class="meta"><span class="nw ttl">바람의 풀밭</span><i class="sep"> · </i><span class="nw">2014년 7월 29일</span><i class="sep"> · </i><span class="nw">로카곶</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/65.jpg 1200w, v7/img/65.jpg 1200w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1200" height="1800" style="--r:0.6667" src="v7/img/65.jpg" alt="꽃그늘 길" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">70mm ƒ11 1/50 ISO1600</span> <i class="sep">·</i> <span class="nw">10:03</span></span></div></figure>
+<div class="txt"><p class="verse">꽃이 <span class="nw">지붕이 되면</span><br>길은 천천히 <span class="nw">걷게 된다.</span></p>
+<p class="meta"><span class="nw ttl">꽃그늘 길</span><i class="sep"> · </i><span class="nw">2014년 8월 2일</span><i class="sep"> · </i><span class="nw">그라나다 헤네랄리페</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/66.jpg 1200w, v7/img/66.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/66.jpg" alt="정원의 끝" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">65mm ƒ14 1/400 ISO400</span> <i class="sep">·</i> <span class="nw">13:49</span></span></div></figure>
+<div class="txt"><p class="verse">곧은 길은<br>끝이 <span class="nw">보여서 멀다.</span></p>
+<p class="meta"><span class="nw ttl">정원의 끝</span><i class="sep"> · </i><span class="nw">2014년 8월 11일</span><i class="sep"> · </i><span class="nw">베르사유 궁전 정원</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/67.jpg 1200w, v7/img/67.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/67.jpg" alt="나무의 회랑" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">70mm ƒ14 1/10 ISO800</span> <i class="sep">·</i> <span class="nw">18:55</span></span></div></figure>
+<div class="txt"><p class="verse">나무가 <span class="nw">줄을 서면</span><br>그늘에도 <span class="nw">길이 난다.</span></p>
+<p class="meta"><span class="nw ttl">나무의 회랑</span><i class="sep"> · </i><span class="nw">2014년 8월 13일</span><i class="sep"> · </i><span class="nw">보르도</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/68.jpg 1200w, v7/img/68.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/68.jpg" alt="빈 벤치" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ14 1/160 ISO200</span> <i class="sep">·</i> <span class="nw">07:34</span></span></div></figure>
+<div class="txt"><p class="verse">아무도 앉지 <span class="nw">않은 아침이</span><br>산을 <span class="nw">마주하고 있다.</span></p>
+<p class="meta"><span class="nw ttl">빈 벤치</span><i class="sep"> · </i><span class="nw">2014년 8월 8일</span><i class="sep"> · </i><span class="nw">악살프, 브리엔츠 호수 위</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/69.jpg 1200w, v7/img/69.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1013" style="--r:1.7769" src="v7/img/69.jpg" alt="한 그루" loading="lazy"><span class="ex"><span class="nw">Galaxy Tab Pro 8.4</span> <i class="sep">·</i> <span class="nw">3.4mm ƒ2.4 1/1020 ISO40</span> <i class="sep">·</i> <span class="nw">16:26</span></span></div></figure>
+<div class="txt"><p class="verse">흐린 <span class="nw">길 끝에</span><br>나무 한 그루가 <span class="nw">서 있었다.</span></p>
+<p class="meta"><span class="nw ttl">한 그루</span><i class="sep"> · </i><span class="nw">2014년 8월 14일</span><i class="sep"> · </i><span class="nw">프랑스 남서부, 피레네로 가는 길</span></p></div></article></section>
+<section class="room" id="room10"><div class="fade"><p class="room-no">10관</p><h2>빛</h2><p class="room-text">빛은 어둠이 <span class="nw">있어야 보인다.</span></p></div></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/70.jpg 1200w, v7/img/70.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="981" style="--r:1.8349" src="v7/img/70.jpg" alt="떠나는 날의 노을" loading="lazy"><span class="ex"><span class="nw">Galaxy Tab Pro 8.4</span> <i class="sep">·</i> <span class="nw">3.4mm ƒ2.4 1/60 ISO50</span> <i class="sep">·</i> <span class="nw">21:51</span></span></div></figure>
+<div class="txt"><p class="verse">날개 끝에<br>첫날의 <span class="nw">해가 걸렸다.</span></p>
+<p class="meta"><span class="nw ttl">떠나는 날의 노을</span><i class="sep"> · </i><span class="nw">2014년 7월 25일</span><i class="sep"> · </i><span class="nw">마드리드로 가는 하늘</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/71.jpg 1200w, v7/img/71.jpg 1159w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1159" height="1800" style="--r:0.6439" src="v7/img/71.jpg" alt="아치의 복도" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">70mm ƒ7.1 1/640 ISO3200</span> <i class="sep">·</i> <span class="nw">19:21</span></span></div></figure>
+<div class="txt"><p class="verse">빛과 그늘이<br>번갈아 <span class="nw">걸음을 센다.</span></p>
+<p class="meta"><span class="nw ttl">아치의 복도</span><i class="sep"> · </i><span class="nw">2014년 8월 3일</span><i class="sep"> · </i><span class="nw">바르셀로나 몬주익</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/72.jpg 1200w, v7/img/72.jpg 1129w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1129" height="1800" style="--r:0.6272" src="v7/img/72.jpg" alt="벽돌의 둥지" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">28mm ƒ4.5 1/8 ISO6400</span> <i class="sep">·</i> <span class="nw">17:32</span></span></div></figure>
+<div class="txt"><p class="verse">땅 아래에도<br>따뜻한 <span class="nw">빛이 산다.</span></p>
+<p class="meta"><span class="nw ttl">벽돌의 둥지</span><i class="sep"> · </i><span class="nw">2014년 8월 3일</span><i class="sep"> · </i><span class="nw">바르셀로나 구엘 저택</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/73.jpg 1200w, v7/img/73.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1196" style="--r:1.5050" src="v7/img/73.jpg" alt="다리 위의 사람" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">52mm ƒ11 1/60 ISO4000</span> <i class="sep">·</i> <span class="nw">21:23</span></span></div></figure>
+<div class="txt"><p class="verse">해가 <span class="nw">지는 동안</span><br>누군가 다리 위에 <span class="nw">서 있었다.</span></p>
+<p class="meta"><span class="nw ttl">다리 위의 사람</span><i class="sep"> · </i><span class="nw">2014년 8월 10일</span><i class="sep"> · </i><span class="nw">파리 센강</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/74.jpg 1200w, v7/img/74.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1200" style="--r:1.5000" src="v7/img/74.jpg" alt="달과 강" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">51mm ƒ14 8s ISO200</span> <i class="sep">·</i> <span class="nw">21:33</span></span></div></figure>
+<div class="txt"><p class="verse">달이 뜨자<br>강이 빛의 <span class="nw">길을 낸다.</span></p>
+<p class="meta"><span class="nw ttl">달과 강</span><i class="sep"> · </i><span class="nw">2014년 8월 10일</span><i class="sep"> · </i><span class="nw">파리 센강, 루브르 앞</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/75.jpg 1200w, v7/img/75.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1198" style="--r:1.5025" src="v7/img/75.jpg" alt="푸른 저녁의 역" loading="lazy"><span class="ex"><span class="nw">Canon 5D Mark III</span> <i class="sep">·</i> <span class="nw">EF24-70mm f/2.8L</span> <i class="sep">·</i> <span class="nw">24mm ƒ11 1/20 ISO4000</span> <i class="sep">·</i> <span class="nw">21:21</span></span></div></figure>
+<div class="txt"><p class="verse">기차가 <span class="nw">떠난 역에</span><br>달이 먼저 <span class="nw">와 있었다.</span></p>
+<p class="meta"><span class="nw ttl">푸른 저녁의 역</span><i class="sep"> · </i><span class="nw">2014년 8월 10일</span><i class="sep"> · </i><span class="nw">파리 오르세 미술관</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/76.jpg 1200w, v7/img/76.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1000" style="--r:1.8000" src="v7/img/76.jpg" alt="다리 밑의 노을" loading="lazy"><span class="ex"><span class="nw">Galaxy Tab Pro 8.4</span> <i class="sep">·</i> <span class="nw">3.4mm ƒ2.4 1/120 ISO80</span> <i class="sep">·</i> <span class="nw">21:08</span></span></div></figure>
+<div class="txt"><p class="verse">하루의 끝이<br>다리 <span class="nw">밑으로 지나간다.</span></p>
+<p class="meta"><span class="nw ttl">다리 밑의 노을</span><i class="sep"> · </i><span class="nw">2014년 8월 14일</span><i class="sep"> · </i><span class="nw">마드리드로 가는 길</span></p></div></article></section>
+<section class="work ls"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/77.jpg 1200w, v7/img/77.jpg 1800w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1800" height="1009" style="--r:1.7839" src="v7/img/77.jpg" alt="젖은 활주로" loading="lazy"><span class="ex"><span class="nw">Galaxy Tab Pro 8.4</span> <i class="sep">·</i> <span class="nw">3.4mm ƒ2.4 1/15 ISO400</span> <i class="sep">·</i> <span class="nw">09:15</span></span></div></figure>
+<div class="txt"><p class="verse">젖은 땅은<br>모든 불빛을 두 <span class="nw">번 비춘다.</span></p>
+<p class="meta"><span class="nw ttl">젖은 활주로</span><i class="sep"> · </i><span class="nw">2014년 8월 15일</span><i class="sep"> · </i><span class="nw">모스크바 셰레메티예보 공항</span></p></div></article></section>
+<section class="work pt"><article class="panel fade">
+<figure><div class="ph"><img decoding="async" srcset="v7/img_m/78.jpg 1200w, v7/img/78.jpg 1344w" sizes="(max-width:720px) 92vw, (orientation:landscape) and (max-height:540px) 60vw, 84vw" width="1344" height="1800" style="--r:0.7467" src="v7/img/78.jpg" alt="돌아오는 하늘" loading="lazy"><span class="ex"><span class="nw">iPhone 4</span> <i class="sep">·</i> <span class="nw">3.85mm ƒ2.8 1/413 ISO80</span> <i class="sep">·</i> <span class="nw">02:11</span></span></div></figure>
+<div class="txt"><p class="verse">둥근 <span class="nw">창 하나에</span><br>스물세 <span class="nw">날이 담겼다.</span></p>
+<p class="meta"><span class="nw ttl">돌아오는 하늘</span><i class="sep"> · </i><span class="nw">2014년 8월 16일</span><i class="sep"> · </i><span class="nw">인천으로 돌아오는 하늘</span></p></div></article></section>
+<footer><p class="end">여름은 지나가도 결은 남는다.</p>
+<p>사진은 모두 2014년 여름에 찍었고, 사람이나 사물을 지우거나 없던 것을 채우는 편집은 <span class="nw">하지 않았습니다.</span></p>
+<p>촬영 정보는 원본 파일의 기록이며, 시각은 현지 시각으로 고쳐 적었습니다.</p>
+<p>배경 음악은 이 전시를 위해 만든 곡입니다.</p>
+<p class="small">© 2026 다미아노 · 《은혼여행》. 이 전시의 사진과 글은 저작권법의 보호를 받습니다. 허락 없이 복제·배포·상업적으로 이용할 수 없습니다.</p></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.25});
+document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+const bar=document.getElementById('bar'),nav=document.getElementById('nav'),links=[...nav.querySelectorAll('a:not([lang])')];
+const secs=links.map(a=>document.querySelector(a.getAttribute('href')));
+let rq=0;addEventListener('scroll',()=>{if(rq)return;rq=requestAnimationFrame(upd)},{passive:true});let tops=[],dk=[],maxS=1;function meas(){const y=scrollY;tops=secs.map(s=>s.getBoundingClientRect().top+y);dk=[...document.querySelectorAll('section.room,footer')].map(e=>{const r=e.getBoundingClientRect();return [r.top+y,r.bottom+y]});maxS=Math.max(1,document.documentElement.scrollHeight-innerHeight)}meas();addEventListener('resize',meas);addEventListener('load',meas);function upd(){rq=0;const h=document.documentElement;bar.style.transform='scaleX('+(scrollY/maxS)+')';
+nav.classList.toggle('hide',scrollY<innerHeight*.6);const ny=scrollY+24;nav.classList.toggle('dark',dk.some(r=>ny>=r[0]&&ny<r[1]));
+let k=-1;const y=scrollY+innerHeight*.5;tops.forEach((t,i)=>{if(t<y)k=i});links.forEach((a,i)=>a.classList.toggle('on',i===k));}
+const au=document.getElementById('bgm'),sb=document.getElementById('snd'),lb=sb.querySelector('.lb');let on=false,tm=null;
+function ramp(to,ms,done){clearInterval(tm);const st=au.volume,t0=performance.now();tm=setInterval(()=>{const k=Math.min(1,(performance.now()-t0)/ms);au.volume=st+(to-st)*k;if(k>=1){clearInterval(tm);done&&done()}},40)}
+function play(){au.volume=0;au.play().then(()=>{on=true;lb.textContent='소리 끄기';ramp(.55,3000)}).catch(()=>{})}
+function stop(){on=false;lb.textContent='소리 켜기';ramp(0,1500,()=>au.pause())}
+sb.onclick=()=>on?stop():play();
+document.getElementById('listen').onclick=()=>{if(!on)play();document.getElementById('prologue').scrollIntoView({behavior:'smooth'})};
+document.addEventListener('visibilitychange',()=>{if(!on)return;if(document.hidden)au.pause();else au.play()});
+const zv=document.createElement('div');zv.id='lb';zv.innerHTML='<img alt=""><button class="x" aria-label="닫기">×</button>';document.body.appendChild(zv);const li=zv.querySelector('img');
+function lbClose(){zv.classList.remove('on');document.documentElement.classList.remove('lbon');li.removeAttribute('src')}
+document.addEventListener('click',e=>{const ph=e.target.closest('.ph');if(!ph)return;const im=ph.querySelector('img');if(!im)return;li.alt=im.alt;li.src=im.currentSrc||im.src;
+const big=im.getAttribute('src').replace(/^v7\/img(_m)?\//,'v7/img_l/');const pre=new Image();pre.onload=()=>{if(zv.classList.contains('on')&&li.dataset.k===big)li.src=big};li.dataset.k=big;pre.src=big;
+zv.classList.add('on');document.documentElement.classList.add('lbon');history.pushState({zv:1},'')});
+zv.addEventListener('click',()=>{if(history.state&&history.state.zv)history.back();else lbClose()});
+addEventListener('popstate',()=>{if(zv.classList.contains('on'))lbClose()});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&zv.classList.contains('on'))zv.click()});
+document.addEventListener('contextmenu',e=>{if(e.target.closest('figure,.ph,.cover,#lb'))e.preventDefault()});document.addEventListener('dragstart',e=>{if(e.target.tagName==='IMG')e.preventDefault()});
+</script></body></html>
